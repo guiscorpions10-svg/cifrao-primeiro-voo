@@ -1,31 +1,26 @@
 # Projeto Cifrão: O Primeiro Voo
 
-Fatia jogável Web do jogo (Godot 4.7.2, renderer `gl_compatibility`).
-O jogo roda no navegador, inclusive no celular.
+Fatia jogável Web do jogo (Godot 4.7.2, `gl_compatibility`). Roda no navegador,
+inclusive no celular.
 
-## Endereço
+## Jogar
 
-https://guiscorpions10-svg.github.io/cifrao-primeiro-voo/
+https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/
 
-> Primeira publicação: a branch `gh-pages` é criada pelo script
-> `tools/publish_pages.sh` do projeto (o Git não tem credencial neste
-> ambiente de publicação). Até lá o endereço responde 404.
+Hospedado como Freebuff Site (ambiente production, publicado).
 
-## Como é servido
+Este repositório guarda o código e a documentação do projeto. O GitHub Pages
+deste repo **não** serve o jogo: o export tem um wasm de 39,5 MB, acima do que
+dá para publicar por aqui — o site é servido pelo Freebuff, com o wasm cortado
+em duas partes e remontado por um Worker.
 
-O site é estático: `index.html`, `index.js`, `index.wasm`, `index.pck`,
-`index.png` e os worklets de áudio. A build web do Godot **não usa threads**
-(`variant/thread_support=false`), então não depende de `SharedArrayBuffer` nem
-dos headers COOP/COEP que o GitHub Pages não consegue enviar. Por isso ela abre
-no celular sem configuração extra.
-
-## Atualizar depois
+## Atualizar a publicação
 
 ```bash
-./tools/build_web.sh          # exporta para build/web
-./tools/publish_pages.sh      # commita em gh-pages e faz push
+./tools/build_web.sh    # exporta para build/web
+# sincronizar site/public com build/web e redeployar o Freebuff Site
 ```
 
-O Pages republica sozinho em cerca de um minuto. Se o navegador insistir numa
-versão antiga, recarregue com cache limpo (o `index.html` é servido com cache
-de ~10 min pelo Pages).
+A build web não usa threads (`variant/thread_support=false`): não depende de
+`SharedArrayBuffer` nem dos headers COOP/COEP, por isso abre no celular sem
+configuração extra.
