@@ -20,36 +20,22 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Baixar o pacote do projeto
+      - name: Baixar e extrair
         run: |
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-          ok=0
-          for URL in \
-            https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip \
-            https://tmpfiles.org/dl/wLALFLjyBInm/cifrao-fonte.zip
-          do
-            code=$(curl -sL -A "$UA" -o /tmp/fonte.zip -w '%{http_code}' "$URL" || echo 000)
-            size=$(stat -c %s /tmp/fonte.zip 2>/dev/null || echo 0)
-            echo "::error::URL=$URL http=$code size=$size"
-            if [ "$code" = "200" ] && unzip -t /tmp/fonte.zip > /dev/null 2>&1; then
-              ok=1
-              break
-            fi
-          done
-          if [ "$ok" != "1" ]; then
-            echo "::error::nenhum espelho serviu um zip valido"
-            exit 1
-          fi
+          code=$(curl -sL -A "$UA" -o /tmp/fonte.zip -w '%{http_code}' \
+            https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip || echo 000)
+          echo "::error::download http=$code size=$(stat -c %s /tmp/fonte.zip 2>/dev/null || echo 0)"
           python3 -c "import zipfile; zipfile.ZipFile('/tmp/fonte.zip').extractall('.')"
+          echo "::error::extraiu $(find . -type f -not -path './.git/*' | wc -l) arquivos"
 
       - name: Commitar o projeto
         run: |
           git config user.name "Buffy"
           git config user.email "dev@cifrao.local"
           git add -A
-          if git diff --cached --quiet; then
-            echo "Nada novo para commitar."
-            exit 0
-          fi
+          echo "::error::add=$? staged=$(git diff --cached --name-only | wc -l)"
           git commit -m "Projeto Cifrao: codigo, dados, audio, docs e testes do capitulo 1"
-          git push origin HEAD:main || echo "::error::push recusado"
+          echo "::error::commit=$?"
+          git push origin HEAD:main
+          echo "::error::push=$?"
