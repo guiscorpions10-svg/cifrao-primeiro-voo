@@ -22,20 +22,21 @@ jobs:
 
       - name: Baixar e extrair
         run: |
+          set +e
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-          code=$(curl -sL -A "$UA" -o /tmp/fonte.zip -w '%{http_code}' \
-            https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip || echo 000)
-          echo "::error::download http=$code size=$(stat -c %s /tmp/fonte.zip 2>/dev/null || echo 0)"
-          python3 -c "import zipfile; zipfile.ZipFile('/tmp/fonte.zip').extractall('.')"
-          echo "::error::extraiu $(find . -type f -not -path './.git/*' | wc -l) arquivos"
+          curl -sL -A "$UA" -o /tmp/fonte.zip \
+            https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip
+          echo "::error::curl=$? size=$(stat -c %s /tmp/fonte.zip)"
+          python3 -c "import zipfile; zipfile.ZipFile('/tmp/fonte.zip').extractall('.')" 2> /tmp/pyerr.txt
+          echo "::error::py=$? err=$(tail -2 /tmp/pyerr.txt | tr '\n' ' ' | head -c 300)"
+          unzip -o -q /tmp/fonte.zip -d . 2> /tmp/uzerr.txt
+          echo "::error::uz=$? err=$(tail -2 /tmp/uzerr.txt | tr '\n' ' ' | head -c 300)"
+          echo "::error::ls=$(ls | tr '\n' ' ' | head -c 300)"
 
       - name: Commitar o projeto
         run: |
           git config user.name "Buffy"
           git config user.email "dev@cifrao.local"
           git add -A
-          echo "::error::add=$? staged=$(git diff --cached --name-only | wc -l)"
-          git commit -m "Projeto Cifrao: codigo, dados, audio, docs e testes do capitulo 1"
-          echo "::error::commit=$?"
-          git push origin HEAD:main
-          echo "::error::push=$?"
+          git commit -m "Projeto Cifrao: codigo, dados, audio, docs e testes do capitulo 1" || echo "::error::commit falhou"
+          git push origin HEAD:main || echo "::error::push falhou"
