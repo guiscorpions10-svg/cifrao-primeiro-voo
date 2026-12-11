@@ -1,8 +1,8 @@
 name: publicar-fonte
 
-# Uma vez: baixa o pacote do projeto publicado e o coloca no repositório.
-# O build web (wasm de 39,5 MB) fica fora: só a fonte, os dados, o áudio e os
-# modelos entram no main.
+# Uma vez: baixa o pacote publicado do projeto e o coloca no repositório.
+# O build web (wasm de 39,5 MB) fica fora: entram código, dados, áudio,
+# modelos, docs, tools, tests e site (sem site/public).
 on:
   push:
     paths:
@@ -22,21 +22,28 @@ jobs:
 
       - name: Baixar o pacote do projeto
         run: |
-          set -e
           curl -fL --retry 3 -o /tmp/fonte.zip \
             https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip
-          unzip -o /tmp/fonte.zip -d .
-          rm -f /tmp/fonte.zip
+          ls -l /tmp/fonte.zip
+          file /tmp/fonte.zip
+          unzip -t /tmp/fonte.zip | tail -3
+          df -h / | tail -1
+
+      - name: Extrair
+        run: |
+          python3 -c "import zipfile; zipfile.ZipFile('/tmp/fonte.zip').extractall('.')"
+          ls
 
       - name: Commitar o projeto
         run: |
-          set -e
+          git status --short | head -40
           git config user.name "Buffy"
           git config user.email "dev@cifrao.local"
           git add -A
+          git diff --cached --stat | tail -3
           if git diff --cached --quiet; then
             echo "Nada novo para commitar."
-          else
-            git commit -m "Projeto Cifrao: codigo, dados, audio, docs e testes do capitulo 1"
-            git push
+            exit 0
           fi
+          git commit -m "Projeto Cifrao: codigo, dados, audio, docs e testes do capitulo 1"
+          git push origin HEAD:main
