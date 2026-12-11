@@ -478,6 +478,7 @@ func _fly_physics(delta: float, dir: Vector3, moving: bool, thrust: bool, boost:
 	if is_on_floor() and _was_flying and velocity.y <= 0.5:
 		# peso do pouso: queda alta sacode a câmera e some rápido
 		shake(clampf(_fall_speed / 16.0, 0.0, 1.0) * 1.3)
+		_push_debris(clampf(_fall_speed * 0.4, 1.0, 8.0))
 		_fall_speed = 0.0
 		Claudio.say("landed", false, true)
 		visual.set_thrust(false, false)
@@ -540,11 +541,42 @@ func _on_impact(force: float) -> void:
 	_impact_cooldown = 1.2
 	var dmg := clampf(force * 2.0, 4.0, 26.0)
 	take_damage(dmg)
+	_push_debris(clampf(force * 0.55, 2.0, 14.0))
 	Claudio.say("collision", false, true)
+
+
+## Impacto do casco empurra lata, cone e caixa pequena perto do Leo.
+func _push_debris(power: float) -> void:
+	for n in get_tree().get_nodes_in_group("debris"):
+		var rb := n as RigidBody3D
+		if rb == null:
+			continue
+		var d := rb.global_position - global_position
+		var dist := d.length()
+		if dist > 3.4 or dist < 0.01:
+			continue
+		d.y = 0.0
+		var fall := 1.0 - dist / 3.4
+		rb.apply_impulse(d.normalized() * power * fall + Vector3.UP * power * 0.35 * fall)
 
 
 func shake(amount: float) -> void:
 	_shake = maxf(_shake, amount)
+
+
+## Teletransporte de teste (?front=): vai para `pos` e mira em `target`.
+func teleport_look(pos: Vector3, target: Vector3) -> void:
+	global_position = pos
+	velocity = Vector3.ZERO
+	var d := (target - pos).normalized()
+	_yaw = atan2(d.x, d.z)
+	_yaw_s = _yaw
+	_pitch = asin(clampf(d.y, -1.0, 1.0))
+	_pitch_s = _pitch
+	rotation.y = _yaw
+	if pivot:
+		pivot.rotation.y = _yaw
+		pivot.rotation.x = _pitch
 
 
 ## Curto no cabo de alta tensão: arco, queda de ~6 m, casco e fala do CLÁUDIO.

@@ -41,6 +41,11 @@ var _orig_enabled: Array[bool] = []
 func _ready() -> void:
 	add_to_group("enemies")
 	_build()
+	# sombra de contato: o inimigo assenta no chão em vez de flutuar
+	var cs := ContactShadow.new()
+	cs.name = "ContactShadow"
+	get_parent().add_child(cs)
+	cs.follow(self, 1.15, 0.03)
 	player = get_tree().get_first_node_in_group("player")
 	if patrol_points.is_empty():
 		patrol_points = [global_position]
@@ -214,6 +219,7 @@ func _die() -> void:
 	state = State.SEARCH
 	for c in find_children("*", "CollisionShape3D", true, false):
 		(c as CollisionShape3D).set_deferred("disabled", true)
+	_corpse_fall()
 	_play("die", 0.1)
 	Audio.play("impact", -3.0, 0.9)
 	_burst_sparks()
@@ -221,6 +227,27 @@ func _die() -> void:
 	await get_tree().create_timer(4.5).timeout
 	if is_instance_valid(self):
 		queue_free()
+
+
+## Queda com inércia: o corpo perde a base, tomba para o lado do tiro e
+## assenta no chão. Não é ragdoll de osso, mas para de tombar rígido.
+func _corpse_fall() -> void:
+	set_physics_process(false)
+	var away := Vector3.FORWARD
+	if player != null and is_instance_valid(player):
+		away = (global_position - player.global_position)
+		away.y = 0.0
+		away = away.normalized() if away.length() > 0.01 else Vector3.FORWARD
+	var axis := Vector3.UP.cross(away).normalized()
+	var tw := create_tween()
+	tw.set_parallel(true)
+	tw.tween_property(self, "rotation", rotation + axis * deg_to_rad(84.0), 0.52) \
+		.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+	tw.tween_property(self, "position:y", position.y - 0.62, 0.52) \
+		.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+	# deslize curto depois do impacto
+	tw.chain().tween_property(self, "position", position + away * 0.45 + Vector3(0, 0.04, 0), 0.30) \
+		.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 
 
 func _burst_sparks() -> void:

@@ -136,7 +136,6 @@ func _build_school() -> void:
 func school_door_pos() -> Vector3:
 	return SCHOOL + Vector3(9.0, 1.3, 4.6)
 
-
 func school_people_pos() -> Vector3:
 	return SCHOOL + Vector3(9.0, 1.3, 3.2)
 
@@ -251,3 +250,35 @@ func reset() -> void:
 	school_clear = false
 	if _door:
 		_door.rotation.x = 0.0
+
+
+## Atalho de teste (?front=): de onde se vê a frente, e para onde olhar.
+func front_view(id: String) -> Vector3:
+	match id:
+		"school":
+			return Vector3(-4.0, 0.5, 20.0)
+		"sub":
+			return Vector3(30.0, 0.5, -16.0)
+		_:
+			return Vector3(46.0, 0.5, -34.0)
+
+
+func front_target(id: String) -> Vector3:
+	match id:
+		"school":
+			return Vector3(-18.0, 3.5, 6.0)
+		"sub":
+			return Vector3(30.0, 2.8, -30.0)
+		_:
+			return Vector3(46.0, 2.8, -48.0)
+
+
+## Ronda curta dos guardas de cada frente (M09).
+func guard_pair(id: String) -> Array[Vector3]:
+	match id:
+		"school":
+			return [Vector3(-8.0, 0.2, 9.0), Vector3(-3.0, 0.2, 10.0)]
+		"sub":
+			return [Vector3(21.0, 0.2, -25.0), Vector3(25.0, 0.2, -24.0)]
+		_:
+			return [Vector3(40.0, 0.2, -44.0), Vector3(44.0, 0.2, -42.0)]

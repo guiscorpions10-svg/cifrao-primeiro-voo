@@ -162,6 +162,7 @@ func _ready() -> void:
 	_setup_input()
 	randomize()
 	load_settings()
+	_auto_quality()
 	apply_settings()
 	_read_dev_flag()
 
@@ -175,6 +176,20 @@ func _read_dev_flag() -> void:
 	var q: Variant = JavaScriptBridge.eval("location.search", true)
 	if typeof(q) == TYPE_STRING and String(q).find("dev=1") >= 0:
 		debug_enabled = true
+
+
+## Celular: começa em "medio" para o link web abrir sem engasgo. Só rebaixa
+## se o jogador nunca escolheu qualidade no menu (não tem settings.cfg).
+func _auto_quality() -> void:
+	if quality != "alto":
+		return
+	if not OS.has_feature("web"):
+		return
+	if not DisplayServer.is_touchscreen_available():
+		return
+	if FileAccess.file_exists(SETTINGS_PATH):
+		return
+	quality = "medio"
 
 
 func apply_settings() -> void:

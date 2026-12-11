@@ -52,6 +52,9 @@ render_mode diffuse_burley, specular_schlick_ggx;
 uniform vec3 base_color : source_color = vec3(0.055, 0.058, 0.065);
 uniform vec3 stain_color : source_color = vec3(0.022, 0.020, 0.018);
 uniform float wetness = 0.55;
+uniform sampler2D normal_tex : hint_normal;
+uniform sampler2D dirt_tex : hint_default_white;
+uniform float tex_scale = 0.12;
 
 varying vec3 world_xz;
 
@@ -98,8 +101,12 @@ void fragment() {
 	vec3 col = mix(base_color, base_color * 1.45, grain * 0.7);
 	col = mix(col, col * 0.82, patch * 0.8);
 	col = mix(col, stain_color, oil * 0.85);
+	// sujeira e poça vêm de textura: mesma mancha em todo o quarteirão
+	vec4 grime = texture(dirt_tex, p * 0.045);
+	float wet_mask = texture(dirt_tex, p * 0.045 + vec2(0.5, 0.5)).a;
+	col = mix(col, col * (0.55 + 0.45 * grime.r), grime.a * 0.55);
 	// água parada escurece o piche e deixa a luz do poste virar risco
-	col = mix(col, col * 0.52, puddle * wetness);
+	col = mix(col, col * 0.52, max(puddle, wet_mask * 0.8) * wetness);
 	ALBEDO = col;
 
 	float rough = mix(0.82, 0.97, grain);
@@ -108,6 +115,8 @@ void fragment() {
 	// faixa molhada esticada no eixo da rua: dá o rastro do reflexo
 	float streak = smoothstep(0.55, 0.92, vnoise(vec2(p.x * 7.0, p.y * 0.55)));
 	rough = mix(rough, 0.24, streak * 0.45 * wetness);
+	rough = mix(rough, 0.16, wet_mask * wetness * 0.8);
+	rough = mix(rough, 0.95, grime.a * 0.25);
 	ROUGHNESS = rough;
 	METALLIC = mix(0.0, 0.40, max(puddle, oil * 0.7));
 	SPECULAR = mix(0.45, 0.88, max(puddle * wetness, streak * 0.35));
@@ -118,8 +127,9 @@ void fragment() {
 	float h0 = fbm(p * 3.1) * 0.55 + puddle * fbm(p * 9.0) * 0.30;
 	float hx = fbm((p + vec2(e, 0.0)) * 3.1) * 0.55 + puddle * fbm((p + vec2(e, 0.0)) * 9.0) * 0.30;
 	float hz = fbm((p + vec2(0.0, e)) * 3.1) * 0.55 + puddle * fbm((p + vec2(0.0, e)) * 9.0) * 0.30;
-	NORMAL_MAP = normalize(vec3(-(hx - h0) * 7.0, -(hz - h0) * 7.0, 1.0));
-	NORMAL_MAP_DEPTH = 0.85;
+	vec3 map_n = texture(normal_tex, p * tex_scale).rgb * 2.0 - 1.0;
+	NORMAL_MAP = normalize(map_n + vec3(-(hx - h0) * 7.0, -(hz - h0) * 7.0, 0.0) * map_n.z + vec3(0.0, 0.0, 1.0));
+	NORMAL_MAP_DEPTH = mix(0.85, 0.55, wet_mask * wetness);
 }
 """
 
@@ -130,6 +140,8 @@ uniform vec3 wall_color : source_color = vec3(0.36, 0.35, 0.33);
 uniform vec3 lit_color : source_color = vec3(1.0, 0.86, 0.58);
 uniform vec2 grid = vec2(7.0, 11.0);
 uniform float lit_ratio = 0.45;
+uniform sampler2D normal_tex : hint_normal;
+uniform sampler2D dirt_tex : hint_default_white;
 
 float hash(vec2 p) {
 	return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5453);
@@ -173,8 +185,13 @@ void fragment() {
 	float bx = vnoise(buv + vec2(0.02, 0.0)) * 0.7 + vnoise((buv + vec2(0.02, 0.0)) * 3.0) * 0.3;
 	float by = vnoise(buv + vec2(0.0, 0.02)) * 0.7 + vnoise((buv + vec2(0.0, 0.02)) * 3.0) * 0.3;
 	vec2 dn = vec2(bx - bh, by - bh) * 2.2;
-	NORMAL_MAP = normalize(vec3(dn.x, dn.y, 1.0));
-	NORMAL_MAP_DEPTH = mix(0.55, 0.15, win);
+	vec3 map_n = texture(normal_tex, UV * vec2(3.0, 4.0)).rgb * 2.0 - 1.0;
+	NORMAL_MAP = normalize(vec3(dn.x, dn.y, 1.0) + map_n * vec3(1.0, 1.0, 0.0));
+	NORMAL_MAP_DEPTH = mix(0.70, 0.15, win);
+	// mancha de calha vinda de textura, somada ao escorrido procedural
+	vec4 grime_tex = texture(dirt_tex, UV * vec2(2.0, 2.0));
+	ALBEDO *= mix(1.0, 0.70, grime_tex.a * 0.7);
+	ROUGHNESS = mix(ROUGHNESS, 0.95, grime_tex.a * 0.4);
 }
 """
 
@@ -226,6 +243,7 @@ var _m09: Array = []
 var _m09_done := false
 var _midnight_played := false
 var _fronts_cache := ""
+var _front_guards := false
 var _arena: Node3D
 var _boss: Node3D
 var _m10_down := false
@@ -247,6 +265,7 @@ func _ready() -> void:
 	_build_street_furniture()
 	_build_power_lines()
 	_build_dust()
+	_build_props()
 	_build_clouds()
 	_build_nav_lights()
 	_build_ground_haze()
@@ -346,9 +365,10 @@ func _build_environment() -> void:
 	moon.light_color = Color(0.55, 0.68, 1.0)
 	moon.light_energy = 1.05
 	moon.shadow_enabled = true
-	moon.shadow_bias = 0.028
-	moon.shadow_normal_bias = 1.6
-	moon.shadow_blur = 2.2
+	# bias baixo = sombra colada no pé; normal_bias alto = sem serrilhado
+	moon.shadow_bias = 0.015
+	moon.shadow_normal_bias = 2.6
+	moon.shadow_blur = 2.0
 	moon.directional_shadow_max_distance = 70.0
 	moon.directional_shadow_split_1 = 0.06
 	moon.directional_shadow_split_2 = 0.14
@@ -364,6 +384,8 @@ func _build_environment() -> void:
 		RenderingServer.directional_shadow_atlas_set_size(2048, true)
 		env.volumetric_fog_enabled = false
 		moon.directional_shadow_max_distance = 45.0
+	else:
+		RenderingServer.directional_shadow_atlas_set_size(4096, true)
 
 	# rebatida quente da cidade vindo de baixo (sem sombra)
 	var bounce := DirectionalLight3D.new()
@@ -400,12 +422,59 @@ func _static_box(size: Vector3, pos: Vector3, mat: Material) -> StaticBody3D:
 	return body
 
 
+## Objetos soltos na rua: lata, cone e caixa. Têm física, então o casco
+## do Leo empurra eles no pouso e no impacto.
+func _build_props() -> void:
+	var can_mat := _mat(Color(0.40, 0.38, 0.32), 0.55, 0.45)
+	var cone_mat := _mat(Color(0.62, 0.24, 0.08), 0.1, 0.62)
+	var box_mat := _mat(Color(0.30, 0.24, 0.18), 0.0, 0.88)
+	var cans := [
+		Vector3(-1.7, 0.26, 9.2), Vector3(1.3, 0.26, 7.6),
+		Vector3(-2.5, 0.26, 5.1), Vector3(0.7, 0.26, 3.0),
+		Vector3(44.0, 0.26, -43.0), Vector3(48.5, 0.26, -40.5),
+	]
+	for p in cans:
+		_debris_box(p, Vector3(0.36, 0.50, 0.36), 2.4, can_mat)
+	_debris_box(Vector3(2.3, 0.34, 6.2), Vector3(0.42, 0.62, 0.42), 3.2, cone_mat)
+	_debris_box(Vector3(-3.1, 0.32, 10.6), Vector3(0.62, 0.56, 0.46), 5.5, box_mat)
+	_debris_box(Vector3(-14.0, 0.32, 14.0), Vector3(0.55, 0.50, 0.40), 4.5, box_mat)
+
+
+func _debris_box(pos: Vector3, size: Vector3, mass: float, mat: Material) -> void:
+	var rb := RigidBody3D.new()
+	rb.mass = mass
+	rb.position = pos
+	rb.rotation.y = randf_range(0.0, TAU)
+	rb.linear_damp = 0.35
+	rb.angular_damp = 0.6
+	rb.add_to_group("debris")
+	var mi := MeshInstance3D.new()
+	var bm := BoxMesh.new()
+	bm.size = size
+	mi.mesh = bm
+	mi.material_override = mat
+	rb.add_child(mi)
+	var cs := CollisionShape3D.new()
+	var shape := BoxShape3D.new()
+	shape.size = size
+	cs.shape = shape
+	rb.add_child(cs)
+	add_child(rb)
+
+
 func _build_ground() -> void:
 	var ash := Shader.new()
 	ash.code = ASPHALT_SHADER
 	var asphalt := ShaderMaterial.new()
 	asphalt.shader = ash
+	asphalt.set_shader_parameter("normal_tex", load("res://art/textures/asphalt_normal.png"))
+	asphalt.set_shader_parameter("dirt_tex", load("res://art/textures/asphalt_dirt.png"))
+	asphalt.set_shader_parameter("tex_scale", 0.12)
 	var sidewalk := _mat(Color(0.19, 0.185, 0.175), 0.0, 0.86)
+	sidewalk.normal_enabled = true
+	sidewalk.normal_texture = load("res://art/textures/sidewalk_normal.png")
+	sidewalk.normal_scale = 0.8
+	sidewalk.uv1_scale = Vector3(6, 6, 1)
 	_static_box(Vector3(140, 0.4, 140), Vector3(0, -0.2, -10), asphalt)
 	# calçadas
 	_static_box(Vector3(60, 0.36, 4.0), Vector3(0, 0.02, -8), sidewalk)
@@ -430,11 +499,17 @@ func _window_material() -> ShaderMaterial:
 		_window_mat.shader = sh
 		_window_mat.set_shader_parameter("wall_color", Color(0.21, 0.20, 0.19))
 		_window_mat.set_shader_parameter("lit_ratio", 0.35)
+		_window_mat.set_shader_parameter("normal_tex", load("res://art/textures/facade_normal.png"))
+		_window_mat.set_shader_parameter("dirt_tex", load("res://art/textures/facade_dirt.png"))
 	return _window_mat
 
 
 func _build_buildings() -> void:
 	var wall := _mat(Color(0.30, 0.29, 0.27), 0.0, 0.9)
+	wall.normal_enabled = true
+	wall.normal_texture = load("res://art/textures/wall_normal.png")
+	wall.normal_scale = 1.1
+	wall.uv1_scale = Vector3(3, 3, 1)
 	var roof := _mat(Color(0.14, 0.14, 0.15), 0.0, 0.95)
 	var facade := _window_material()
 
@@ -1515,6 +1590,17 @@ func _setup_m09(mission: Dictionary) -> void:
 		{"id": "gate", "name": "DOCA", "time": 150.0, "state": "open", "steps": 0, "need": 2}
 	]
 	mission["minutes"] = 22
+	_spawn_front_guards()
+
+
+## Um guarda por frente da M09: a frente não fica vazia quando o Leo chega.
+func _spawn_front_guards() -> void:
+	if _front_guards or _fronts == null:
+		return
+	_front_guards = true
+	for id in ["school", "sub", "gate"]:
+		var pts: Array[Vector3] = _fronts.guard_pair(String(id))
+		_spawn_enemy(pts[0], pts)
 
 
 func _front_point(f: Dictionary) -> Vector3:
@@ -1867,6 +1953,11 @@ func _cine_from_query() -> void:
 		var mid := s.substr(am + 8).get_slice("&", 0)
 		await get_tree().create_timer(1.4).timeout
 		Mission.start(mid)
+		# ?front=school|sub|gate cai direto na frente da M09 (teste de palco)
+		var af := s.find("front=")
+		if af >= 0 and mid == "m09":
+			await get_tree().create_timer(1.0).timeout
+			_teleport_to_front(s.substr(af + 6).get_slice("&", 0))
 		return
 	var at := s.find("cine=")
 	if at < 0:
@@ -1878,8 +1969,39 @@ func _cine_from_query() -> void:
 	Cinema.play(id)
 
 
-func _build_street_life() -> void:
-	# lanterninhas dos carros parados e a luz que sobra delas no chão
+
+## Atalho de teste (?front=): cai na frente da M09 já aberta, olhando para ela.
+## Só existe com ?dev=1; o build publicado não tem esse caminho.
+func _teleport_to_front(id: String) -> void:
+	if not GameState.debug_enabled or _fronts == null or player == null:
+		return
+	var to: Vector3 = _fronts.front_view(id)
+	var look: Vector3 = _fronts.front_target(id)
+	player.teleport_look(to, look)
+	player.flying = false
+	# holofote de teste: as frentes ficam longe dos postes e a captura sairia preta
+	var lamp := OmniLight3D.new()
+	lamp.position = to + Vector3(0, 4.0, 0)
+	lamp.light_color = Color(1.0, 0.86, 0.66)
+	lamp.light_energy = 9.0
+	lamp.omni_range = 34.0
+	add_child(lamp)
+	var fill := OmniLight3D.new()
+	fill.position = look + Vector3(0, 3.0, 0)
+	fill.light_color = Color(0.72, 0.84, 1.0)
+	fill.light_energy = 5.0
+	fill.omni_range = 26.0
+	add_child(fill)
+	GameState.clock_minutes = maxi(GameState.clock_minutes, 23 * 60 + 45)
+	if hud:
+		var n := 0
+		for e in get_tree().get_nodes_in_group("enemies"):
+			if (e as Node3D).global_position.distance_to(look) < 22.0:
+				n += 1
+		hud.show_line("TESTE", "Frente %s carregada. %d guarda(s) na área." % [id, n], 5.0)
+
+
+func _build_street_life() -> void:	# lanterninhas dos carros parados e a luz que sobra delas no chão
 	var red := StandardMaterial3D.new()
 	red.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	red.albedo_color = Color(0.85, 0.10, 0.08)

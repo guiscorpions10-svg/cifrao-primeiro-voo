@@ -178,8 +178,29 @@ não pega quem voa, derrota por casco, vitória, 100% e a tela final).
 ## Ferramentas de teste
 
 F9 (pular para o objetivo), F10 (curto no cabo) e os parâmetros de URL
-(`?done=...`, `?mission=...`, `?style=...`, `?cine=...`) só funcionam com
-`?dev=1` na URL. Sem isso a versão publicada começa no menu e não pula nada.
+(`?done=...`, `?mission=...`, `?style=...`, `?cine=...`, `?front=...`) só
+funcionam com `?dev=1` na URL. Sem isso a versão publicada começa no menu e
+não pula nada.
+
+`?mission=m09&front=school` (ou `sub`, `gate`) cai direto na frente da M09,
+olhando para ela, com holofote de teste. Serve para conferir o palco sem andar
+1 km a 1 FPS na VM.
+
+## Texturas e custo do cenário
+
+Os mapas de normal, sujeira e poça ficam em `art/textures/` (256×256, gerados
+por `tools/gen_textures.py`, sem asset externo). As sombras usam bias 0,015 e
+normal bias 2,6: sem a sombra colada no pé e sem serrilhado.
+
+Medida com `tests/check_visual_cost.gd` (rua montada, headless):
+
+| | luzes | com sombra | malhas | triângulos | pck |
+|---|---|---|---|---|---|
+| antes do 2º lote | 55 | 11 | 653 | 195.264 | 2,77 MB |
+| depois | 55 | 11 | 664 | 195.376 | 3,07 MB |
+
+Celular: no link web, se o aparelho tem toque e o jogador nunca escolheu
+qualidade, o jogo começa em `medio` (sombra 2048, sem SSIL/volumétrico).
 
 ## Cenas cinematográficas
 

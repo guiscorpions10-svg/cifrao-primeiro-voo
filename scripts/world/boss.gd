@@ -46,6 +46,10 @@ var _speed := 3.2
 func _ready() -> void:
 	add_to_group("enemies")
 	_build()
+	var cs := ContactShadow.new()
+	cs.name = "ContactShadow"
+	get_parent().add_child(cs)
+	cs.follow(self, 1.9, 0.04)
 
 
 func _build() -> void:
