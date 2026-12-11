@@ -22,17 +22,24 @@ jobs:
 
       - name: Baixar o pacote do projeto
         run: |
-          URL=https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-          code=$(curl -sL -A "$UA" -o /tmp/fonte.zip -w '%{http_code}' "$URL")
-          echo "http=$code"
-          ls -l /tmp/fonte.zip || true
-          file /tmp/fonte.zip || true
-          if [ "$code" != "200" ]; then
-            echo "Falhou o download: $code"
+          ok=0
+          for URL in \
+            https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip \
+            https://tmpfiles.org/dl/wLALFLjyBInm/cifrao-fonte.zip
+          do
+            code=$(curl -sL -A "$UA" -o /tmp/fonte.zip -w '%{http_code}' "$URL" || echo 000)
+            echo "$URL -> $code"
+            if [ "$code" = "200" ] && unzip -t /tmp/fonte.zip > /dev/null 2>&1; then
+              ok=1
+              break
+            fi
+          done
+          if [ "$ok" != "1" ]; then
+            echo "Nenhum espelho respondeu com um zip válido."
             exit 1
           fi
-          unzip -t /tmp/fonte.zip | tail -2
+          ls -l /tmp/fonte.zip
 
       - name: Extrair
         run: |
