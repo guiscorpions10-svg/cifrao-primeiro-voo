@@ -22,12 +22,17 @@ jobs:
 
       - name: Baixar o pacote do projeto
         run: |
-          curl -fL --retry 3 -o /tmp/fonte.zip \
-            https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip
-          ls -l /tmp/fonte.zip
-          file /tmp/fonte.zip
-          unzip -t /tmp/fonte.zip | tail -3
-          df -h / | tail -1
+          URL=https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          code=$(curl -sL -A "$UA" -o /tmp/fonte.zip -w '%{http_code}' "$URL")
+          echo "http=$code"
+          ls -l /tmp/fonte.zip || true
+          file /tmp/fonte.zip || true
+          if [ "$code" != "200" ]; then
+            echo "Falhou o download: $code"
+            exit 1
+          fi
+          unzip -t /tmp/fonte.zip | tail -2
 
       - name: Extrair
         run: |
