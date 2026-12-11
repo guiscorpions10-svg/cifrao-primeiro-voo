@@ -421,6 +421,11 @@ func _build_settings() -> void:
 		GameState.invert_y = on
 		GameState.save_settings())
 
+	_settings_toggle("VOZ", GameState.voice_enabled, func(on: bool) -> void:
+		GameState.voice_enabled = on
+		GameState.save_settings()
+		GameState.apply_settings())
+
 	_settings_toggle("CENAS CINEMATOGRÁFICAS", GameState.cinematics_enabled, func(on: bool) -> void:
 		GameState.cinematics_enabled = on
 		GameState.save_settings())

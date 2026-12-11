@@ -313,12 +313,27 @@ Atualizar:
 # re-sincronizar site/public a partir de build/web e redeploy (ver web/README.md)
 ```
 
-## Voz (teste, ainda não no jogo)
+## Voz
 
-Três falas de teste em `art/voz_teste/` (`.ogg`, 22 kHz mono), geradas offline
-com o Piper 1.3: voz `faber` no Cláudio, `jeff` no Leo e `cadu` na Espinela.
-O jogo **não** toca esses arquivos ainda. Caixas de diálogo e cenas seguem só
-com legenda até a voz ser aprovada.
+Voz em pt-BR gerada offline com o Piper 1.3 (`tools/gen_voice.py`), 22 kHz mono.
+Vozes aprovadas pelo autor: `faber` no Cláudio, `jeff` no Leo, `cadu` na Espinela.
+
+- `audio/voz/*.ogg`: 166 falas (todas as de `data/claudio_lines.json`, as 39
+das cutscenes de `data/cutscenes.json` e a cobrança do Espinela na M05).
+- `data/voice.json`: mapa `"QUEM|texto"` → arquivo e duração. O autoload `Voice`
+lê esse mapa; texto sem entrada fica só na legenda.
+- Espinela fala corrido (`length_scale` 0,88 e pausa máxima de 55 ms);
+Cláudio e Leo usam o ritmo normal. As demais falas (Cleide, Sovereign, Sarn,
+Vavá, o chefe) reaproveitam uma das três vozes, porque o Piper não tem voz
+feminina pt-BR.
+- Configurações → **VOZ** liga e desliga a fala (padrão ligado, salvo em
+`user://settings.cfg`). A voz sai no bus SFX, então o volume dos efeitos vale
+para ela.
+- Amostras em `art/voz_teste/`: `espinela_tabela.ogg` (antiga, pausada) e
+`espinela_tabela_v2.ogg` (nova, corrida).
+
+Regerar tudo: `/tmp/venv/bin/python tools/gen_voice.py` (ou `--missing` para só
+o que falta). Teste: `tests/check_voice.gd`.
 
 ## Código-fonte neste repositório
 

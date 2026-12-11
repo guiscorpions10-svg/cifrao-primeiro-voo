@@ -860,7 +860,8 @@ func show_line(speaker: String, text: String, seconds: float = 6.0) -> void:
 	subtitle_who.text = speaker
 	subtitle.text = text
 	subtitle_panel.visible = true
-	_subtitle_timer = seconds
+	var spoken := Voice.play(speaker, text)
+	_subtitle_timer = maxf(seconds, spoken + 0.4) if spoken > 0.0 else seconds
 
 
 func _build_hint(root: Control) -> void:

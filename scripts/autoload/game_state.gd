@@ -110,6 +110,8 @@ var cinematics_enabled := true
 var camera_smoothing := 0.35   # 0 = seco, 1 = cinematográfico
 var music_volume := 0.75
 var sfx_volume := 0.95
+## Voz gravada nas falas. Desligada, fica só a legenda.
+var voice_enabled := true
 var pending_scene := ""
 
 ## Progresso do capítulo 1 (10 missões do roteiro). A lista é a fonte única do
@@ -195,6 +197,10 @@ func _auto_quality() -> void:
 func apply_settings() -> void:
 	_set_bus_volume("Music", music_volume)
 	_set_bus_volume("SFX", sfx_volume)
+	if not voice_enabled:
+		var v := get_node_or_null("/root/Voice")
+		if v != null:
+			v.call("stop")
 	apply_display()
 	settings_changed.emit()
 
@@ -284,6 +290,7 @@ func save_settings() -> void:
 	cfg.set_value("video", "cinematics", cinematics_enabled)
 	cfg.set_value("audio", "music", music_volume)
 	cfg.set_value("audio", "sfx", sfx_volume)
+	cfg.set_value("audio", "voice", voice_enabled)
 	cfg.set_value("input", "sensitivity", sensitivity)
 	cfg.set_value("input", "pad_sensitivity", pad_sensitivity)
 	cfg.set_value("input", "invert_y", invert_y)
@@ -300,6 +307,7 @@ func load_settings() -> void:
 	cinematics_enabled = bool(cfg.get_value("video", "cinematics", cinematics_enabled))
 	music_volume = float(cfg.get_value("audio", "music", music_volume))
 	sfx_volume = float(cfg.get_value("audio", "sfx", sfx_volume))
+	voice_enabled = bool(cfg.get_value("audio", "voice", voice_enabled))
 	sensitivity = float(cfg.get_value("input", "sensitivity", sensitivity))
 	pad_sensitivity = float(cfg.get_value("input", "pad_sensitivity", pad_sensitivity))
 	invert_y = bool(cfg.get_value("input", "invert_y", invert_y))

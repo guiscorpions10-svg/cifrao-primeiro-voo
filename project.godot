@@ -16,6 +16,7 @@ config/icon="res://icon.svg"
 
 GameState="*res://scripts/autoload/game_state.gd"
 Claudio="*res://scripts/autoload/claudio.gd"
+Voice="*res://scripts/autoload/voice.gd"
 Audio="*res://scripts/autoload/audio.gd"
 Mission="*res://scripts/autoload/mission_manager.gd"
 Cinema="*res://scripts/cinema/cinema.gd"

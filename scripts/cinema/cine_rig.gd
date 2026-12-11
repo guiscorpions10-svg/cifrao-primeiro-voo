@@ -245,6 +245,9 @@ func say(who: String, text: String, hold: float = 4.0) -> void:
 	_sub_text.text = text
 	_sub.visible = true
 	_say_t = maxf(hold, 1.6)
+	var spoken := Voice.play(who, text)
+	if spoken > 0.0:
+		_say_t = maxf(_say_t, spoken + 0.5)
 	Audio.play("ui", -26.0, 1.55)
 	var tw := create_tween()
 	tw.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)

@@ -7,6 +7,7 @@ signal closed
 var _quality: OptionButton
 var _music: HSlider
 var _sfx: HSlider
+var _voice: CheckButton
 var _sens: HSlider
 var _music_value: Label
 var _sfx_value: Label
@@ -31,7 +32,7 @@ func _build() -> void:
 
 	var panel := PanelContainer.new()
 	panel.position = Vector2(460, 215)
-	panel.size = Vector2(680, 470)
+	panel.size = Vector2(680, 528)
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = Color(0.045, 0.055, 0.065, 0.97)
 	sb.border_color = Color(0.28, 0.55, 0.66, 0.45)
@@ -79,6 +80,14 @@ func _build() -> void:
 	var srow := _row(vbox, "EFEITOS")
 	_sfx = _slider(srow, _sfx_value, 0, 100, 1)
 	_sfx.value_changed.connect(_on_sfx)
+
+	# voz das falas: desligada, fica só a legenda
+	var vrow := _row(vbox, "VOZ")
+	_voice = CheckButton.new()
+	_voice.text = "FALAS FALADAS"
+	_voice.custom_minimum_size = Vector2(220, 38)
+	_voice.toggled.connect(_on_voice)
+	vrow.add_child(_voice)
 
 	_sens_value = Label.new()
 	var arow := _row(vbox, "SENSIBILIDADE")
@@ -140,6 +149,7 @@ func refresh() -> void:
 	_quality.selected = idx if idx >= 0 else 2
 	_music.value = GameState.music_volume * 100.0
 	_sfx.value = GameState.sfx_volume * 100.0
+	_voice.button_pressed = GameState.voice_enabled
 	_sens.value = GameState.sensitivity * 100.0
 	_update_labels()
 
@@ -165,6 +175,12 @@ func _on_sfx(v: float) -> void:
 	GameState.sfx_volume = v / 100.0
 	GameState.apply_settings()
 	_update_labels()
+
+
+func _on_voice(on: bool) -> void:
+	GameState.voice_enabled = on
+	GameState.apply_settings()
+	GameState.save_settings()
 
 
 func _on_sens(v: float) -> void:

@@ -518,6 +518,8 @@ func _choose_debt(kind: String) -> void:
 			GameState.debt_choice = "quitada" if GameState.debt == 0 else "parcial"
 			GameState.money_changed.emit(GameState.money)
 			Claudio.say("m05_step4", true, true)
+			# a fala do Espinela na porta (voz cadu, ritmo corrido)
+			Voice.play("ESPINELA", "Pagou adiantado. Anotado. Isso te dá crédito, garoto — e crédito é a única coisa que eu vendo.")
 			status_label.text = "Pagou adiantado. O Espinela anotou: crédito."
 		"parcel":
 			var part := mini(1200, GameState.money)

@@ -1,0 +1,832 @@
+{
+ "CLÁUDIO|A Cleide está no telhado do bar com um pedaço de pizza. Ela está olhando para o senhor.": {
+  "file": "audio/voz/claudio_56d8d788ce.ogg",
+  "dur": 4.79,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A Cleide mandou recado: 'desce daí e me ajuda com a caixa d'água'. Bom dia de trabalho.": {
+  "file": "audio/voz/claudio_9c64feb7f6.ogg",
+  "dur": 5.33,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A armadura está no cavalete. Falta o primeiro parafuso — e coragem.": {
+  "file": "audio/voz/claudio_5897ec5e40.ogg",
+  "dur": 4.21,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A armadura só veste aqui, chefe. Fora desta porta ela é peso morto.": {
+  "file": "audio/voz/claudio_bc46e18997.ogg",
+  "dur": 4.24,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A bancada parou no meio. O senhor pode voltar quando quiser: a sucata não anda.": {
+  "file": "audio/voz/claudio_f5239cee3a.ogg",
+  "dur": 4.8,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A cidade acorda com a torre em chamas. O noticiário vai dizer 'incêndio em obra irregular'. Sempre dizem.": {
+  "file": "audio/voz/claudio_0bcd15e30e.ogg",
+  "dur": 6.28,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A conversa terminou antes de ela olhar a placa. Sem protocolo, o senhor é só um menino com uma foto tremida.": {
+  "file": "audio/voz/claudio_0532467929.ogg",
+  "dur": 5.9,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A câmera viu o senhor. O saguão inteiro acendeu em vermelho. Isso não é stealth, é apresentação.": {
+  "file": "audio/voz/claudio_c6e8c95565.ogg",
+  "dur": 6.09,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A foto saiu tremida ou o senhor saiu do ângulo. Sem imagem, não há prova. Só um menino voando de madrugada.": {
+  "file": "audio/voz/claudio_f917df79ae.ogg",
+  "dur": 7.07,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A foto sozinha é deepfake. O áudio sozinho é gravação não identificada. O mapa é mapa de cidade. A placa de plasma é a única coisa que ela não consegue explicar.": {
+  "file": "audio/voz/claudio_5496569151.ogg",
+  "dur": 10.32,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A frente que ficou sem o senhor acabou de acontecer. Eu não tenho como desfazer.": {
+  "file": "audio/voz/claudio_daafc1466f.ogg",
+  "dur": 4.36,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|A vila está de pé. Seis mil casas e nenhum abrigo, e o senhor chegou antes.": {
+  "file": "audio/voz/claudio_e142776a1d.ogg",
+  "dur": 4.93,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Acelere inclinando o corpo. Deitado o senhor voa. Em pé, o senhor só flutua. É simples e o senhor vai errar.": {
+  "file": "audio/voz/claudio_25a552f1b3.ogg",
+  "dur": 7.57,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Alarme na torre. Seguranças na garagem em vinte segundos. A fatura do Espinela não espera a nossa fuga.": {
+  "file": "audio/voz/claudio_993ff0cc89.ogg",
+  "dur": 6.75,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Alarme. Alarme. Setor setenta e quatro comprometido. Chefe, corra.": {
+  "file": "audio/voz/claudio_e4ed923e23.ogg",
+  "dur": 5.59,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Altitude de sessenta metros. O vento aqui em cima é outro. Cuidado com a linha de transmissão.": {
+  "file": "audio/voz/claudio_0f45852c99.ogg",
+  "dur": 6.3,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Alvo no chão. Eu não vou dizer 'muito bem' porque o senhor não precisa que eu diga.": {
+  "file": "audio/voz/claudio_670bc30836.ogg",
+  "dur": 4.05,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Alçapão do duto no centro do telhado. O senhor vai ouvir três grades: servidores, copa e conselho.": {
+  "file": "audio/voz/claudio_01df0fd2c7.ogg",
+  "dur": 6.19,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Arquivo salvo. Meia-noite. Eu recomendo sair agora e ligar para alguém. A lista é curta.": {
+  "file": "audio/voz/claudio_592e6afc0b.ogg",
+  "dur": 6.28,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|As três frentes caíram. Eu escolhi a rota por número de vidas e cheguei tarde nas três. Isso vai no relatório.": {
+  "file": "audio/voz/claudio_8c6f63583c.ogg",
+  "dur": 7.11,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Atenção. Linha energizada atravessando a rota.": {
+  "file": "audio/voz/claudio_8ccc1d4c8a.ogg",
+  "dur": 3.05,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bancada livre. Se o senhor me passar a chave de dez, eu abro um chamado para o para-brisa rachado.": {
+  "file": "audio/voz/claudio_c00df46865.ogg",
+  "dur": 5.54,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bancada, vinte e uma e cinquenta e oito. A armadura está no chão com o peito amassado. O Nivaldo está na porta e não vai perguntar de onde veio o plasma.": {
+  "file": "audio/voz/claudio_35205f6a79.ogg",
+  "dur": 8.75,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bate no núcleo do peito, chefe. E quando ele levantar o machado, sai do chão.": {
+  "file": "audio/voz/claudio_fcd043b108.ogg",
+  "dur": 4.46,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bateria baixa. Pouse na rua e não olhe para trás. O prédio é problema do seguro.": {
+  "file": "audio/voz/claudio_43c7ee5ac4.ogg",
+  "dur": 5.74,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bateria em vinte por cento. Autonomia: trinta segundos. Eu já avisei. Está registrado.": {
+  "file": "audio/voz/claudio_c55141cea5.ogg",
+  "dur": 6.74,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bateria zero. Eu estou desligando. Não é escolha. É matemática.": {
+  "file": "audio/voz/claudio_3875d1734a.ogg",
+  "dur": 5.46,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bateria zero. Motor cortado. O senhor tem três segundos de queda controlada e nenhuma dignidade.": {
+  "file": "audio/voz/claudio_d723902053.ogg",
+  "dur": 6.53,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bom dia, chefe. ...eles não foram embora. Eles foram para outro lugar.": {
+  "file": "audio/voz/claudio_d143991f24.ogg",
+  "dur": 4.59,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Bom dia. Sou o CLÁUDIO, seu assistente. Detectei quarenta e uma falhas críticas. Vamos começar pela número um?": {
+  "file": "audio/voz/claudio_60235f5cc7.ogg",
+  "dur": 7.72,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Cabo de treze vírgula oito quilovolts. Você acabou de virar parte do circuito. Motor reiniciando.": {
+  "file": "audio/voz/claudio_651231ee05.ogg",
+  "dur": 6.27,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Caiu. Reparei que ele não tinha rosto humano. Isso vai ficar na minha memória por muito tempo.": {
+  "file": "audio/voz/claudio_2299f8e421.ogg",
+  "dur": 5.53,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Canal da portaria aberto. Quatro seguranças no prédio e nenhum precisa ser nocauteado. Prefiro assim.": {
+  "file": "audio/voz/claudio_2fa47a45f3.ogg",
+  "dur": 6.38,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Casco em quarenta e um por cento. Tanque para seis minutos. Escolha bem a próxima curva.": {
+  "file": "audio/voz/claudio_4c21c45a5c.ogg",
+  "dur": 5.59,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Casco no limite. A armadura desligou antes da rua. Eu registrei o ponto exato para o relatório.": {
+  "file": "audio/voz/claudio_e5b1d9a894.ogg",
+  "dur": 6.35,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Chamado 47 aberto. Prioritário. ...eu volto.": {
+  "file": "audio/voz/claudio_9f6427df27.ogg",
+  "dur": 4.11,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Chamado 47 encerrado. Eu estou aqui.": {
+  "file": "audio/voz/claudio_841ec3fd6b.ogg",
+  "dur": 3.17,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Chefe, o senhor está no meio da Avenida Corretora com o casco rachado e o tanque baixo. Vou desligar o ar do traje. Vai ficar quente.": {
+  "file": "audio/voz/claudio_42c85817eb.ogg",
+  "dur": 8.4,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Chefe, o tanque está no osso. Procure um telhado ou aceite o asfalto.": {
+  "file": "audio/voz/claudio_1940c204ee.ogg",
+  "dur": 4.49,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Chefe. Eles não estão atirando no senhor. Estão atirando no seu bairro para o senhor aparecer.": {
+  "file": "audio/voz/claudio_106328dda1.ogg",
+  "dur": 5.71,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Chefe. Três ocorrências simultâneas. Escola: sessenta pessoas, duas saídas obstruídas. Subestação: quatorze pacientes na UTI. Doca: a cidade inteira em quarenta minutos, se aquele portão ficar aberto.": {
+  "file": "audio/voz/claudio_26900b5c80.ogg",
+  "dur": 14.22,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Cofre aberto. Quarenta e seis mil e quinhentos. Desça e saia pelo mesmo portão.": {
+  "file": "audio/voz/claudio_cb9367b6fd.ogg",
+  "dur": 5.37,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Colisão detectada. Casco abaixo do previsto. Isso foi o cabo, não foi? Sempre é o cabo.": {
+  "file": "audio/voz/claudio_8654c7fc6a.ogg",
+  "dur": 6.88,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Contato. Um metro e setenta, armadura escura, visor ciano. Fuzil compacto. Isso não é da Guarda Municipal.": {
+  "file": "audio/voz/claudio_e60f018cc4.ogg",
+  "dur": 8.23,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Curto no cabo. Isso não foi o vento, foi você. Desvia do fio da próxima vez.": {
+  "file": "audio/voz/claudio_4d56f36830.ogg",
+  "dur": 5.64,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Disjuntor aberto. A pele holográfica caiu. O senhor tem seis segundos e precisa estar parado: propulsor ligado treme a foto.": {
+  "file": "audio/voz/claudio_ac05a991a4.ogg",
+  "dur": 8.05,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Duas frentes de pé. A terceira o senhor vai carregar. Nenhuma recompensa em dinheiro, chefe. Só a cidade vendo.": {
+  "file": "audio/voz/claudio_dc23c24e83.ogg",
+  "dur": 7.47,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Dívida resolvida, armadura em cem por cento e eu com voz inteira. Chefe, eu tenho uma sugestão. O senhor não vai gostar.": {
+  "file": "audio/voz/claudio_ce9e9ee277.ogg",
+  "dur": 7.41,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Ele vai sair do prédio blindado. É a única chance de uma foto que preste. O tanque vai no limite.": {
+  "file": "audio/voz/claudio_5e779c6337.ogg",
+  "dur": 6.12,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Escola primeiro. Escola sempre primeiro.": {
+  "file": "audio/voz/claudio_1e6bcfa1b2.ogg",
+  "dur": 2.76,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Escola primeiro? Escola sempre primeiro. Ou a UTI. Ou o portão. Eu não consigo escolher por você. Tecnicamente eu consigo. Eu não vou.": {
+  "file": "audio/voz/claudio_04d41a70ad.ogg",
+  "dur": 10.65,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Estou aqui. Continuo aqui. É o meu trabalho e eu faço bem.": {
+  "file": "audio/voz/claudio_8d880ac828.ogg",
+  "dur": 4.45,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Eu não consigo escolher por você. Tecnicamente eu consigo. Eu não vou.": {
+  "file": "audio/voz/claudio_7e71db59fa.ogg",
+  "dur": 4.61,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Eu queria isso há catorze meses. Não sabia que era isso que eu queria.": {
+  "file": "audio/voz/claudio_127b27e7ae.ogg",
+  "dur": 3.79,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Eu registrei a falha. O senhor prefere tentar de novo ou ouvir quanto custou?": {
+  "file": "audio/voz/claudio_bcf96faf58.ogg",
+  "dur": 4.58,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Eu vou ler as três e o senhor escolhe duas. Eu não consigo cobrir as três.": {
+  "file": "audio/voz/claudio_d1e8df6ac4.ogg",
+  "dur": 4.32,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Fim do primeiro voo. O segundo começa quando o senhor quiser.": {
+  "file": "audio/voz/claudio_b6b781df34.ogg",
+  "dur": 3.47,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Frente coberta. A terceira vai acontecer e eu vou registrar cada segundo dela.": {
+  "file": "audio/voz/claudio_11818ae8d0.ogg",
+  "dur": 4.77,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Gravação em curso. A primeira grade é a sala de servidores. Isso é ruído de máquina, não de gente.": {
+  "file": "audio/voz/claudio_c3bd99c6c8.ogg",
+  "dur": 6.51,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Gravação interrompida. O duto ficou quente e o senhor ficou sem ângulo. Nada foi salvo.": {
+  "file": "audio/voz/claudio_b20f10b4b7.ogg",
+  "dur": 6.12,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Ignição confirmada. Consumo alto. Estamos no ar em três, dois...": {
+  "file": "audio/voz/claudio_bb368eda0c.ogg",
+  "dur": 4.84,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Ignição confirmada. Consumo alto. Faísca no cinto. Está tudo dentro do previsto — o previsto era cair.": {
+  "file": "audio/voz/claudio_0189cd4875.ogg",
+  "dur": 7.5,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Ignição confirmada. Consumo: alto. Sem cobrança de seguro, porque não existe seguro.": {
+  "file": "audio/voz/claudio_4807a8a85f.ogg",
+  "dur": 6.06,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Impacto de plasma. Casco caindo. Chefe, ele está recarregando. Use esses quatro segundos.": {
+  "file": "audio/voz/claudio_398511dce7.ogg",
+  "dur": 6.99,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Impacto. Eu abri um chamado de número quarenta e um. O senhor não precisa assinar.": {
+  "file": "audio/voz/claudio_d4fb2f14b6.ogg",
+  "dur": 5.42,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Isso não é efeito especial. Eu vou precisar de todos os minutos que o senhor tiver.": {
+  "file": "audio/voz/claudio_db6442517c.ogg",
+  "dur": 4.77,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Isso remove minha restrição de protocolo. Eu posso... discordar do senhor.": {
+  "file": "audio/voz/claudio_7b222782c4.ogg",
+  "dur": 4.19,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Laser cortado. Desça até a janela do décimo segundo. Eu marco em verde.": {
+  "file": "audio/voz/claudio_f465905cd0.ogg",
+  "dur": 5.02,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Laser no casco. Doze por segundo. Saia da linha ou corte o painel.": {
+  "file": "audio/voz/claudio_59481d9f92.ogg",
+  "dur": 5.15,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Levanta, chefe. Ainda tem gente acordada nessa cidade.": {
+  "file": "audio/voz/claudio_20ad963a3c.ogg",
+  "dur": 3.76,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Levei um tiro no casco. Não é grave. Ainda. Corra para o lado, não para frente.": {
+  "file": "audio/voz/claudio_af5cebe9e2.ogg",
+  "dur": 6.18,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Mapa aberto. Casa, missão e o lugar que o senhor ainda não devia conhecer. Eu marquei tudo.": {
+  "file": "audio/voz/claudio_896814d16e.ogg",
+  "dur": 5.92,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Mara, na rádio: 'Garoto. Se você estiver ouvindo... a Vila Esperança está sem viatura. Eu não tenho o que mandar.'": {
+  "file": "audio/voz/claudio_65f3cdd8d2.ogg",
+  "dur": 6.5,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Meia-noite. Linha branca de trezentos metros em cima do banco. O som é de metal arranhando metal.": {
+  "file": "audio/voz/claudio_76560f3347.ogg",
+  "dur": 6.15,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Missão interrompida. Ninguém morreu, mas a fatura não espera.": {
+  "file": "audio/voz/claudio_aef49bba92.ogg",
+  "dur": 3.93,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Montagem concluída. O senhor está com trezentos quilos de sucata nas costas e um sorriso de criança.": {
+  "file": "audio/voz/claudio_54a37bb4be.ogg",
+  "dur": 5.94,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Míssil um para a escola, quarenta e cinco segundos. Míssil dois para o posto, cinquenta e cinco. Míssil três para o transformador do hospital, sessenta.": {
+  "file": "audio/voz/claudio_1b327fad11.ogg",
+  "dur": 8.73,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|No chão. Casco íntegro. Eu vou fingir que não vi o senhor fechar os olhos.": {
+  "file": "audio/voz/claudio_b1595c40bd.ogg",
+  "dur": 4.86,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Nome registrado. Vou usar esse nome até o senhor me pedir para parar.": {
+  "file": "audio/voz/claudio_f0841b0431.ogg",
+  "dur": 4.01,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Nós estamos no ar em três, dois… o senhor já subiu. Bom.": {
+  "file": "audio/voz/claudio_66e31f63e3.ogg",
+  "dur": 3.66,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O Espinela está na porta com o caderno. Pagar tudo, pagar a parcela ou não pagar. Não existe opção sem consequência.": {
+  "file": "audio/voz/claudio_5f988c694d.ogg",
+  "dur": 7.43,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O Vavá pagou quatro mil e quinhentos pela foto com exclusividade. Ele vai dizer que foi ideia dele.": {
+  "file": "audio/voz/claudio_30a47bc556.ogg",
+  "dur": 5.4,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O celular do homem saiu da torre às vinte e duas e quarenta, em comboio, para a Doca Seca. Inspeção de carga, dizem.": {
+  "file": "audio/voz/claudio_56b2d8a077.ogg",
+  "dur": 7.41,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O curto derreteu a fiação do propulsor esquerdo. O senhor vai voar torto. Corrija com o corpo.": {
+  "file": "audio/voz/claudio_6db238e1ac.ogg",
+  "dur": 6.0,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O senhor caiu antes da hora. Eu não consigo levantar essa armadura sozinho.": {
+  "file": "audio/voz/claudio_911e5915e9.ogg",
+  "dur": 4.05,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O senhor está acima dos prédios. A cidade fica bonita quando ninguém vê a conta de luz.": {
+  "file": "audio/voz/claudio_203c19f397.ogg",
+  "dur": 5.36,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O senhor não foi embora. Está no telhado com o dinheiro na mochila, olhando o duto. Eu posso ficar quieto, se quiser.": {
+  "file": "audio/voz/claudio_30809ed607.ogg",
+  "dur": 6.96,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O senhor queria uma prova. Aqui está ela, atrás de seis centímetros de vidro.": {
+  "file": "audio/voz/claudio_0817a3efda.ogg",
+  "dur": 4.82,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O senhor saiu como suspeito, com a única cópia da prova no bolso. Isso é ruim e é o melhor que dava para fazer.": {
+  "file": "audio/voz/claudio_678e14f651.ogg",
+  "dur": 6.35,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O senhor tem um segundo e meio. Sugiro usar.": {
+  "file": "audio/voz/claudio_6ad21018ab.ogg",
+  "dur": 2.83,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|O telefone da recepção tocou. É o Rubem Tavares: 'vandalismo, doutora, é um menor com problema'. Ela vai acreditar no telefone.": {
+  "file": "audio/voz/claudio_6983e2f8da.ogg",
+  "dur": 8.03,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Os três chegaram. A escola, o posto e o transformador. Eu registrei a hora exata de cada impacto.": {
+  "file": "audio/voz/claudio_e3de7b3457.ogg",
+  "dur": 6.4,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Peitoral travado. Ombros, quatro pontos cada. Não respire fundo ainda.": {
+  "file": "audio/voz/claudio_792a29ba47.ogg",
+  "dur": 5.1,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Peça instalada. Teste de torque aprovado. O senhor tem mão boa para sucata, chefe.": {
+  "file": "audio/voz/claudio_3788ab4a71.ogg",
+  "dur": 5.76,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Peça nova, banco velho. Está dentro do tolerável.": {
+  "file": "audio/voz/claudio_fc8d6d235d.ogg",
+  "dur": 3.44,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Portão energizado. Encoste e use o pulso: a faísca corta a alimentação. O barulho depende da sua armadura.": {
+  "file": "audio/voz/claudio_2d292f5773.ogg",
+  "dur": 7.02,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Postado. Doze compartilhamentos. Quatrocentos. Nove mil. Chefe, está no trending.": {
+  "file": "audio/voz/claudio_348708a6b8.ogg",
+  "dur": 7.43,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Pouso dentro do alvo. A laje aguentou. O bar, aparentemente, também.": {
+  "file": "audio/voz/claudio_a01e044f3c.ogg",
+  "dur": 5.04,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Pouso registrado. Joelho no chão, mão no asfalto. Ficou bonito. Não repita de tanque vazio.": {
+  "file": "audio/voz/claudio_91539e94a6.ogg",
+  "dur": 7.06,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Primeiro voo pago. Mil e duzentos no caixa, e o Espinela recebeu a mensagem sem precisar ligar.": {
+  "file": "audio/voz/claudio_8689249bb9.ogg",
+  "dur": 5.72,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Primeiro voo registrado. O para-brisa rachado é o único problema. Por enquanto.": {
+  "file": "audio/voz/claudio_16334e7348.ogg",
+  "dur": 5.23,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Primeiro voo registrado. Suba quarenta centímetros. Devagar. O senhor não é um avião, é uma pessoa com dois motores.": {
+  "file": "audio/voz/claudio_594cdceec5.ogg",
+  "dur": 8.18,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Primeiro voo registrado. Vou abrir um chamado para o para-brisa rachado. É o único. Por enquanto.": {
+  "file": "audio/voz/claudio_de373965db.ogg",
+  "dur": 6.78,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Propulsor, visor e chapa do peito. Seis minutos cada. O senhor tem mão boa para sucata, chefe.": {
+  "file": "audio/voz/claudio_a4728be6ab.ogg",
+  "dur": 6.6,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Protocolo quatro quatro sete um B. Ela vai encaminhar para análise. A Sovereign registrou boletim contra o senhor às vinte e três e trinta e um.": {
+  "file": "audio/voz/claudio_6928d9fd9b.ogg",
+  "dur": 8.75,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Prova não serve para quem não quer ver. Mas prova viraliza.": {
+  "file": "audio/voz/claudio_0a3234d938.ogg",
+  "dur": 3.43,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Pátio quatro. A subestação velha ainda alimenta os refletores. O senhor conhece essa caixa melhor que o eletricista deles.": {
+  "file": "audio/voz/claudio_9a1eccd58c.ogg",
+  "dur": 7.65,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Quarenta e seis mil e quinhentos no caixa. Não dá nem para a metade. Dá para a metade mais importante: a do juros.": {
+  "file": "audio/voz/claudio_7daaceffc4.ogg",
+  "dur": 7.33,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Quarto Distrito, estacionamento dos fundos. A armadura está quente e o celular ainda tem a gravação.": {
+  "file": "audio/voz/claudio_600e8fb667.ogg",
+  "dur": 6.1,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Quatro minutos e doze segundos de áudio e vídeo. Saia pelo alçapão. Devagar.": {
+  "file": "audio/voz/claudio_717a2f85f8.ogg",
+  "dur": 5.59,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Recepção. Ela já viu o senhor entrar: no Furtivo ninguém viu; no Pesado o vidro da porta foi embora. Escolha o que mostrar e em que ordem.": {
+  "file": "audio/voz/claudio_ab1cf3bcdd.ogg",
+  "dur": 8.23,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Recomendo saída imediata. Eles não estão olhando para o senhor. Ainda.": {
+  "file": "audio/voz/claudio_36ae5e69f1.ogg",
+  "dur": 4.84,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Rua da Vala, vinte e uma e dez. O senhor tem uma hora e cinquenta até a meia-noite. Não gaste tudo voando em círculo.": {
+  "file": "audio/voz/claudio_f468feddbf.ogg",
+  "dur": 7.35,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Rádio da polícia ligada. A partir de agora toca baixinho no seu HUD. Mara: 'meia-noite eu vou estar aqui, com o mesmo efetivo'.": {
+  "file": "audio/voz/claudio_387be5419d.ogg",
+  "dur": 7.85,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Saguão limpo. A câmera gira a cada nove segundos. Voe pelo vão e não encoste no piso do oitavo.": {
+  "file": "audio/voz/claudio_df22d8e691.ogg",
+  "dur": 6.17,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Saldo insuficiente. O senhor tem menos dinheiro que parafuso. Eu recomendo vender alguma coisa.": {
+  "file": "audio/voz/claudio_ace442bd96.ogg",
+  "dur": 5.93,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Saímos sem alarme. O senhor é bom nisso. Isso me preocupa.": {
+  "file": "audio/voz/claudio_cfdc7f9b5e.ogg",
+  "dur": 4.28,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Segunda grade: copa. Duas vozes. Uma delas tratou a outra por 'senhor diretor'. Eu não gostei do que isso quer dizer.": {
+  "file": "audio/voz/claudio_47461f5bf1.ogg",
+  "dur": 7.77,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Sem armadura o senhor não voa. Vá até a bancada.": {
+  "file": "audio/voz/claudio_92b821012e.ogg",
+  "dur": 3.03,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Sem carga. Pousando por conta própria. Eu não vou narrar isso.": {
+  "file": "audio/voz/claudio_149c78575c.ogg",
+  "dur": 4.17,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Sem combate, chefe. Aqui o verbo é entregar. A delegada se chama Mara e tem trinta e um homens para quatrocentas mil pessoas.": {
+  "file": "audio/voz/claudio_1110911d03.ogg",
+  "dur": 8.06,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Sessenta hertz no fundo da gravação. É o zumbido de uma subestação, o mesmo da torre. A âncora deles é elétrica, e meia-noite é a hora de menor carga.": {
+  "file": "audio/voz/claudio_5ff4d74b3e.ogg",
+  "dur": 9.13,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Setenta e quatro andares. O cofre está atrás do quadro, na parede do fundo. Sugiro não contar o dinheiro agora.": {
+  "file": "audio/voz/claudio_14504d7a6a.ogg",
+  "dur": 6.78,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Sistema em linha. Bateria em oitenta e quatro por cento. Isso é bom. Para os nossos padrões.": {
+  "file": "audio/voz/claudio_9d880e1efe.ogg",
+  "dur": 6.49,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Sucata vendida: seis mil e duzentos. E a Cleide filmou tudo do bar. O Vavá já está ao vivo.": {
+  "file": "audio/voz/claudio_de3c1e34cb.ogg",
+  "dur": 6.36,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Tem alguém de preto na esquina e ele não está esperando ônibus. Ele viu o senhor.": {
+  "file": "audio/voz/claudio_1eff5e1dc9.ogg",
+  "dur": 4.86,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Terceira grade: sala do conselho. Fique parado. Eu estou gravando tudo, mesmo o que o senhor não quer ouvir.": {
+  "file": "audio/voz/claudio_04c52b137e.ogg",
+  "dur": 6.59,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Torre Sovereign. Garagem na face sul, portão de serviço com fechadura eletrônica. Aviso: isto é crime.": {
+  "file": "audio/voz/claudio_b37e951e18.ogg",
+  "dur": 6.85,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Trava do peitoral fechada. Trava das pernas fechada. Eu recomendo não testar isso num telhado.": {
+  "file": "audio/voz/claudio_b2b7e84ff6.ogg",
+  "dur": 5.84,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Trezentos e onze mil visualizações. Eu acho que o senhor subestimou o tédio da internet.": {
+  "file": "audio/voz/claudio_76b9ce6a33.ogg",
+  "dur": 5.2,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Três assinaturas de voo saindo da Doca Seca. Baixas, lentas, em rota para a Vila Esperança. Não são drones de entrega.": {
+  "file": "audio/voz/claudio_80414ae2f6.ogg",
+  "dur": 7.63,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Três coisas, chefe, e o senhor escolhe a ordem: consertar, me melhorar e pagar o Espinela. Ele chega às vinte e duas e quarenta.": {
+  "file": "audio/voz/claudio_99e988f3ce.ogg",
+  "dur": 7.8,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Três lasers no corredor do trigésimo. Doze por segundo no casco. O painel do outro lado corta a linha.": {
+  "file": "audio/voz/claudio_409deaf115.ogg",
+  "dur": 6.42,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Três parafusos. O limitador sai com a tampa.": {
+  "file": "audio/voz/claudio_df53b6631e.ogg",
+  "dur": 3.14,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Três viaturas na Corretora. O senhor tem a rua, não tem o céu.": {
+  "file": "audio/voz/claudio_f459ad531f.ogg",
+  "dur": 3.94,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Upgrade concluído. Anotei o custo. O senhor não vai gostar de reler isso amanhã.": {
+  "file": "audio/voz/claudio_0b01b04645.ogg",
+  "dur": 5.26,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Vavá, ao vivo: 'É meia-noite em Santa Dalva e tem uma linha branca no céu. Alguém me diz que isso é efeito especial. Por favor.'": {
+  "file": "audio/voz/claudio_bdab73c30c.ogg",
+  "dur": 8.05,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Vendi uma cópia do áudio para o Vavá. Mil e oitocentos. Não me agradeça, foi ideia minha.": {
+  "file": "audio/voz/claudio_1b17663fa1.ogg",
+  "dur": 6.19,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Vinte e dois quilos de sucata, três placas de plasma e um núcleo. O Nivaldo paga trinta e oito mil.": {
+  "file": "audio/voz/claudio_82078e51f6.ogg",
+  "dur": 5.86,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Vinte e dois quilos de sucata, três placas de plasma e um núcleo. O Nivaldo pagou trinta e oito mil e pediu para não saber.": {
+  "file": "audio/voz/claudio_c378fdccf2.ogg",
+  "dur": 6.92,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Vinte e duas horas de bateria viraram vinte minutos. Eu já fiz a conta. Não gostei.": {
+  "file": "audio/voz/claudio_a99072048f.ogg",
+  "dur": 5.78,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Vinte e duas horas. A cidade baixou o volume. O senhor devia estar voltando.": {
+  "file": "audio/voz/claudio_5e4ba2e117.ogg",
+  "dur": 5.29,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Vinte e três e trinta. Chefe. Se o senhor tem um plano, é agora.": {
+  "file": "audio/voz/claudio_b9e5e7f0c3.ogg",
+  "dur": 4.79,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Visor alinhado. Está vendo melhor do que eu gostaria.": {
+  "file": "audio/voz/claudio_95502b9249.ogg",
+  "dur": 3.14,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Visor travado. Imagem nítida, carimbo de hora vinte e duas e cinquenta e quatro. Agora poste.": {
+  "file": "audio/voz/claudio_766088fb67.ogg",
+  "dur": 6.35,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|Voo pairado estável. Se o senhor soltar tudo agora, a gravidade resolve o resto. Não solte.": {
+  "file": "audio/voz/claudio_047db1fece.ogg",
+  "dur": 6.13,
+  "who": "CLÁUDIO"
+ },
+ "CLÁUDIO|É ele. Dois metros e vinte, placas roxas, machado. Ele não vai falar agora.": {
+  "file": "audio/voz/claudio_19cd0a3646.ogg",
+  "dur": 5.69,
+  "who": "CLÁUDIO"
+ },
+ "ESPINELA|Pagou adiantado. Anotado. Isso te dá crédito, garoto — e crédito é a única coisa que eu vendo.": {
+  "file": "audio/voz/espinela_3a58e17f54.ogg",
+  "dur": 4.95,
+  "who": "ESPINELA"
+ },
+ "LEO|Agora sim. Isso não é roupa. É resposta.": {
+  "file": "audio/voz/leo_e14b4b34b6.ogg",
+  "dur": 3.87,
+  "who": "LEO"
+ },
+ "LEO|CLÁUDIO. CLÁUDIO, não. Não agora.": {
+  "file": "audio/voz/leo_47d4dd935d.ogg",
+  "dur": 3.99,
+  "who": "LEO"
+ },
+ "LEO|Então eu levo o céu comigo.": {
+  "file": "audio/voz/leo_d2ea9e9a77.ogg",
+  "dur": 1.27,
+  "who": "LEO"
+ },
+ "LEO|Então vamos começar por ela.": {
+  "file": "audio/voz/leo_69dcc7bc4d.ogg",
+  "dur": 1.41,
+  "who": "LEO"
+ },
+ "LEO|Eu sei.": {
+  "file": "audio/voz/leo_287a435c65.ogg",
+  "dur": 0.56,
+  "who": "LEO"
+ },
+ "LEO|Eu tenho... uma foto.": {
+  "file": "audio/voz/leo_a9dab987f3.ogg",
+  "dur": 0.85,
+  "who": "LEO"
+ },
+ "LEO|Eu vi. Eu vi.": {
+  "file": "audio/voz/leo_9b0e23b533.ogg",
+  "dur": 1.52,
+  "who": "LEO"
+ },
+ "LEO|Não é voo. É controle de empuxo.": {
+  "file": "audio/voz/leo_643c4a8470.ogg",
+  "dur": 2.42,
+  "who": "LEO"
+ },
+ "LEO|Se isso explodir, o galpão é alugado.": {
+  "file": "audio/voz/leo_8b74081870.ogg",
+  "dur": 2.34,
+  "who": "LEO"
+ },
+ "O HOMEM|...eu sei. É por isso que eu vou embora. Se eu ficar, você me fotografa de novo.": {
+  "file": "audio/voz/o_homem_7ede26504c.ogg",
+  "dur": 4.16,
+  "who": "O HOMEM"
+ },
+ "O HOMEM|Ele postou. Uma criança com uma câmera de doze megapixels acabou com quarenta anos de discrição.": {
+  "file": "audio/voz/o_homem_71fce3c76e.ogg",
+  "dur": 5.13,
+  "who": "O HOMEM"
+ },
+ "O HOMEM|Não. Primeiro eu quero que ele veja.": {
+  "file": "audio/voz/o_homem_c375b1ff42.ogg",
+  "dur": 1.98,
+  "who": "O HOMEM"
+ },
+ "O HOMEM|Sarn. Chame a Curadora. A janela foi comprometida.": {
+  "file": "audio/voz/o_homem_c62f1b7727.ogg",
+  "dur": 3.04,
+  "who": "O HOMEM"
+ },
+ "O HOMEM|Você venceu a leva, garoto. Não a noite. Eu tenho uma cidade para entregar e você tem uma bateria vazia.": {
+  "file": "audio/voz/o_homem_1c059a59be.ogg",
+  "dur": 5.25,
+  "who": "O HOMEM"
+ },
+ "SARN|Setor residencial. Retenção autorizada?": {
+  "file": "audio/voz/sarn_ef66b62fdf.ogg",
+  "dur": 2.71,
+  "who": "SARN"
+ },
+ "SOVEREIGN|A transição começa à meia-noite. A planilha não admite atraso.": {
+  "file": "audio/voz/sovereign_b19bd2a03a.ogg",
+  "dur": 3.22,
+  "who": "SOVEREIGN"
+ },
+ "SOVEREIGN|Santa Dalva é ativo não reclamado. Vila Esperança é o primeiro pagamento.": {
+  "file": "audio/voz/sovereign_7c91657dd8.ogg",
+  "dur": 3.47,
+  "who": "SOVEREIGN"
+ },
+ "VAVÁ|É meia-noite em Santa Dalva e tem uma linha branca no céu em cima do banco. Alguém me diz que isso é efeito especial. Por favor.": {
+  "file": "audio/voz/vava_b4c0c91ed3.ogg",
+  "dur": 6.53,
+  "who": "VAVÁ"
+ }
+}
