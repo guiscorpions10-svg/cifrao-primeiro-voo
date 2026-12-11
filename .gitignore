@@ -1,0 +1,18 @@
+# Godot
+.godot/
+*.translation
+
+# builds
+build/
+*.pck
+*.wasm
+
+# capturas de verificação (ficam fora do repo; o autor só precisa das de referência)
+art/capturas/
+
+# sistema
+.DS_Store
+
+# export web (gerado por tools/build_web.sh; só o README entra no repo)
+web/index.*
+site/public/

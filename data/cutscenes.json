@@ -1,0 +1,1807 @@
+{
+	"intro": {
+		"title": "A OFICINA",
+		"subtitle": "20h00  ·  Rua da Vala, 812",
+		"music": "tension",
+		"player_at": [
+			-1.15,
+			0.1,
+			-2.2
+		],
+		"player_rot_y": 0,
+		"shots": [
+			{
+				"dur": 4.5,
+				"ease": "in_out",
+				"from": [
+					1.7,
+					1.55,
+					-4.5
+				],
+				"to": [
+					0.75,
+					1.3,
+					-3.6
+				],
+				"look": [
+					-1.15,
+					1.28,
+					-2.2
+				],
+				"look_to": [
+					-1.15,
+					1.12,
+					-2.25
+				],
+				"fov": [
+					52,
+					44
+				],
+				"dof": 2.6,
+				"cues": [
+					{
+						"at": 0.5,
+						"say": [
+							"TELO",
+							"Bom dia. Sou o TELO, seu assistente. Detectei quarenta e uma falhas críticas. Vamos começar pela número um?"
+						],
+						"hold": 5.0
+					},
+					{
+						"at": 2.6,
+						"sound": "servo",
+						"db": -18.0
+					},
+					{
+						"at": 3.2,
+						"step": true
+					},
+					{
+						"at": 3.6,
+						"fx": "dust"
+					}
+				]
+			},
+			{
+				"dur": 4.0,
+				"ease": "out",
+				"from": [
+					0.15,
+					1.05,
+					-3.0
+				],
+				"to": [
+					0.05,
+					1.25,
+					-2.8
+				],
+				"look": [
+					-1.15,
+					1.12,
+					-2.2
+				],
+				"fov": [
+					38,
+					34
+				],
+				"dof": 1.5,
+				"cues": [
+					{
+						"at": 0.8,
+						"say": [
+							"LEO",
+							"Se isso explodir, o galpão é alugado."
+						],
+						"hold": 3.6
+					},
+					{
+						"at": 2.2,
+						"sound": "step",
+						"db": -20.0
+					}
+				]
+			},
+			{
+				"dur": 4.2,
+				"ease": "in_out",
+				"from": [
+					-0.9,
+					1.6,
+					-1.1
+				],
+				"to": [
+					-1.9,
+					1.45,
+					-2.0
+				],
+				"look": [
+					-2.5,
+					1.15,
+					-3.6
+				],
+				"look_to": [
+					-2.5,
+					1.35,
+					-3.6
+				],
+				"fov": [
+					46,
+					40
+				],
+				"dof": 2.0,
+				"cues": [
+					{
+						"at": 0.7,
+						"say": [
+							"TELO",
+							"A armadura está no cavalete. Falta o primeiro parafuso — e coragem."
+						],
+						"hold": 4.5
+					},
+					{
+						"at": 2.2,
+						"fx": "godrays"
+					}
+				]
+			},
+			{
+				"dur": 3.0,
+				"ease": "out",
+				"from": [
+					1.6,
+					0.75,
+					-2.9
+				],
+				"to": [
+					0.4,
+					0.95,
+					-2.6
+				],
+				"look": [
+					-1.15,
+					1.55,
+					-2.2
+				],
+				"fov": [
+					56,
+					50
+				],
+				"dof": 2.2,
+				"cues": [
+					{
+						"at": 0.5,
+						"say": [
+							"LEO",
+							"Então vamos começar por ela."
+						],
+						"hold": 3.0
+					}
+				]
+			}
+		]
+	},
+	"montage": {
+		"title": "MONTAGEM",
+		"subtitle": "peça por peça  ·  bancada da oficina",
+		"music": "tension",
+		"player_at": [
+			-1.15,
+			0.1,
+			-2.2
+		],
+		"player_rot_y": 0,
+		"shots": [
+			{
+				"dur": 4.0,
+				"ease": "in_out",
+				"from": [
+					1.2,
+					1.35,
+					-4.5
+				],
+				"to": [
+					0.5,
+					1.5,
+					-4.1
+				],
+				"look": [
+					-1.15,
+					1.25,
+					-2.2
+				],
+				"fov": [
+					40,
+					34
+				],
+				"dof": 1.6,
+				"cues": [
+					{
+						"at": 0.6,
+						"equip": true
+					},
+					{
+						"at": 0.6,
+						"assemble": true
+					},
+					{
+						"at": 0.7,
+						"sound": "servo",
+						"db": -8.0
+					},
+					{
+						"at": 1.4,
+						"fx": "sparks",
+						"time": 1.2
+					},
+					{
+						"at": 2.2,
+						"say": [
+							"TELO",
+							"Peitoral travado. Ombros, quatro pontos cada. Não respire fundo ainda."
+						],
+						"hold": 4.0
+					}
+				]
+			},
+			{
+				"dur": 3.6,
+				"ease": "out",
+				"from": [
+					-1.15,
+					1.95,
+					-4.3
+				],
+				"to": [
+					-1.15,
+					1.6,
+					-3.5
+				],
+				"look": [
+					-1.15,
+					1.45,
+					-2.2
+				],
+				"fov": [
+					30,
+					26
+				],
+				"dof": 1.1,
+				"cues": [
+					{
+						"at": 0.4,
+						"sound": "servo",
+						"db": -10.0
+					},
+					{
+						"at": 1.2,
+						"fx": "sparks",
+						"time": 1.0
+					},
+					{
+						"at": 1.8,
+						"say": [
+							"TELO",
+							"Visor alinhado. Está vendo melhor do que eu gostaria."
+						],
+						"hold": 3.4
+					}
+				]
+			},
+			{
+				"dur": 4.2,
+				"ease": "in_out",
+				"from": [
+					-2.9,
+					1.25,
+					-2.2
+				],
+				"to": [
+					-0.4,
+					1.7,
+					-2.6
+				],
+				"look": [
+					-1.15,
+					1.4,
+					-2.2
+				],
+				"look_to": [
+					-1.15,
+					1.5,
+					-2.2
+				],
+				"fov": [
+					42,
+					38
+				],
+				"dof": 1.8,
+				"cues": [
+					{
+						"at": 1.0,
+						"sound": "spark",
+						"db": -14.0
+					},
+					{
+						"at": 2.0,
+						"say": [
+							"LEO",
+							"Agora sim. Isso não é roupa. É resposta."
+						],
+						"hold": 3.4
+					}
+				]
+			},
+			{
+				"dur": 3.4,
+				"ease": "out",
+				"from": [
+					2.2,
+					2.4,
+					-4.4
+				],
+				"to": [
+					1.4,
+					2.1,
+					-3.5
+				],
+				"look": [
+					-1.15,
+					1.3,
+					-2.2
+				],
+				"fov": [
+					54,
+					46
+				],
+				"dof": 2.4,
+				"cues": [
+					{
+						"at": 0.6,
+						"sound": "land",
+						"db": -18.0
+					},
+					{
+						"at": 1.2,
+						"fx": "godrays"
+					}
+				]
+			}
+		]
+	},
+	"takeoff": {
+		"title": "PRIMEIRO VOO",
+		"subtitle": "Vila Zinco  ·  20h03",
+		"music": "tension",
+		"double": true,
+		"double_at": [
+			0.0,
+			1.5,
+			6.5
+		],
+		"double_rot_y": 180,
+		"shots": [
+			{
+				"dur": 3.6,
+				"ease": "out",
+				"from": [
+					4.2,
+					1.1,
+					2.2
+				],
+				"to": [
+					3.2,
+					1.5,
+					3.2
+				],
+				"look": [
+					0.0,
+					1.45,
+					6.5
+				],
+				"look_to": [
+					0.0,
+					1.7,
+					6.5
+				],
+				"fov": [
+					44,
+					38
+				],
+				"dof": 2.2,
+				"actor": {
+					"from": [
+						0.0,
+						1.5,
+						6.5
+					],
+					"to": [
+						0.0,
+						1.9,
+						6.5
+					],
+					"look": [
+						0.0,
+						1.5,
+						-10.0
+					],
+					"pose": "stand",
+					"thrust": true
+				},
+				"cues": [
+					{
+						"at": 0.3,
+						"sound": "thruster_start",
+						"db": -6.0
+					},
+					{
+						"at": 1.0,
+						"say": [
+							"TELO",
+							"Ignição confirmada. Consumo alto. Estamos no ar em três, dois..."
+						],
+						"hold": 4.0
+					},
+					{
+						"at": 2.6,
+						"fx": "whoosh"
+					}
+				]
+			},
+			{
+				"dur": 4.0,
+				"ease": "in_out",
+				"from": [
+					3.6,
+					2.6,
+					4.4
+				],
+				"to": [
+					2.4,
+					5.2,
+					2.6
+				],
+				"look": [
+					0.0,
+					3.4,
+					6.5
+				],
+				"look_to": [
+					0.0,
+					5.4,
+					6.4
+				],
+				"fov": [
+					50,
+					44
+				],
+				"dof": 3.0,
+				"actor": {
+					"from": [
+						0.0,
+						1.9,
+						6.5
+					],
+					"to": [
+						0.0,
+						6.0,
+						6.2
+					],
+					"look": [
+						0.0,
+						4.0,
+						-8.0
+					],
+					"pose": "fly",
+					"thrust": true
+				},
+				"cues": [
+					{
+						"at": 0.4,
+						"sound": "whoosh",
+						"db": -6.0
+					},
+					{
+						"at": 1.2,
+						"say": [
+							"TELO",
+							"Primeiro voo registrado. O para-brisa rachado é o único problema. Por enquanto."
+						],
+						"hold": 4.5
+					}
+				]
+			},
+			{
+				"dur": 4.6,
+				"ease": "in_out",
+				"from": [
+					7.5,
+					10.5,
+					2.0
+				],
+				"to": [
+					2.5,
+					13.0,
+					-6.0
+				],
+				"look": [
+					0.0,
+					6.0,
+					-6.0
+				],
+				"look_to": [
+					0.0,
+					5.0,
+					-22.0
+				],
+				"fov": [
+					56,
+					60
+				],
+				"dof": 0.0,
+				"speed": 0.5,
+				"actor": {
+					"from": [
+						0.0,
+						6.0,
+						6.2
+					],
+					"to": [
+						0.0,
+						6.8,
+						-2.0
+					],
+					"look": [
+						0.0,
+						5.0,
+						-24.0
+					],
+					"pose": "fly",
+					"thrust": true,
+					"boost": true
+				},
+				"cues": [
+					{
+						"at": 0.5,
+						"fx": "streaks",
+						"amount": 0.5
+					},
+					{
+						"at": 1.4,
+						"say": [
+							"LEO",
+							"Não é voo. É controle de empuxo."
+						],
+						"hold": 3.2
+					}
+				]
+			}
+		]
+	},
+	"cable": {
+		"title": "CABO DE 13,8 kV",
+		"subtitle": "viaduto do Zinco",
+		"music": "tension",
+		"double": true,
+		"double_at": [
+			3.2,
+			6.3,
+			-9.5
+		],
+		"double_rot_y": 180,
+		"shots": [
+			{
+				"dur": 3.4,
+				"ease": "out",
+				"from": [
+					-5.2,
+					8.4,
+					-18.5
+				],
+				"to": [
+					-2.8,
+					7.2,
+					-16.0
+				],
+				"look": [
+					-1.6,
+					6.3,
+					-12.0
+				],
+				"fov": [
+					50,
+					44
+				],
+				"dof": 3.0,
+				"cues": [
+					{
+						"at": 0.4,
+						"sound": "wind",
+						"db": -26.0
+					},
+					{
+						"at": 0.8,
+						"say": [
+							"TELO",
+							"Atenção. Linha energizada atravessando a rota."
+						],
+						"hold": 3.5
+					}
+				]
+			},
+			{
+				"dur": 3.8,
+				"ease": "in_out",
+				"from": [
+					2.4,
+					7.4,
+					-12.6
+				],
+				"to": [
+					1.2,
+					6.5,
+					-9.4
+				],
+				"look": [
+					0.0,
+					5.7,
+					-6.0
+				],
+				"fov": [
+					44,
+					38
+				],
+				"dof": 2.2,
+				"actor": {
+					"from": [
+						3.4,
+						6.6,
+						-11.0
+					],
+					"to": [
+						1.5,
+						6.0,
+						-8.0
+					],
+					"look": [
+						0.0,
+						5.7,
+						-6.0
+					],
+					"pose": "fly",
+					"thrust": true
+				},
+				"cues": [
+					{
+						"at": 1.0,
+						"sound": "servo",
+						"db": -14.0
+					},
+					{
+						"at": 1.6,
+						"say": [
+							"TELO",
+							"O senhor tem um segundo e meio. Sugiro usar."
+						],
+						"hold": 3.0
+					}
+				]
+			},
+			{
+				"dur": 3.2,
+				"ease": "in",
+				"from": [
+					-1.6,
+					7.0,
+					-10.0
+				],
+				"to": [
+					-0.8,
+					6.2,
+					-7.0
+				],
+				"look": [
+					0.0,
+					5.7,
+					-6.0
+				],
+				"fov": [
+					40,
+					34
+				],
+				"dof": 1.4,
+				"shake": 0.1,
+				"cues": [
+					{
+						"at": 0.2,
+						"fx": "sparks",
+						"time": 1.2
+					},
+					{
+						"at": 0.25,
+						"fx": "shake",
+						"amount": 0.18
+					},
+					{
+						"at": 0.3,
+						"sound": "spark",
+						"db": -4.0
+					},
+					{
+						"at": 1.2,
+						"say": [
+							"LEO",
+							"Eu vi. Eu vi."
+						],
+						"hold": 2.5
+					}
+				]
+			}
+		]
+	},
+	"sovereign": {
+		"title": "SOVEREIGN TECH",
+		"subtitle": "andar 74  ·  sala do conselho",
+		"music": "tension",
+		"stage_local": true,
+		"shots": [
+			{
+				"dur": 4.6,
+				"ease": "in_out",
+				"from": [
+					0.0,
+					0.72,
+					2.6
+				],
+				"to": [
+					0.0,
+					0.92,
+					1.3
+				],
+				"look": [
+					0.0,
+					1.55,
+					-3.0
+				],
+				"fov": [
+					36,
+					31
+				],
+				"dof": 2.2,
+				"cues": [
+					{
+						"at": 1.0,
+						"say": [
+							"TELO",
+							"O senhor queria uma prova. Aqui está ela, atrás de seis centímetros de vidro."
+						],
+						"hold": 5.0
+					},
+					{
+						"at": 2.4,
+						"fx": "godrays"
+					}
+				]
+			},
+			{
+				"dur": 4.0,
+				"ease": "out",
+				"from": [
+					-2.2,
+					0.85,
+					0.2
+				],
+				"to": [
+					-1.5,
+					1.05,
+					-0.8
+				],
+				"look": [
+					0.0,
+					1.65,
+					-3.0
+				],
+				"fov": [
+					34,
+					29
+				],
+				"dof": 2.0,
+				"cues": [
+					{
+						"at": 0.6,
+						"say": [
+							"SOVEREIGN",
+							"A transição começa à meia-noite. A planilha não admite atraso."
+						],
+						"hold": 4.5
+					}
+				]
+			},
+			{
+				"dur": 4.2,
+				"ease": "in_out",
+				"from": [
+					2.6,
+					0.78,
+					0.6
+				],
+				"to": [
+					1.9,
+					0.95,
+					-0.4
+				],
+				"look": [
+					0.0,
+					1.7,
+					-3.0
+				],
+				"fov": [
+					38,
+					32
+				],
+				"dof": 2.4,
+				"cues": [
+					{
+						"at": 0.8,
+						"say": [
+							"SOVEREIGN",
+							"Santa Dalva é ativo não reclamado. Vila Esperança é o primeiro pagamento."
+						],
+						"hold": 4.5
+					}
+				]
+			},
+			{
+				"dur": 3.8,
+				"ease": "in",
+				"from": [
+					0.3,
+					0.38,
+					1.9
+				],
+				"to": [
+					0.2,
+					0.8,
+					0.6
+				],
+				"look": [
+					0.0,
+					1.9,
+					-4.3
+				],
+				"fov": [
+					52,
+					58
+				],
+				"dof": 0.0,
+				"cues": [
+					{
+						"at": 0.7,
+						"sound": "servo",
+						"db": -14.0
+					},
+					{
+						"at": 1.2,
+						"say": [
+							"TELO",
+							"Recomendo saída imediata. Eles não estão olhando para o senhor. Ainda."
+						],
+						"hold": 4.0
+					}
+				]
+			}
+		]
+	},
+	"escape": {
+		"title": "FUGA",
+		"subtitle": "meia-noite menos três",
+		"music": "tension",
+		"double": true,
+		"double_at": [
+			0.0,
+			7.0,
+			-4.0
+		],
+		"double_rot_y": 180,
+		"shots": [
+			{
+				"dur": 3.6,
+				"ease": "out",
+				"from": [
+					0.0,
+					9.5,
+					19.0
+				],
+				"to": [
+					0.0,
+					11.5,
+					8.0
+				],
+				"look": [
+					0.0,
+					7.0,
+					-6.0
+				],
+				"fov": [
+					60,
+					66
+				],
+				"dof": 2.5,
+				"speed": 0.55,
+				"actor": {
+					"from": [
+						0.0,
+						7.0,
+						-4.0
+					],
+					"to": [
+						0.0,
+						7.0,
+						-14.0
+					],
+					"look": [
+						0.0,
+						6.6,
+						-34.0
+					],
+					"pose": "fly",
+					"thrust": true,
+					"boost": true
+				},
+				"cues": [
+					{
+						"at": 0.3,
+						"sound": "whoosh",
+						"db": -4.0
+					},
+					{
+						"at": 0.6,
+						"fx": "siren"
+					},
+					{
+						"at": 1.2,
+						"say": [
+							"TELO",
+							"Três viaturas na Corretora. O senhor tem a rua, não tem o céu."
+						],
+						"hold": 4.0
+					}
+				]
+			},
+			{
+				"dur": 3.8,
+				"ease": "in_out",
+				"from": [
+					7.5,
+					8.5,
+					-1.0
+				],
+				"to": [
+					4.2,
+					9.4,
+					-11.0
+				],
+				"look": [
+					0.0,
+					6.6,
+					-18.0
+				],
+				"fov": [
+					58,
+					52
+				],
+				"dof": 2.0,
+				"speed": 0.8,
+				"actor": {
+					"from": [
+						0.0,
+						7.0,
+						-14.0
+					],
+					"to": [
+						1.5,
+						6.4,
+						-26.0
+					],
+					"look": [
+						2.0,
+						6.0,
+						-48.0
+					],
+					"pose": "fly",
+					"thrust": true,
+					"boost": true
+				},
+				"cues": [
+					{
+						"at": 0.4,
+						"fx": "streaks",
+						"amount": 0.7
+					},
+					{
+						"at": 1.4,
+						"say": [
+							"LEO",
+							"Então eu levo o céu comigo."
+						],
+						"hold": 3.0
+					}
+				]
+			},
+			{
+				"dur": 4.2,
+				"ease": "in_out",
+				"from": [
+					0.0,
+					19.0,
+					12.0
+				],
+				"to": [
+					0.0,
+					23.0,
+					-3.0
+				],
+				"look": [
+					0.0,
+					9.0,
+					-30.0
+				],
+				"fov": [
+					62,
+					54
+				],
+				"dof": 0.0,
+				"speed": 0.35,
+				"cues": [
+					{
+						"at": 0.5,
+						"fx": "siren"
+					},
+					{
+						"at": 1.0,
+						"say": [
+							"TELO",
+							"Casco em quarenta e um por cento. Tanque para seis minutos. Escolha bem a próxima curva."
+						],
+						"hold": 4.5
+					}
+				]
+			},
+			{
+				"dur": 4.4,
+				"ease": "out",
+				"from": [
+					0.0,
+					15.0,
+					7.0
+				],
+				"to": [
+					0.0,
+					16.5,
+					3.0
+				],
+				"look": [
+					0.0,
+					13.0,
+					-42.0
+				],
+				"fov": [
+					50,
+					46
+				],
+				"dof": 0.0,
+				"speed": 0.2,
+				"cues": [
+					{
+						"at": 0.8,
+						"title": "CAPÍTULO 1",
+						"sub": "O PRIMEIRO VOO"
+					},
+					{
+						"at": 1.4,
+						"say": [
+							"TELO",
+							"Fim do primeiro voo. O segundo começa quando o senhor quiser."
+						],
+						"hold": 4.0
+					}
+				]
+			}
+		]
+	},
+	"telo_voice": {
+		"title": "VOZ PLENA",
+		"subtitle": "bancada da oficina  ·  22h31",
+		"music": "tension",
+		"shots": [
+			{
+				"dur": 4.0,
+				"ease": "in_out",
+				"from": [
+					0.55,
+					1.52,
+					-2.55
+				],
+				"to": [
+					0.26,
+					1.3,
+					-2.82
+				],
+				"look": [
+					0.0,
+					1.16,
+					-3.36
+				],
+				"look_to": [
+					0.0,
+					1.17,
+					-3.36
+				],
+				"fov": [
+					36,
+					28
+				],
+				"dof": 1.1,
+				"cues": [
+					{
+						"at": 0.4,
+						"say": [
+							"TELO",
+							"Três parafusos. O limitador sai com a tampa."
+						],
+						"hold": 3.4
+					},
+					{
+						"at": 1.5,
+						"sound": "servo",
+						"db": -12.0
+					},
+					{
+						"at": 2.0,
+						"fx": "sparks",
+						"time": 0.9
+					},
+					{
+						"at": 3.0,
+						"led": true
+					}
+				]
+			},
+			{
+				"dur": 4.2,
+				"ease": "out",
+				"from": [
+					0.1,
+					1.34,
+					-2.9
+				],
+				"to": [
+					0.02,
+					1.29,
+					-2.7
+				],
+				"look": [
+					0.0,
+					1.17,
+					-3.36
+				],
+				"fov": [
+					26,
+					22
+				],
+				"dof": 0.8,
+				"cues": [
+					{
+						"at": 0.6,
+						"say": [
+							"TELO",
+							"Isso remove minha restrição de protocolo. Eu posso... discordar do senhor."
+						],
+						"hold": 4.4
+					}
+				]
+			},
+			{
+				"dur": 3.4,
+				"ease": "in_out",
+				"from": [
+					0.55,
+					1.45,
+					-2.6
+				],
+				"to": [
+					0.42,
+					1.4,
+					-2.66
+				],
+				"look": [
+					0.0,
+					1.17,
+					-3.36
+				],
+				"fov": [
+					30,
+					27
+				],
+				"dof": 0.9,
+				"cues": [
+					{
+						"at": 0.4,
+						"say": [
+							"LEO",
+							"Eu sei."
+						],
+						"hold": 2.6
+					}
+				]
+			},
+			{
+				"dur": 5.0,
+				"ease": "out",
+				"from": [
+					0.95,
+					1.7,
+					-1.55
+				],
+				"to": [
+					1.65,
+					1.86,
+					-0.35
+				],
+				"look": [
+					0.0,
+					1.3,
+					-3.2
+				],
+				"look_to": [
+					0.0,
+					1.4,
+					-2.6
+				],
+				"fov": [
+					40,
+					48
+				],
+				"dof": 2.2,
+				"cues": [
+					{
+						"at": 0.8,
+						"say": [
+							"TELO",
+							"Eu queria isso há catorze meses. Não sabia que era isso que eu queria."
+						],
+						"hold": 5.0
+					}
+				]
+			}
+		]
+	},
+	"voss": {
+		"title": "A REAÇÃO",
+		"subtitle": "Torre Sovereign, 74º  ·  23h02",
+		"music": "tension",
+		"shots": [
+			{
+				"dur": 4.4,
+				"ease": "in_out",
+				"from": [
+					-3.4,
+					2.45,
+					3.4
+				],
+				"to": [
+					-2.3,
+					1.95,
+					2.4
+				],
+				"look": [
+					0.0,
+					1.3,
+					-2.2
+				],
+				"look_to": [
+					0.0,
+					1.45,
+					-2.4
+				],
+				"fov": [
+					46,
+					40
+				],
+				"dof": 2.4,
+				"cues": [
+					{
+						"at": 0.5,
+						"say": [
+							"VOSS",
+							"Ele postou. Uma criança com uma câmera de doze megapixels acabou com quarenta anos de discrição."
+						],
+						"hold": 5.2
+					},
+					{
+						"at": 2.0,
+						"sound": "servo",
+						"db": -18.0
+					}
+				]
+			},
+			{
+				"dur": 4.0,
+				"ease": "out",
+				"from": [
+					-2.0,
+					1.95,
+					0.6
+				],
+				"to": [
+					-1.55,
+					1.85,
+					0.1
+				],
+				"look": [
+					0.0,
+					1.5,
+					-2.45
+				],
+				"fov": [
+					34,
+					30
+				],
+				"dof": 0.9,
+				"cues": [
+					{
+						"at": 0.6,
+						"say": [
+							"VOSS",
+							"Sarn. Chame a Curadora. A janela foi comprometida."
+						],
+						"hold": 4.0
+					}
+				]
+			},
+			{
+				"dur": 3.8,
+				"ease": "in_out",
+				"from": [
+					0.85,
+					1.42,
+					-1.55
+				],
+				"to": [
+					0.45,
+					1.3,
+					-1.95
+				],
+				"look": [
+					0.0,
+					1.22,
+					-2.3
+				],
+				"fov": [
+					34,
+					28
+				],
+				"dof": 0.8,
+				"cues": [
+					{
+						"at": 0.3,
+						"sound": "servo",
+						"db": -22.0
+					},
+					{
+						"at": 1.4,
+						"say": [
+							"SARN",
+							"Setor residencial. Retenção autorizada?"
+						],
+						"hold": 3.2
+					}
+				]
+			},
+			{
+				"dur": 4.6,
+				"ease": "out",
+				"from": [
+					-1.8,
+					2.05,
+					0.35
+				],
+				"to": [
+					-1.15,
+					1.8,
+					-0.55
+				],
+				"look": [
+					0.0,
+					1.52,
+					-2.45
+				],
+				"fov": [
+					40,
+					34
+				],
+				"dof": 1.6,
+				"cues": [
+					{
+						"at": 0.4,
+						"say": [
+							"VOSS",
+							"Não. Primeiro eu quero que ele veja."
+						],
+						"hold": 4.0
+					}
+				]
+			}
+		],
+		"stage_local": true
+	},
+	"meianoite": {
+		"title": "MEIA-NOITE",
+		"subtitle": "Santa Dalva  ·  00h00",
+		"music": "tension",
+		"stage_local": true,
+		"shots": [
+			{
+				"dur": 5.0,
+				"ease": "in_out",
+				"from": [
+					0,
+					8,
+					34
+				],
+				"to": [
+					0,
+					14,
+					26
+				],
+				"look": [
+					0,
+					40,
+					-6
+				],
+				"look_to": [
+					0,
+					90,
+					-6
+				],
+				"fov": [
+					56,
+					42
+				],
+				"dof": 3.0,
+				"cues": [
+					{
+						"at": 0.6,
+						"say": [
+							"TELO",
+							"Meia-noite. Linha branca de trezentos metros em cima do banco. O som é de metal arranhando metal."
+						],
+						"hold": 5.2
+					},
+					{
+						"at": 3.0,
+						"sound": "siren",
+						"db": -20.0
+					}
+				]
+			},
+			{
+				"dur": 4.5,
+				"ease": "out",
+				"from": [
+					-14,
+					16,
+					20
+				],
+				"to": [
+					-8,
+					22,
+					14
+				],
+				"look": [
+					0,
+					120,
+					-6
+				],
+				"look_to": [
+					0,
+					150,
+					-6
+				],
+				"fov": [
+					48,
+					36
+				],
+				"dof": 2.4,
+				"cues": [
+					{
+						"at": 0.5,
+						"say": [
+							"VAVÁ",
+							"É meia-noite em Santa Dalva e tem uma linha branca no céu em cima do banco. Alguém me diz que isso é efeito especial. Por favor."
+						],
+						"hold": 5.0
+					}
+				]
+			},
+			{
+				"dur": 5.2,
+				"ease": "in_out",
+				"from": [
+					10,
+					20,
+					22
+				],
+				"to": [
+					3,
+					34,
+					10
+				],
+				"look": [
+					0,
+					200,
+					-6
+				],
+				"look_to": [
+					0,
+					240,
+					-6
+				],
+				"fov": [
+					50,
+					34
+				],
+				"dof": 2.0,
+				"cues": [
+					{
+						"at": 0.9,
+						"say": [
+							"TELO",
+							"Isso não é efeito especial. Eu vou precisar de todos os minutos que o senhor tiver."
+						],
+						"hold": 4.8
+					}
+				]
+			}
+		]
+	},
+	"finale": {
+		"title": "CAPÍTULO 1",
+		"subtitle": "O PRIMEIRO VOO  ·  amanhecer",
+		"music": "dawn",
+		"stage_local": true,
+		"player_at": [
+			-34,
+			0.25,
+			30.6
+		],
+		"player_rot_y": 180.0,
+		"shots": [
+			{
+				"dur": 5.6,
+				"ease": "in_out",
+				"from": [
+					3.4,
+					1.6,
+					9.0
+				],
+				"to": [
+					1.9,
+					1.9,
+					7.6
+				],
+				"look": [
+					0,
+					1.15,
+					4.6
+				],
+				"look_to": [
+					0,
+					1.3,
+					4.6
+				],
+				"fov": [
+					54,
+					40
+				],
+				"dof": 3.4,
+				"cues": [
+					{
+						"at": 0.4,
+						"say": [
+							"VOSS",
+							"Você venceu a leva, garoto. Não a noite. Eu tenho uma cidade para entregar e você tem uma bateria vazia."
+						],
+						"hold": 6.2
+					}
+				]
+			},
+			{
+				"dur": 4.8,
+				"ease": "out",
+				"from": [
+					2.6,
+					2.6,
+					6.2
+				],
+				"to": [
+					1.5,
+					2.7,
+					7.2
+				],
+				"look": [
+					0,
+					1.7,
+					10.2
+				],
+				"look_to": [
+					0,
+					1.7,
+					10.2
+				],
+				"fov": [
+					50,
+					36
+				],
+				"dof": 2.8,
+				"cues": [
+					{
+						"at": 0.4,
+						"say": [
+							"LEO",
+							"Eu tenho... uma foto."
+						],
+						"hold": 3.2
+					},
+					{
+						"at": 2.4,
+						"say": [
+							"VOSS",
+							"...eu sei. É por isso que eu vou embora. Se eu ficar, você me fotografa de novo."
+						],
+						"hold": 5.4
+					}
+				]
+			},
+			{
+				"dur": 4.6,
+				"ease": "in_out",
+				"from": [
+					-3.2,
+					2.2,
+					7.0
+				],
+				"to": [
+					-1.8,
+					2.4,
+					6.0
+				],
+				"look": [
+					0,
+					2.0,
+					10.4
+				],
+				"look_to": [
+					0,
+					2.2,
+					10.4
+				],
+				"fov": [
+					46,
+					34
+				],
+				"dof": 2.6,
+				"cues": [
+					{
+						"at": 0.6,
+						"say": [
+							"TELO",
+							"Bateria zero. Eu estou desligando. Não é escolha. É matemática."
+						],
+						"hold": 4.8
+					}
+				]
+			},
+			{
+				"dur": 5.4,
+				"ease": "in",
+				"from": [
+					0,
+					3.2,
+					1.5
+				],
+				"to": [
+					0,
+					7.0,
+					-3.0
+				],
+				"look": [
+					0,
+					60,
+					-52
+				],
+				"look_to": [
+					0,
+					120,
+					-52
+				],
+				"fov": [
+					58,
+					44
+				],
+				"dof": 2.0,
+				"cues": [
+					{
+						"at": 0.2,
+						"fx": "shake",
+						"amount": 0.2
+					},
+					{
+						"at": 0.8,
+						"say": [
+							"LEO",
+							"TELO. TELO, não. Não agora."
+						],
+						"hold": 3.6
+					},
+					{
+						"at": 2.6,
+						"say": [
+							"TELO",
+							"Chamado 47 aberto. Prioritário. ...eu volto."
+						],
+						"hold": 4.4
+					},
+					{
+						"at": 3.0,
+						"sound": "impact",
+						"db": -6.0
+					}
+				]
+			},
+			{
+				"dur": 6.2,
+				"ease": "in_out",
+				"from": [
+					4.2,
+					2.6,
+					-6.0
+				],
+				"to": [
+					1.6,
+					4.2,
+					-12.0
+				],
+				"look": [
+					0,
+					10,
+					-60
+				],
+				"look_to": [
+					0,
+					16,
+					-70
+				],
+				"fov": [
+					52,
+					40
+				],
+				"dof": 2.2,
+				"cues": [
+					{
+						"at": 0.8,
+						"say": [
+							"TELO",
+							"Bom dia, chefe. ...eles não foram embora. Eles foram para outro lugar."
+						],
+						"hold": 6.4
+					},
+					{
+						"at": 3.4,
+						"title": "CAPÍTULO 1",
+						"sub": "FIM DO PRIMEIRO VOO"
+					}
+				]
+			}
+		]
+	}
+}
