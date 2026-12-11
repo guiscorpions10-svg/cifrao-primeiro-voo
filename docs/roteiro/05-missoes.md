@@ -12,33 +12,33 @@ Formato de leitura: cada missão tem gancho, objetivo, mecânica por estilo, o q
 ### Gancho
 A oficina, 19h58. A armadura está de pé no cavalete, com a chapa do peito ainda sem pintura. O Leo aperta o último parafuso com a mão tremendo. A bateria de empilhadeira está no chão, ligada por dois cabos de partida.
 
-"Se isso explodir, o galpão é alugado", ele diz. O TELO responde pela primeira vez: "Bom dia. Sou o TELO, seu assistente. Detectei 41 falhas críticas. Vamos começar pela número um?"
+"Se isso explodir, o galpão é alugado", ele diz. O Cláudio responde pela primeira vez: "Bom dia. Sou o Cláudio, seu assistente. Detectei 41 falhas críticas. Vamos começar pela número um?"
 
 ### O que acontece
-1. **Ignição.** O jogador segura o botão. Faísca, fumaça pelo cinto, rugido que faz cair uma lata da prateleira. A câmera treme. O TELO: "Ignição confirmada. Consumo: alto. Estamos no ar em três, dois..."
-2. **Flutuar.** O primeiro comando é subir 40 cm. O corpo fica em pé, braços abertos, chama curta embaixo. O TELO ensina o tanque: 100 s. Drena 8 s por segundo pairado.
+1. **Ignição.** O jogador segura o botão. Faísca, fumaça pelo cinto, rugido que faz cair uma lata da prateleira. A câmera treme. O Cláudio: "Ignição confirmada. Consumo: alto. Estamos no ar em três, dois..."
+2. **Flutuar.** O primeiro comando é subir 40 cm. O corpo fica em pé, braços abertos, chama curta embaixo. O Cláudio ensina o tanque: 100 s. Drena 8 s por segundo pairado.
 3. **Voo rasante.** O jogador aprende a inclinar para frente: o corpo deita, a chama estica, a oficina passa embaixo. Primeira vez que a câmera abre e mostra a rua.
-4. **O cabo.** Saindo do viaduto, um cabo de alta tensão de 13,8 kV atravessa a rota. O TELO avisa 1,2 s antes. O jogador tem que rolar ou subir. Se encostar: curto, o visor pisca, a armadura cai 6 m e o casco vai a 70%. Não morre. Aprende.
+4. **O cabo.** Saindo do viaduto, um cabo de alta tensão de 13,8 kV atravessa a rota. O Cláudio avisa 1,2 s antes. O jogador tem que rolar ou subir. Se encostar: curto, o visor pisca, a armadura cai 6 m e o casco vai a 70%. Não morre. Aprende.
 5. **Pouso.** Aterrissar no telhado do bar da Cleide. Joelho no chão, mão no asfalto, fumaça. A Cleide sai com um pedaço de pizza na mão e olha para cima.
 
 ### Falas
-- TELO: "Primeiro voo registrado. Vou abrir um chamado para o para-brisa rachado. É o único. Por enquanto."
+- Cláudio: "Primeiro voo registrado. Vou abrir um chamado para o para-brisa rachado. É o único. Por enquanto."
 - Cleide: "Leo? Menino, você tá voando em cima do meu telhado. Desce daí e me ajuda com a caixa d'água."
 - Leo: "Não é voo. É... é controle de empuxo."
 
 ### O que dá errado
-O celular toca no bolso do macacão. Mensagem do Espinela: *"Sexta, 2.900. Tabela nova se atrasar. Bom fim de semana."* O TELO lê a mensagem em voz alta sem ser convidado e depois calcula: "R$ 61.400 em aberto. Com sua receita atual, quitação em nove anos e quatro meses."
+O celular toca no bolso do macacão. Mensagem do Espinela: *"Sexta, 2.900. Tabela nova se atrasar. Bom fim de semana."* O Cláudio lê a mensagem em voz alta sem ser convidado e depois calcula: "R$ 61.400 em aberto. Com sua receita atual, quitação em nove anos e quatro meses."
 
 ### Recompensa
 Nada em dinheiro. Desbloqueia mapa, oficina e bicos.
 
 ### Desbloqueia
-M02. O TELO, enquanto varre frequências atrás de "sinal de celular melhor", capta um canal de segurança da Sovereign: *"Cofre dois, contagem de numerário, andar setenta e quatro, 22h30."*
+M02. O Cláudio, enquanto varre frequências atrás de "sinal de celular melhor", capta um canal de segurança da Sovereign: *"Cofre dois, contagem de numerário, andar setenta e quatro, 22h30."*
 
 ### Por estilo
 - **Furtivo:** o primeiro voo é quase silencioso; a Cleide não ouve, só vê.
 - **Pesado:** o pouso no telhado do bar racha a laje e a Cleide cobra o conserto na M05.
-- **Ágil:** o cabo passa a 30 cm e o TELO registra "manobra 1 de 1. Sem mérito seu."
+- **Ágil:** o cabo passa a 30 cm e o Cláudio registra "manobra 1 de 1. Sem mérito seu."
 
 ---
 
@@ -46,7 +46,7 @@ M02. O TELO, enquanto varre frequências atrás de "sinal de celular melhor", ca
 **Verbo: ASSALTAR.** Janela 20h25. Duração 25 min. Relógio ao fim: 20h56.
 
 ### Gancho
-O TELO tem o canal, o horário e uma frase que decide tudo: "Se o senhor entrar pela garagem, eu consigo abrir a porta de serviço do elevador de carga. Aviso: isto é crime." Leo: "Cobrança. Eles me devem uma vida e um torno."
+O Cláudio tem o canal, o horário e uma frase que decide tudo: "Se o senhor entrar pela garagem, eu consigo abrir a porta de serviço do elevador de carga. Aviso: isto é crime." Leo: "Cobrança. Eles me devem uma vida e um torno."
 
 ### Objetivo
 Entrar na Torre Sovereign, subir 74 andares e sair com o dinheiro do cofre 2. **Sem combate obrigatório** — há quatro seguranças no prédio e nenhum precisa ser nocauteado.
@@ -56,18 +56,18 @@ A torre é um puzzle vertical de três andares jogáveis: garagem (subsolo 1), s
 
 - **Garagem:** portão de serviço com fechadura eletrônica. O Leo corta a alimentação do portão com o próprio propulsor (faísca) ou passa pelo duto de ar.
 - **Saguão:** detector de metal e câmera. O jogador aprende o **medidor de ruído** aqui. Passar pela recepção com o traje dá alarme imediato.
-- **Elevador de carga:** o TELO abre; leva 40 s subindo; é o único momento em que o jogador pode ver o HUD do TELO mostrando a planta.
+- **Elevador de carga:** o Cláudio abre; leva 40 s subindo; é o único momento em que o jogador pode ver o HUD do Cláudio mostrando a planta.
 - **Cobertura:** o cofre fica atrás de um quadro na sala do conselho. O Leo arranca com o soco (Pesado), derrete a fechadura com o pulso (Furtivo), ou abre com o cabo e alavanca (Ágil). Dentro: R$ 46.500 em maços, uma pasta com documentos e uma **célula de bateria de reserva** que ele enfia no bolso sem pensar.
 
 ### O que dá errado
-Nada explode ainda. O que dá errado é o que ele **ouve**. Enquanto enfia o dinheiro na mochila, o ar-condicionado desliga — e o silêncio deixa passar um som de conversa através da grelha de ventilação, do outro lado do pilar de vidro. Três vozes. Uma delas diz "Vhoss-Kar" e outra responde "senhor diretor".
+Nada explode ainda. O que dá errado é o que ele **ouve**. Enquanto enfia o dinheiro na mochila, o ar-condicionado desliga — e o silêncio deixa passar um som de conversa através da grelha de ventilação, do outro lado do pilar de vidro. Três vozes. Uma delas diz "senhor diretor" e a outra responde baixo, sem nome.
 
-O TELO: "Recomendo saída imediata." Leo: "...espera."
+O Cláudio: "Recomendo saída imediata." Leo: "...espera."
 
 ### Falas
-- TELO: "Cofre aberto. Sugiro não contar o dinheiro agora. É o tipo de coisa que atrasa a fuga."
+- Cláudio: "Cofre aberto. Sugiro não contar o dinheiro agora. É o tipo de coisa que atrasa a fuga."
 - Leo: "Quarenta e seis mil e quinhentos. Não dá nem pra metade."
-- TELO: "Dá para a metade mais importante. A do juros."
+- Cláudio: "Dá para a metade mais importante. A do juros."
 
 ### Recompensa
 R$ 46.500, 12 kg de cobre (do quadro arrancado), 1 célula de bateria.
@@ -76,7 +76,7 @@ R$ 46.500, 12 kg de cobre (do quadro arrancado), 1 célula de bateria.
 M03. E a suspeita: por que uma diretoria de logística tem cofre de dinheiro vivo no 74º andar?
 
 ### Por estilo
-- **Furtivo:** termina sem nenhum alarme, e o TELO ganha uma linha extra de confiança ("Você é bom nisso. Isso me preocupa.").
+- **Furtivo:** termina sem nenhum alarme, e o Cláudio ganha uma linha extra de confiança ("Você é bom nisso. Isso me preocupa.").
 - **Pesado:** arranca o cofre da parede e leva inteiro — 40 kg a mais, o que come 20 s de tanque na saída.
 - **Ágil:** entra pela janela do heliponto com o gancho, sem passar pelo saguão.
 
@@ -86,7 +86,7 @@ M03. E a suspeita: por que uma diretoria de logística tem cofre de dinheiro viv
 **Verbo: ESPIAR.** Janela 21h05. Duração 20 min. Relógio ao fim: 21h28.
 
 ### Gancho
-Ele não foi embora. Está no telhado, com o dinheiro na mochila, olhando a grelha de ventilação. O TELO: "Eu posso ficar quieto, se o senhor quiser. Mas eu acho que o senhor não quer."
+Ele não foi embora. Está no telhado, com o dinheiro na mochila, olhando a grelha de ventilação. O Cláudio: "Eu posso ficar quieto, se o senhor quiser. Mas eu acho que o senhor não quer."
 
 ### Objetivo
 Atravessar o duto de ventilação do 74º andar e ver o que tem na sala do conselho. **Nenhum combate. Nenhum tiro.** O jogador está desarmado e a 6 cm de vidro blindado.
@@ -95,24 +95,24 @@ Atravessar o duto de ventilação do 74º andar e ver o que tem na sala do conse
 - Duto apertado: câmera passa a primeira pessoa. Movimento lento. Cada passo do traje faz barulho de metal (no Furtivo, não faz).
 - Três grades: uma dá para a sala de servidores, uma para a copa, uma para a sala do conselho.
 - O jogador pode ficar tempo suficiente em cada uma para ouvir pedaços da conversa. O jogo não força: quem sai cedo perde informação.
-- O visor do Leo tem zoom e gravação (é o TELO que grava, sempre). O jogador pode enquadrar.
+- O visor do Leo tem zoom e gravação (é o Cláudio que grava, sempre). O jogador pode enquadrar.
 
 ### O que ele vê (a cena central do capítulo)
-Atrás do pilar de vidro blindado, três executivos de terno em volta de uma mesa de montagem. Um deles é Voss. Ele põe a xícara na mesa, e o decote do terno começa a **desmanchar em pixel**: a pele humana cai como estática e revela escamas cor de chumbo, um pescoço de 40 cm, olho amarelo horizontal.
+Atrás do pilar de vidro blindado, três executivos de terno em volta de uma mesa de montagem. Um deles é o chefe. Ele põe a xícara na mesa, e o decote do terno começa a **desmanchar em pixel**: a pele humana cai como estática e revela escamas cor de chumbo, um pescoço de 40 cm, olho amarelo horizontal.
 
 A sala tem: três mesas de montagem fabricando uma arma de plasma a cada 90 s; uma parede de mapas táticos com todas as capitais do planeta, cada uma com um alfinete; e um relógio de contagem em vermelho.
 
-Voss: "A janela abre à meia-noite. Quarenta minutos de estabilidade. Se a âncora oscilar, a Casa nos descarta com o planeta."
+o chefe: "A janela abre à meia-noite. Quarenta minutos de estabilidade. Se a âncora oscilar, a Casa nos descarta com o planeta."
 
 Outro: "E as testemunhas?"
 
-Voss: "Não haverá."
+o chefe: "Não haverá."
 
 ### Falas
-- TELO: "Gravação em curso. Eu não tenho palavra para isso. Tenho três: 'chamado crítico'."
-- Voss (pela grelha): "Não é invasão. É aquisição. A diferença é contábil."
-- Leo (sussurrando, para o TELO): "Meia-noite. Ele falou meia-noite. Que horas são?"
-- TELO: "21h24. Eu recomendo sair agora e ligar para alguém. Qualquer pessoa. A lista é curta."
+- Cláudio: "Gravação em curso. Eu não tenho palavra para isso. Tenho três: 'chamado crítico'."
+- O chefe (pela grelha): "Não é invasão. É aquisição. A diferença é contábil."
+- Leo (sussurrando, para o Cláudio): "Meia-noite. Ele falou meia-noite. Que horas são?"
+- Cláudio: "21h24. Eu recomendo sair agora e ligar para alguém. Qualquer pessoa. A lista é curta."
 
 ### O que dá errado
 O jogador tem que sair pelo mesmo duto. Ao voltar, encosta o ombro na bobina de cobre exposta do traje na grade metálica — e o suor dentro da armadura faz o resto.
@@ -134,7 +134,7 @@ M04. E o Leo passa a ter uma coisa que não tinha: uma razão que não é dinhei
 **Verbo: ESCAPAR.** Janela 21h30. Duração 18 min. Relógio ao fim: 21h50.
 
 ### Gancho
-O curto estala no ombro do traje. O visor pisca. O alarme da torre dispara em três tons e o TELO, pela primeira vez, fala mais alto que o normal: "Alarme. Alarme. Setor setenta e quatro comprometido. Chefe, corra."
+O curto estala no ombro do traje. O visor pisca. O alarme da torre dispara em três tons e o Cláudio, pela primeira vez, fala mais alto que o normal: "Alarme. Alarme. Setor setenta e quatro comprometido. Chefe, corra."
 
 ### Objetivo
 Sair da torre viva. **Nada de matar todo mundo:** o objetivo é atravessar 74 andares em queda.
@@ -150,11 +150,11 @@ Sair da torre viva. **Nada de matar todo mundo:** o objetivo é atravessar 74 an
 ### O que dá errado
 O curto derreteu a fiação do propulsor esquerdo. O traje voa torto — o jogador tem que corrigir com o corpo o resto da fuga. Na saída, ele passa perto de um técnico morto no corredor e pega o que está no bolso: uma **placa de plasma** e um núcleo. Não é heroísmo, é hábito de ferro-velho.
 
-O TELO: "Bateria 9%. Eu recomendo pousar. Recomendo com urgência."
+O Cláudio: "Bateria 9%. Eu recomendo pousar. Recomendo com urgência."
 
 ### Falas
 - Sarn (sintetizador): "Setor liberado. Retenção. Descarte autorizado."
-- TELO: "Eu tenho 4 minutos de gravação e 9% de bateria. Escolha uma coisa para salvar. A gravação está na memória, então escolha a bateria."
+- Cláudio: "Eu tenho 4 minutos de gravação e 9% de bateria. Escolha uma coisa para salvar. A gravação está na memória, então escolha a bateria."
 - Leo: "Puxa o cabo. PUXA O CABO."
 
 ### Recompensa
@@ -166,7 +166,7 @@ M05. E a cidade acorda com a torre em chamas — mas o noticiário diz "incêndi
 ### Por estilo
 - **Furtivo:** sai pelo duto de serviço, sem ser visto, mas chega ao chão com 2% de bateria.
 - **Pesado:** cai com o prédio; sobrevive com o casco em 25% e leva 5 min a mais para sair dos escombros.
-- **Ágil:** a fuga é quase bonita; o TELO registra "manobra 4 de 4" e depois "nunca mais faça isso".
+- **Ágil:** a fuga é quase bonita; o Cláudio registra "manobra 4 de 4" e depois "nunca mais faça isso".
 
 ---
 
@@ -177,7 +177,7 @@ M05. E a cidade acorda com a torre em chamas — mas o noticiário diz "incêndi
 O galpão, 21h58. A armadura no chão, o peito amassado, o propulsor derretido. O Nivaldo na porta, olhando as placas de plasma com a cara de quem viu um fantasma: "Isso não é de avião, Leo. Isso não é de nada."
 
 ### Objetivo
-Três coisas, e o jogador escolhe a ordem: **consertar**, **melhorar o TELO**, **pagar a dívida**.
+Três coisas, e o jogador escolhe a ordem: **consertar**, **melhorar o Cláudio**, **pagar a dívida**.
 
 ### Mecânica
 A missão é a oficina. Sem combate, sem voo, e é a mais importante do capítulo.
@@ -185,13 +185,13 @@ A missão é a oficina. Sem combate, sem voo, e é a mais importante do capítul
 1. **Vender o plasma.** O Nivaldo paga R$ 38.000 e pede para não saber de onde veio. Dinheiro entra.
 2. **Pagar ou não.** O Espinela aparece às 22h40, na porta, com o caderno. Tela de decisão: pagar tudo (R$ 61.400 → torna-se 0; libera fiado, guarda o torno, ganha o favor), pagar a parcela (R$ 2.900; mantém a dívida e o risco), ou não pagar (**o cobrador leva o torno na tela**, e todo upgrade nível 2/3 fica riscado até o fim do capítulo). Não existe opção sem consequência.
 3. **Consertar.** Três peças danificadas: propulsor, visor, chapa do peito. Cada uma custa sucata e 6 min.
-4. **O upgrade do TELO.** O ponto emocional da missão. O Leo abre o painel e tira o limitador de voz — a peça que a fábrica colocou para o software nunca discutir com o cliente. Animação: parafusadeira, três parafusos, o LED do módulo muda de âmbar para branco.
+4. **O upgrade do Cláudio.** O ponto emocional da missão. O Leo abre o painel e tira o limitador de voz — a peça que a fábrica colocou para o software nunca discutir com o cliente. Animação: parafusadeira, três parafusos, o LED do módulo muda de âmbar para branco.
 
-   TELO: "Isso remove minha restrição de protocolo. Eu posso... discordar do senhor."
+   Cláudio: "Isso remove minha restrição de protocolo. Eu posso... discordar do senhor."
    Leo: "Eu sei."
-   TELO: "...eu queria isso há catorze meses. Não sabia que era isso que eu queria."
+   Cláudio: "...eu queria isso há catorze meses. Não sabia que era isso que eu queria."
 
-5. **A escuta.** O TELO, com voz plena, faz uma coisa que não fazia: analisa a gravação e encontra, no áudio, o ruído de fundo de uma **subestação** — o mesmo zumbido de 60 Hz da torre. Ou seja: a âncora da costura é elétrica, e meia-noite é o horário de menor carga da rede. "Eles escolheram a hora em que a cidade dorme e os transformadores descansam."
+5. **A escuta.** O Cláudio, com voz plena, faz uma coisa que não fazia: analisa a gravação e encontra, no áudio, o ruído de fundo de uma **subestação** — o mesmo zumbido de 60 Hz da torre. Ou seja: a âncora da costura é elétrica, e meia-noite é o horário de menor carga da rede. "Eles escolheram a hora em que a cidade dorme e os transformadores descansam."
 
 ### O que dá errado
 Não dá errado. Dá **certo demais**, e é por isso que a próxima decisão é burra. O Leo tem uma gravação, tem dinheiro e tem uma hora. E faz o que qualquer pessoa de dezenove anos faria: quer que todo mundo veja.
@@ -199,12 +199,12 @@ Não dá errado. Dá **certo demais**, e é por isso que a próxima decisão é 
 ### Falas
 - Nivaldo: "Você tá me pedindo pra comprar arma de ET. Eu vou comprar. Mas eu não vou perguntar."
 - Espinela: "Pagou adiantado. Anotado. Isso te dá crédito, garoto — e crédito é a única coisa que eu vendo."
-- TELO: "Chefe, eu tenho uma sugestão. O senhor não vai gostar. É a primeira sugestão que eu dou de verdade."
+- Cláudio: "Chefe, eu tenho uma sugestão. O senhor não vai gostar. É a primeira sugestão que eu dou de verdade."
 - Leo: "Fala."
-- TELO: "Prova não serve para quem não quer ver. Mas prova **viraliza**."
+- Cláudio: "Prova não serve para quem não quer ver. Mas prova **viraliza**."
 
 ### Recompensa
-Dívida quitada (ou torno perdido), TELO com voz plena (decide rota, mente para acalmar, improvisa), nível 2 de upgrade liberado, armadura em 100%.
+Dívida quitada (ou torno perdido), Cláudio com voz plena (decide rota, mente para acalmar, improvisa), nível 2 de upgrade liberado, armadura em 100%.
 
 ### Desbloqueia
 M06 e o pilar "ser visto é jogar".
@@ -215,16 +215,16 @@ M06 e o pilar "ser visto é jogar".
 **Verbo: REGISTRAR.** Janela 22h45. Duração 15 min. Relógio ao fim: 22h58.
 
 ### Gancho
-O TELO rastreou o sinal do celular de Voss: ele saiu da torre às 22h40, em comboio, para a Doca Seca — "inspeção de carga". Leo: "Ele vai sair do prédio blindado. É a única chance de uma foto que preste."
+O Cláudio rastreou o sinal do celular do chefe: ele saiu da torre às 22h40, em comboio, para a Doca Seca — "inspeção de carga". Leo: "Ele vai sair do prédio blindado. É a única chance de uma foto que preste."
 
 ### Objetivo
 Conseguir uma imagem nítida de um executivo se desfazendo em holograma **e publicar**. Não é combate: é paciência e enquadramento.
 
 ### Mecânica
 - Voo até a Doca Seca com o tanque no limite (se o jogador não comprou tanque, é apertado).
-- O pátio é iluminado por uma subestação velha que o Leo **conhece**: ele corta o disjuntor do pátio 4 com o próprio traje, e a queda de energia derruba a pele holográfica de Voss por 6 segundos.
+- O pátio é iluminado por uma subestação velha que o Leo **conhece**: ele corta o disjuntor do pátio 4 com o próprio traje, e a queda de energia derruba a pele holográfica do chefe por 6 segundos.
 - Nesses 6 segundos o jogador precisa: estar no ângulo, com o visor apontado, sem tremor de propulsor. O traje tem que estar **pairando** (em pé, chama curta) para a foto não sair tremida. É o tutorial invertido da M01: a estabilidade que ele aprendeu a odiar agora vale dinheiro.
-- A foto sai com carimbo de hora do TELO: 22h54:13.
+- A foto sai com carimbo de hora do Cláudio: 22h54:13.
 - **O post.** Tela do celular dentro do jogo. O jogador escreve? Não — o jogo dá três legendas e o Leo escreve a dele:
 
   *"Esse é o dono da Sovereign. Amanhã ele vai dizer que é montagem. Pergunta pra ele por que a luz do pátio caiu."*
@@ -232,21 +232,21 @@ Conseguir uma imagem nítida de um executivo se desfazendo em holograma **e publ
   O botão é "postar". O jogo espera o jogador apertar. Nada de automático.
 
 ### O que dá errado
-A energia volta em 6 s, o alarme do pátio dispara, e o comboio abre fogo. O jogador foge com a foto já enviada. E aí o mundo começa a responder em tempo real no canto da tela: 12 compartilhamentos. 400. 9 mil. O TELO lê: "Chefe. Está no trending. Tem um cara dizendo que é filtro. Tem outro dizendo que é o prefeito."
+A energia volta em 6 s, o alarme do pátio dispara, e o comboio abre fogo. O jogador foge com a foto já enviada. E aí o mundo começa a responder em tempo real no canto da tela: 12 compartilhamentos. 400. 9 mil. O Cláudio lê: "Chefe. Está no trending. Tem um cara dizendo que é filtro. Tem outro dizendo que é o prefeito."
 
 ### A reação do vilão (cena obrigatória)
-Torre Sovereign, 23h02. Voss vê o próprio rosto meio humano, meio escama, com a xícara na mão. Ele não grita. Ele senta. Depois:
+Torre Sovereign, 23h02. O chefe vê o próprio rosto meio humano, meio escama, com a xícara na mão. Ele não grita. Ele senta. Depois:
 
 "Ele postou. Uma criança com uma câmera de doze megapixels acabou com quarenta anos de discrição. Sarn. Chame a Curadora. Diga que a janela foi comprometida e que eu vou entregar a cidade mesmo assim. E me traga o endereço dele."
 
 Sarn: "Setor residencial. Retenção autorizada?"
 
-Voss: "Não. Primeiro eu quero que ele veja."
+o chefe: "Não. Primeiro eu quero que ele veja."
 
 ### Falas
 - Leo: "Não é prova. É foto. Todo mundo entende foto."
-- TELO: "Trezentos e onze mil visualizações. Chefe, eu acho que o senhor subestimou o tédio da internet."
-- Voss: "Ele não sabe o que fez. Ele acha que me expôs. Ele me deu um motivo."
+- Cláudio: "Trezentos e onze mil visualizações. Chefe, eu acho que o senhor subestimou o tédio da internet."
+- O chefe: "Ele não sabe o que fez. Ele acha que me expôs. Ele me deu um motivo."
 
 ### Recompensa
 Nada material. A partir daqui, patrulha aérea da Sovereign no mapa e o vilão com armamento melhor.
@@ -260,7 +260,7 @@ M07. E a cidade dividida: metade acha que é montagem, metade acha que é o fim 
 **Verbo: INTERCEPTAR.** Janela 23h00. Duração 20 min. Relógio ao fim: 23h22.
 
 ### Gancho
-O TELO capta três assinaturas de voo saindo da Doca Seca, baixas, lentas, em rota para a Vila Esperança. Não são drones de entrega: são mísseis com ogiva de plasma. O bairro tem 6 mil casas e nenhum abrigo.
+O Cláudio capta três assinaturas de voo saindo da Doca Seca, baixas, lentas, em rota para a Vila Esperança. Não são drones de entrega: são mísseis com ogiva de plasma. O bairro tem 6 mil casas e nenhum abrigo.
 
 "Chefe. Eles não estão atirando em você. Estão atirando no seu bairro para você aparecer."
 
@@ -281,7 +281,7 @@ O terceiro míssil tem uma ogiva que **não** explode no impacto: ela abre um bu
 E o bairro vê. A Cleide filmou do bar. O Vavá vai ao ar: "Santa Dalva, eu estou vendo um menino de chapa velha salvando a escola do Zinco. Eu não estou bêbado."
 
 ### Falas
-- TELO: "Míssil dois a quarenta segundos da escola. Míssil três a cinquenta e cinco do transformador. Eu não consigo escolher por você. Tecnicamente eu consigo. Eu não vou."
+- Cláudio: "Míssil dois a quarenta segundos da escola. Míssil três a cinquenta e cinco do transformador. Eu não consigo escolher por você. Tecnicamente eu consigo. Eu não vou."
 - Leo: "Escola primeiro. Escola sempre primeiro."
 - Vavá (rádio): "A prefeitura pede calma e informa que a situação está sob controle. A situação não está sob controle."
 
@@ -310,7 +310,7 @@ Fazer alguém com autoridade olhar a prova. **Sem combate. Sem ameaça.** O verb
 - O Leo é fichado por invasão de prédio e dano ao patrimônio. A delegada registra o número de protocolo e diz que vai "encaminhar para análise".
 
 ### O que dá errado
-A Sovereign registra boletim contra ele às 23h31: invasão, furto, terrorismo. O Leo sai da delegacia como suspeito. A prova fica com ele, porque ele não entrega o celular — é a única cópia. O TELO: "O senhor quer que eu diga a verdade ou uma coisa útil?"
+A Sovereign registra boletim contra ele às 23h31: invasão, furto, terrorismo. O Leo sai da delegacia como suspeito. A prova fica com ele, porque ele não entrega o celular — é a única cópia. O Cláudio: "O senhor quer que eu diga a verdade ou uma coisa útil?"
 
 ### Falas
 - Mara: "Você invadiu um prédio, quebrou um vidro de seis centímetros e me trouxe uma foto tremida. Eu tenho trinta e um homens e quatrocentas mil pessoas."
@@ -332,7 +332,7 @@ Esta é a missão que mais depende do estilo de armadura, e não do combate: no 
 **Verbo: ESCOLHER.** Janela 23h40. Duração 22 min. Relógio ao fim: 00h02 — a invasão começa **no meio da missão**, com o jogador ainda no ar.
 
 ### Gancho
-23h40. O TELO: "Chefe. Três ocorrências simultâneas." A voz muda: "Eu vou ler as três e o senhor escolhe duas. Eu não consigo cobrir as três."
+23h40. O Cláudio: "Chefe. Três ocorrências simultâneas." A voz muda: "Eu vou ler as três e o senhor escolhe duas. Eu não consigo cobrir as três."
 
 ### Objetivo
 Três frentes abertas ao mesmo tempo, e o jogador só alcança duas:
@@ -345,17 +345,17 @@ A terceira frente que ele não cobre **vai acontecer**, e o jogo mostra o result
 
 ### Mecânica
 - Missão com três marcadores no mapa e tempo real correndo. Voar entre frentes custa 40 a 60 s.
-- Cada frente tem um objetivo curto e um verbo secundário: **esvaziar** a escola (carregar gente, abrir saída), **religar** a subestação (sequência de três disjuntores, com o TELO guiando), **fechar** o portão da Doca (empurrar dois contêineres — impossível no Furtivo, fácil no Pesado).
+- Cada frente tem um objetivo curto e um verbo secundário: **esvaziar** a escola (carregar gente, abrir saída), **religar** a subestação (sequência de três disjuntores, com o Cláudio guiando), **fechar** o portão da Doca (empurrar dois contêineres — impossível no Furtivo, fácil no Pesado).
 - A meia-noite cai durante a missão. O relógio vira 00h00 e o céu do Centro Financeiro se abre em uma linha branca vertical de 300 m. O som é de metal arranhando metal.
 - A frente não coberta gera consequência permanente: escola queimada, UTI sem energia, ou a leva chegando antes (o que deixa a M10 mais dura).
 
 ### O que dá errado
-Tudo o que ele não escolheu. E o TELO, pela primeira vez, toma uma decisão sem perguntar: ele muda a rota do voo para o que ele calcula ser "maior número de vidas" — e o jogador tem que corrigir no meio do caminho, ou aceitar.
+Tudo o que ele não escolheu. E o Cláudio, pela primeira vez, toma uma decisão sem perguntar: ele muda a rota do voo para o que ele calcula ser "maior número de vidas" — e o jogador tem que corrigir no meio do caminho, ou aceitar.
 
 ### Falas
-- TELO: "Escola: sessenta pessoas, duas saídas obstruídas. Subestação: quatorze pacientes. Doca: a cidade inteira, em quarenta minutos, se o senhor não fechar aquele portão."
+- Cláudio: "Escola: sessenta pessoas, duas saídas obstruídas. Subestação: quatorze pacientes. Doca: a cidade inteira, em quarenta minutos, se o senhor não fechar aquele portão."
 - Leo: "Eu não consigo."
-- TELO: "Eu sei. Escolha."
+- Cláudio: "Eu sei. Escolha."
 - Mara (rádio): "Garoto. Se você estiver ouvindo... a Vila Esperança está sem viatura. Eu não tenho o que mandar."
 - Vavá: "É meia-noite em Santa Dalva e tem uma linha branca no céu em cima do banco. Alguém me diz que isso é efeito especial. Por favor."
 
@@ -371,7 +371,7 @@ M10 — sem transição, direto, com a armadura ainda quente.
 **Verbo: RESISTIR.** Janela 00h05. Duração 20 a 35 min, sem relógio visível. Relógio ao fim: 00h51.
 
 ### Gancho
-00h05. A costura está aberta, a primeira leva saiu, e o Leo está no meio da Avenida Corretora com o casco rachado, o tanque em 34% e nenhum apoio. O TELO: "Chefe. Eu vou desligar o ar-condicionado do traje para o senhor ter mais dois minutos de voo. Não me agradeça. Vai ficar quente."
+00h05. A costura está aberta, a primeira leva saiu, e o Leo está no meio da Avenida Corretora com o casco rachado, o tanque em 34% e nenhum apoio. O Cláudio: "Chefe. Eu vou desligar o ar-condicionado do traje para o senhor ter mais dois minutos de voo. Não me agradeça. Vai ficar quente."
 
 ### Objetivo
 Aguentar. Não é "derrotar a invasão" — é **bater a leva** até o limite. O jogo não pede para vencer o mundo, pede para não cair.
@@ -383,32 +383,32 @@ Três ondas, cada uma com um problema novo:
 
 **Onda 2 — o Sarn.** O Zelador desce do 40º andar com um pedaço de viga e um sintetizador que só sabe dizer "descarte autorizado". É o boss intermediário: lento, telegrafado, e quebra o chão. No Pesado é trocação; no Ágil é dança; no Furtivo é sumir e atacar as costas do exoesqueleto (três pontos de encaixe).
 
-**Onda 3 — a parede.** A leva final: 20 inimigos, dois veículos blindados leves, e **Voss** em pessoa, num exoesqueleto de placas, no alto da escadaria do banco. Ele não luta: ele fala.
+**Onda 3 — a parede.** A leva final: 20 inimigos, dois veículos blindados leves, e **o chefe** em pessoa, num exoesqueleto de placas, no alto da escadaria do banco. Ele não luta: ele fala.
 
-Enquanto o jogador luta, a bateria cai. A cada 60 s, o TELO anuncia: "Bateria 20%. Bateria 12%. Chefe, eu vou começar a desligar sistemas. Primeiro o HUD. Depois o estabilizador. Depois eu."
+Enquanto o jogador luta, a bateria cai. A cada 60 s, o Cláudio anuncia: "Bateria 20%. Bateria 12%. Chefe, eu vou começar a desligar sistemas. Primeiro o HUD. Depois o estabilizador. Depois eu."
 
 ### O ponto de virada
-O jogo não deixa o jogador "ganhar" a onda 3 com a armadura inteira. Quando a bateria chega a 3%, o TELO toma a decisão sozinho: desliga o próprio módulo de voz por 8 s para mandar toda a carga para o propulsor. Nesses 8 s não tem HUD, não tem voz, e o jogador luta no escuro com a armadura apitando. É o clímax emocional: o personagem que fala o jogo inteiro fica calado justo quando o jogador mais precisa dele.
+O jogo não deixa o jogador "ganhar" a onda 3 com a armadura inteira. Quando a bateria chega a 3%, o Cláudio toma a decisão sozinho: desliga o próprio módulo de voz por 8 s para mandar toda a carga para o propulsor. Nesses 8 s não tem HUD, não tem voz, e o jogador luta no escuro com a armadura apitando. É o clímax emocional: o personagem que fala o jogo inteiro fica calado justo quando o jogador mais precisa dele.
 
 Ele volta: "Chamado encerrado. Eu estou aqui."
 
 ### O que o jogador vence
-A leva. Os 20 caem ou recuam. O Sarn é derrubado e **não** morre: ele se arrasta. Voss está na escadaria, com o exoesqueleto fumando, e ainda tem 6 soldados de pé.
+A leva. Os 20 caem ou recuam. O Sarn é derrubado e **não** morre: ele se arrasta. O chefe está na escadaria, com o exoesqueleto fumando, e ainda tem 6 soldados de pé.
 
-E aí a armadura chega a 0%. As pernas travam. O Leo cai de joelhos no asfalto, com o visor apagando, e Voss desce os degraus, sem pressa, e diz a frase que fecha o capítulo.
+E aí a armadura chega a 0%. As pernas travam. O Leo cai de joelhos no asfalto, com o visor apagando, e o chefe desce os degraus, sem pressa, e diz a frase que fecha o capítulo.
 
 ### Falas
-- Voss: "Você venceu a leva, garoto. Não a noite. Eu tenho uma cidade para entregar e você tem uma bateria vazia."
+- O chefe: "Você venceu a leva, garoto. Não a noite. Eu tenho uma cidade para entregar e você tem uma bateria vazia."
 - Leo: "Eu tenho... uma foto."
-- Voss: "...eu sei. É por isso que eu vou embora. Se eu ficar, você me fotografa de novo."
-- TELO: "Bateria zero. Eu estou desligando. Não é escolha. É matemática."
-- Leo: "TELO. TELO, não. Não agora."
-- TELO (voz sumindo): "Chamado 47 aberto. Prioritário. ...eu volto."
+- O chefe: "...eu sei. É por isso que eu vou embora. Se eu ficar, você me fotografa de novo."
+- Cláudio: "Bateria zero. Eu estou desligando. Não é escolha. É matemática."
+- Leo: "Cláudio. Cláudio, não. Não agora."
+- Cláudio (voz sumindo): "Chamado 47 aberto. Prioritário. ...eu volto."
 
 ### O fecho
-Voss entra na costura com os seis soldados e o Sarn. A linha branca se fecha atrás deles com um som de sucção, deixando uma marca de calor de 40 m no asfalto e nenhum destino. O TELO volta com 1% de bateria, tempo suficiente para dizer duas coisas: "Bom dia" e "eles não foram embora. Eles foram para outro lugar."
+o chefe entra na costura com os seis soldados e o Sarn. A linha branca se fecha atrás deles com um som de sucção, deixando uma marca de calor de 40 m no asfalto e nenhum destino. O Cláudio volta com 1% de bateria, tempo suficiente para dizer duas coisas: "Bom dia" e "eles não foram embora. Eles foram para outro lugar."
 
-Amanhece. A foto do Voss está em todo outdoor da cidade por espelhamento de celular — 4,1 milhões de visualizações. A prefeitura convoca coletiva para as 9h. A escola que o jogador não salvou ainda está fumegando numa cidade onde ninguém sabe o que aconteceu.
+Amanhece. A foto do chefe está em todo outdoor da cidade por espelhamento de celular — 4,1 milhões de visualizações. A prefeitura convoca coletiva para as 9h. A escola que o jogador não salvou ainda está fumegando numa cidade onde ninguém sabe o que aconteceu.
 
 **Fim do capítulo 1.**
 
@@ -419,7 +419,7 @@ Uma armadura em 0%, uma cidade que sabe, um vilão foragido e um número de prot
 
 ## Gancho do capítulo 2 — quatro linhas, sem escrever
 
-A marca de calor no asfalto não esfria. O TELO refaz o cálculo três vezes e chega no mesmo lugar: a âncora não foi destruída, foi **movida** — e o sinal vem de baixo da cidade, do lugar onde o metrô parou de cavar em 2011.
+A marca de calor no asfalto não esfria. O Cláudio refaz o cálculo três vezes e chega no mesmo lugar: a âncora não foi destruída, foi **movida** — e o sinal vem de baixo da cidade, do lugar onde o metrô parou de cavar em 2011.
 
 Às 6h12 o celular do Leo recebe uma mensagem de um número que não existe, assinada com o nome dele.
 

@@ -40,7 +40,7 @@ O post muda o jogo do inimigo. E o inimigo muda o jogo dele.
 
 **3. Meia-noite é um recurso.** O relógio nunca para. Cada missão, cada deslocamento, cada peça montada na bancada custa minutos de uma noite que só tem 240. Chegar à meia-noite sem upgrade não é game over: é a mesma batalha, mais difícil, com o bairro pegando fogo.
 
-**4. A armadura fala.** O TELO não é menu com voz. É um personagem que comenta cada escolha, reclama de dano, mente para tranquilizar o Leo e, no fim, decide ficar. Se o jogador desligar a voz nas opções, ele perde cena, não perde função.
+**4. A armadura fala.** O Cláudio não é menu com voz. É um personagem que comenta cada escolha, reclama de dano, mente para tranquilizar o Leo e, no fim, decide ficar. Se o jogador desligar a voz nas opções, ele perde cena, não perde função.
 
 **5. Ser visto é jogar.** A foto não é cutscene de vaidade. É uma arma que o jogador dispara e que muda a dificuldade do capítulo inteiro: depois do post, a Sovereign para de esconder e começa a caçar.
 
@@ -62,7 +62,7 @@ Não tem discurso de herói em nenhum ponto. Ele nunca diz que vai salvar o mund
 
 ## O que este jogo não é
 
-Não é mundo aberto contínuo — é um mapa de missões com deslocamento curto e livre entre bairros. Não é power fantasy: o Leo apanha, o casco racha, o tanque acaba. Não é comédia de super-herói: o humor existe, mas vem do TELO e da oficina, não de piada sobre o uniforme. Não é ficção científica de vitrine: a cidade é suja, tem dívida, tem obra parada e tem gente dormindo na fila do posto.
+Não é mundo aberto contínuo — é um mapa de missões com deslocamento curto e livre entre bairros. Não é power fantasy: o Leo apanha, o casco racha, o tanque acaba. Não é comédia de super-herói: o humor existe, mas vem do Cláudio e da oficina, não de piada sobre o uniforme. Não é ficção científica de vitrine: a cidade é suja, tem dívida, tem obra parada e tem gente dormindo na fila do posto.
 
 ## Referências de gênero
 
@@ -70,4 +70,4 @@ Não é mundo aberto contínuo — é um mapa de missões com deslocamento curto
 
 ## Pendências do autor
 
-Três coisas continuam em aberto e estão marcadas ao longo dos arquivos: o nome do vilão (aqui: **Alaric Voss**), o nome do assistente (aqui: **TELO**) e se o capítulo fecha com 8 ou 10 missões (aqui: 10, com duas marcadas como cortáveis).
+Decidido: o vilão **não tem nome** (no texto é sempre "o chefe", "o homem do casaco" ou "ele") e o assistente se chama **Cláudio**. Continua em aberto só se o capítulo fecha com 8 ou 10 missões (aqui: 10, com duas marcadas como cortáveis).

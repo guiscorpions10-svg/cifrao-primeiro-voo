@@ -12,7 +12,7 @@ Uma pilha de sucata que funciona. Não tem liga especial, não tem núcleo de en
 | Propulsores | Dois motores de cortador de grama (Ágil) / pistões de prensa (Pesado) / nada (Furtivo) | Empuxo |
 | Servos | Braço de robô de solda de linha de montagem desativada | Movimento dos dedos e das pernas |
 | Visor | Duas telas de celular quebrado, coladas | HUD |
-| Software | TELO 1.4, firmware de atendimento | Voz, telemetria, depois decisão |
+| Software | Cláudio 1.4, firmware de atendimento | Voz, telemetria, depois decisão |
 
 ## Onde se equipa
 
@@ -24,10 +24,10 @@ A única exceção é o **traje autônomo** (ver abaixo), e é justamente por is
 
 Duas escolhas, em uma tela só, dentro da oficina, com a armadura aberta no chão em cinco peças.
 
-1. **Nome.** Campo de texto, padrão "Leo". É o nome que o TELO usa, que a Cleide usa, que o jornal usa. Aparece no post da M06.
+1. **Nome.** Campo de texto, padrão "Leo". É o nome que o Cláudio usa, que a Cleide usa, que o jornal usa. Aparece no post da M06.
 2. **Estilo.** Três bancadas diferentes na garagem. O jogador escolhe olhando, não lendo tabela: cada bancada tem a peça montada e uma animação de 6 s mostrando como aquilo voa.
 
-O estilo não muda durante o capítulo. O jogo diz isso uma vez, em uma linha do TELO: "Escolha com calma. Eu não tenho o instalador do outro."
+O estilo não muda durante o capítulo. O jogo diz isso uma vez, em uma linha do Cláudio: "Escolha com calma. Eu não tenho o instalador do outro."
 
 ## Os três estilos
 
@@ -100,7 +100,7 @@ Carcaça laranja do motor ainda aparece. 82 kg. Dois propulsores vetoriais amarr
 
 ## Upgrades
 
-Toda melhoria paga tem **animação de construção de 5 a 8 s** na bancada: o Leo soldando, apertando, testando, o TELO comentando. Nunca é menu que pisca. Ver a especificação em `06-experiencia-e-telas.md`.
+Toda melhoria paga tem **animação de construção de 5 a 8 s** na bancada: o Leo soldando, apertando, testando, o Cláudio comentando. Nunca é menu que pisca. Ver a especificação em `06-experiencia-e-telas.md`.
 
 | Ramo | Nível | Efeito | Custo |
 |---|---|---|---|

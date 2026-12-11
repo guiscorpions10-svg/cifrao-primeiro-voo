@@ -21,7 +21,7 @@ Subúrbio de ruas estreitas, casas geminadas, fiação pendurada, alto-falante d
 - **Viaduto do Zinco** — onde o Leo faz o primeiro voo rasante. Tem cabo de alta tensão de um lado, caixa d'água do outro e 4,2 metros de vão livre.
 
 ### 2. Baixada dos Trilhos — o cemitério de máquinas
-Pátio ferroviário desativado em 2009, hoje um quilômetro de vagão tombado, trilho enterrado e desmanche. É de onde saiu metade da armadura e é de onde saiu o TELO: uma pilha de centrais de atendimento descartadas quando a terceirizada faliu, com o firmware de voz ainda funcionando.
+Pátio ferroviário desativado em 2009, hoje um quilômetro de vagão tombado, trilho enterrado e desmanche. É de onde saiu metade da armadura e é de onde saiu o Cláudio: uma pilha de centrais de atendimento descartadas quando a terceirizada faliu, com o firmware de voz ainda funcionando.
 
 Controlada pelos **Trilhos**, uma gangue de desmanche que não é vilã e não é aliada. Vendem peça, compram peça, e cobram pedágio em cobre.
 

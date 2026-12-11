@@ -217,7 +217,7 @@ func _die() -> void:
 	_play("die", 0.1)
 	Audio.play("impact", -3.0, 0.9)
 	_burst_sparks()
-	Telo.say("enemy_down", true)
+	Claudio.say("enemy_down", true)
 	await get_tree().create_timer(4.5).timeout
 	if is_instance_valid(self):
 		queue_free()
@@ -303,7 +303,7 @@ func _enter_alert() -> void:
 	_last_seen = player.global_position
 	if not _seen_once:
 		_seen_once = true
-		Telo.say("enemy_spotted", true, true)
+		Claudio.say("enemy_spotted", true, true)
 	if visor_material:
 		visor_material.emission_energy_multiplier = 8.0
 		get_tree().create_timer(0.6).timeout.connect(func() -> void:
@@ -399,7 +399,7 @@ func _fire() -> void:
 	_tracer(from, to)
 	if player.has_method("take_damage"):
 		player.take_damage(DAMAGE)
-		Telo.say("hit_taken", false)
+		Claudio.say("hit_taken", false)
 
 
 func _tracer(from: Vector3, to: Vector3) -> void:

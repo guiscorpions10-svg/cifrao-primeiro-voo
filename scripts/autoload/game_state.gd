@@ -131,8 +131,8 @@ const CHAPTER_MISSIONS := [
 var missions_done: Array = []
 var mission_current := "m01"
 var seen_intro := false
-## M05: o limitador de voz saiu (o TELO pode discordar).
-var telo_voice := false
+## M05: o limitador de voz saiu (o CLÁUDIO pode discordar).
+var claudio_voice := false
 ## M05: como a dívida foi resolvida — "quitada", "parcela", "recusada".
 var debt_choice := ""
 var torno_lost := false
@@ -364,7 +364,8 @@ func save_game() -> void:
 	cfg.set_value("world", "missions_done", missions_done)
 	cfg.set_value("world", "mission_current", mission_current)
 	cfg.set_value("world", "seen_intro", seen_intro)
-	cfg.set_value("world", "telo_voice", telo_voice)
+	# chave "telo_voice" é legado (saves antigos); o campo agora é claudio_voice
+	cfg.set_value("world", "telo_voice", claudio_voice)
 	cfg.set_value("world", "debt_choice", debt_choice)
 	cfg.set_value("world", "torno_lost", torno_lost)
 	cfg.set_value("world", "protocol", protocol)
@@ -394,7 +395,7 @@ func load_game() -> bool:
 		missions_done = md
 	mission_current = String(cfg.get_value("world", "mission_current", mission_current))
 	seen_intro = bool(cfg.get_value("world", "seen_intro", seen_intro))
-	telo_voice = bool(cfg.get_value("world", "telo_voice", telo_voice))
+	claudio_voice = bool(cfg.get_value("world", "telo_voice", claudio_voice))
 	debt_choice = String(cfg.get_value("world", "debt_choice", debt_choice))
 	torno_lost = bool(cfg.get_value("world", "torno_lost", torno_lost))
 	protocol = String(cfg.get_value("world", "protocol", protocol))
@@ -527,7 +528,7 @@ func award_mission(amount: int) -> void:
 
 func advance(minutes: int) -> void:
 	clock_minutes += minutes
-	Telo.check_clock(clock_minutes)
+	Claudio.check_clock(clock_minutes)
 
 
 func clock_text() -> String:
@@ -548,7 +549,7 @@ func reset() -> void:
 	missions_done = []
 	mission_current = "m01"
 	seen_intro = false
-	telo_voice = false
+	claudio_voice = false
 	debt_choice = ""
 	torno_lost = false
 	protocol = ""

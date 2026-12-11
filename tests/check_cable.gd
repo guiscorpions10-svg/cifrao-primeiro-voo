@@ -1,6 +1,6 @@
 extends SceneTree
 ## Checagem headless do cabo de 13,8 kV: encostar solta arco, derruba o Leo
-## ~6 m, tira casco e o TELO comenta.
+## ~6 m, tira casco e o CLÁUDIO comenta.
 
 func _initialize() -> void:
 	await process_frame

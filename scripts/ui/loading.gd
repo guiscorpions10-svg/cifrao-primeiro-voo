@@ -91,7 +91,7 @@ func _build() -> void:
 	_hint.custom_minimum_size = Vector2(760, 0)
 	_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_hint.text = "TELO: " + String(HINTS[randi() % HINTS.size()])
+	_hint.text = "CLÁUDIO: " + String(HINTS[randi() % HINTS.size()])
 	_hint.add_theme_font_size_override("font_size", 15)
 	_hint.add_theme_color_override("font_color", Color(0.45, 0.62, 0.70))
 	add_child(_hint)

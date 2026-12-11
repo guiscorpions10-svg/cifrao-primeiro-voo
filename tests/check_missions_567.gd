@@ -41,10 +41,10 @@ func _initialize() -> void:
 	workshop._m05_step("repair")
 	await create_timer(3.2).timeout
 	_ok("m05 peças consertadas (idx 2)", mission.index == 2)
-	workshop._m05_step("telo")
+	workshop._m05_step("claudio")
 	await create_timer(0.4).timeout
 	_ok("m05 voz plena (idx 3)", mission.index == 3)
-	_ok("telo_voice marcado", gs.telo_voice)
+	_ok("claudio_voice marcado", gs.claudio_voice)
 	workshop._m05_step("pay")
 	await create_timer(0.2).timeout
 	_ok("m05 dívida aberta no painel", workshop.debt_panel.visible)

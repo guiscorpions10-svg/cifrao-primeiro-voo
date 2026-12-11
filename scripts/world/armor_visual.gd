@@ -67,6 +67,11 @@ func _mat(color: Color, metallic: float, rough: float, emissive: Color = Color(0
 	m.albedo_color = color
 	m.metallic = metallic
 	m.roughness = rough
+	# verniz fino na chapa: é o que faz o metal aparecer na luz de rua
+	if metallic > 0.30:
+		m.clearcoat_enabled = true
+		m.clearcoat = 0.55
+		m.clearcoat_roughness = 0.22
 	if energy > 0.0:
 		m.emission_enabled = true
 		m.emission = emissive
@@ -172,6 +177,22 @@ func _build_armor_model(path: String) -> void:
 				var m = (child as MeshInstance3D).get_active_material(0)
 				if m is StandardMaterial3D:
 					visor_material = m as StandardMaterial3D
+	# verniz no modelo: cada chapa metálica ganha brilho de tinta automotiva
+	for n in inst.find_children("*", "MeshInstance3D", true, false):
+		var mi := n as MeshInstance3D
+		if mi.mesh == null:
+			continue
+		for k in mi.mesh.get_surface_count():
+			var mat := mi.get_surface_override_material(k)
+			if mat == null:
+				mat = mi.mesh.surface_get_material(k)
+			if mat is StandardMaterial3D:
+				var sm := (mat as StandardMaterial3D).duplicate() as StandardMaterial3D
+				if sm.metallic > 0.30:
+					sm.clearcoat_enabled = true
+					sm.clearcoat = 0.60
+					sm.clearcoat_roughness = 0.20
+				mi.set_surface_override_material(k, sm)
 	# empuxo sai das palmas
 	_add_flame(Vector3(0.42, -0.23, 0.0), 1.0)
 	_add_flame(Vector3(-0.42, -0.23, 0.0), -1.0)

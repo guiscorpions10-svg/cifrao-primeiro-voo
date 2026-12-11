@@ -27,7 +27,7 @@ O capítulo começa às **20h00** e a invasão está marcada para **00h00**. Sã
 | Repetir missão falhada | 5 min, sempre |
 | Cutscene de transição | 1 min |
 
-**O que o relógio faz.** O HUD mostra a hora em cima, ao lado do tanque. Às 22h ele fica âmbar. Às 23h30, vermelho. A cada missão concluída, o TELO lê a hora em voz alta, sem drama: "22h41. Restam uma hora e dezenove."
+**O que o relógio faz.** O HUD mostra a hora em cima, ao lado do tanque. Às 22h ele fica âmbar. Às 23h30, vermelho. A cada missão concluída, o Cláudio lê a hora em voz alta, sem drama: "22h41. Restam uma hora e dezenove."
 
 **Por que ele importa.** Se o jogador gastar demais em bicos e upgrades, ele chega à M09 com menos peça comprada e à M10 com tanque menor. Chegar à meia-noite não é game over: é a mesma batalha, com o bairro em chamas e o vilão mais bem armado. O jogo avisa uma vez, na M05, e nunca mais.
 
@@ -41,7 +41,7 @@ O capítulo começa às **20h00** e a invasão está marcada para **00h00**. Sã
 | 2 | O Cofre do 74º | **ASSALTAR** | 20h25 | 25 min | R$ 46.500, cobre, bateria, e a primeira suspeita |
 | 3 | Ventilação | **ESPIAR** | 21h05 | 20 min | A verdade: holograma, plasma, mapa, meia-noite |
 | 4 | Curto-Circuito | **ESCAPAR** | 21h30 | 18 min | Sobreviver; 22 kg de sucata e 3 placas de plasma |
-| 5 | Bancada | **CONSTRUIR** | 22h00 | 40 min | Upgrade do TELO, dívida quitada, armadura consertada |
+| 5 | Bancada | **CONSTRUIR** | 22h00 | 40 min | Upgrade do Cláudio, dívida quitada, armadura consertada |
 | 6 | A Foto | **REGISTRAR** | 22h45 | 15 min | Uma imagem nítida e um post que muda o inimigo |
 | 7 | Resposta | **INTERCEPTAR** | 23h00 | 20 min | Três mísseis abatidos; Vila Esperança de pé (ou não) |
 | 8 | Delegacia | **ENTREGAR** | 23h20 | 15 min | A prova entregue e devolvida; a ficha do Leo |
@@ -74,7 +74,7 @@ O capítulo é sobre um menino que resolve problema com dinheiro e descobre que 
 - **M01** desbloqueia: mapa, oficina, bicos.
 - **M02** desbloqueia: compra de peças no Nivaldo, nível 1 de upgrade.
 - **M04** desbloqueia: nível 2 de upgrade (precisa do torno).
-- **M05** desbloqueia: TELO com voz plena, nível 3, pagamento da dívida.
+- **M05** desbloqueia: Cláudio com voz plena, nível 3, pagamento da dívida.
 - **M06** desbloqueia: a Sovereign como facção hostil no mapa (patrulha aérea).
 - **M07** desbloqueia: **traje autônomo** (caro).
 - **M09** desbloqueia: a rádio da polícia no HUD.
@@ -95,11 +95,11 @@ Não existe game over de história. Existe casco em 0%.
 Toda missão do capítulo segue este esqueleto, com duração de 3 a 6 minutos de jogo real:
 
 1. **Gancho** (10–20 s) — por que ele sai de casa agora.
-2. **Aproximação** (30–60 s) — voo até o lugar, com o TELO falando do tanque.
+2. **Aproximação** (30–60 s) — voo até o lugar, com o Cláudio falando do tanque.
 3. **Objetivo** (90–150 s) — o verbo da missão, sem combate obrigatório.
 4. **O que dá errado** (30–60 s) — sempre uma coisa dá errado, e não é scriptada para o jogador perder.
 5. **Saída** (30–60 s) — voltar, ou não conseguir voltar.
-6. **Consequência** (10 s) — o TELO lê a hora e o saldo.
+6. **Consequência** (10 s) — o Cláudio lê a hora e o saldo.
 
 ## Save
 
@@ -107,4 +107,4 @@ Save automático em três pontos: ao chegar na oficina, ao concluir missão, ao 
 
 ## Gancho do capítulo 2 (não escrever)
 
-O Sarn arrasta o Voss para dentro da costura às 00h51, e a passagem fecha atrás deles deixando um rastro de calor no asfalto. O TELO calcula que a âncora não morreu: ela mudou de lugar, e está embaixo da cidade. A Curadora, do outro lado, manda uma frase só para o celular do Leo — no número dele, com o nome dele. E a armadura, em 0%, não sobe.
+O Sarn arrastao chefe para dentro da costura às 00h51, e a passagem fecha atrás deles deixando um rastro de calor no asfalto. O Cláudio calcula que a âncora não morreu: ela mudou de lugar, e está embaixo da cidade. A Curadora, do outro lado, manda uma frase só para o celular do Leo — no número dele, com o nome dele. E a armadura, em 0%, não sobe.

@@ -46,6 +46,7 @@ var _visor_light: OmniLight3D
 var _thruster_light: OmniLight3D
 var _attack_cooldown := 0.0
 var _landing_anim := 0.0
+var _fall_speed := 0.0
 var _step_timer := 0.0
 var _anim_lock := 0.0
 var _short_cooldown := 0.0
@@ -57,14 +58,14 @@ var _yaw_s := 0.0
 var _pitch_s := -0.12
 var _impact_cooldown := 0.0
 var _was_flying := false
-var _telo_low_fuel_said := false
+var _claudio_low_fuel_said := false
 
 
 func _ready() -> void:
 	_build_body()
 	_apply_stats()
 	add_to_group("player")
-	Telo.line_spoken.connect(_on_telo_line)
+	Claudio.line_spoken.connect(_on_claudio_line)
 
 
 func _build_body() -> void:
@@ -276,7 +277,7 @@ func assemble_armor() -> void:
 	visual.build(GameState.style(), true)
 	visual.assemble()
 	equipped = true
-	Telo.say("equip", true, true)
+	Claudio.say("equip", true, true)
 
 
 # ------------------------------------------------------------------ input
@@ -457,12 +458,14 @@ func _fly_physics(delta: float, dir: Vector3, moving: bool, thrust: bool, boost:
 	var drain := HOVER_DRAIN + (BOOST_DRAIN if (thrust or moving) else 0.0)
 	fuel = maxf(0.0, fuel - drain * delta)
 	fuel_changed.emit(fuel, max_fuel)
-	if fuel < max_fuel * 0.2 and not _telo_low_fuel_said:
-		_telo_low_fuel_said = true
-		Telo.say("low_fuel", false, true)
+	if fuel < max_fuel * 0.2 and not _claudio_low_fuel_said:
+		_claudio_low_fuel_said = true
+		Claudio.say("low_fuel", false, true)
 	if fuel <= 0.0:
 		_stop_flight(true)
 
+	if not is_on_floor():
+		_fall_speed = maxf(_fall_speed, -velocity.y)
 	var before := velocity.length()
 	move_and_slide()
 	var after := velocity.length()
@@ -473,7 +476,10 @@ func _fly_physics(delta: float, dir: Vector3, moving: bool, thrust: bool, boost:
 		_on_impact(before - after)
 	# só pousa de verdade quando está DESCENDO — subir do chão no impulso não conta
 	if is_on_floor() and _was_flying and velocity.y <= 0.5:
-		Telo.say("landed", false, true)
+		# peso do pouso: queda alta sacode a câmera e some rápido
+		shake(clampf(_fall_speed / 16.0, 0.0, 1.0) * 1.3)
+		_fall_speed = 0.0
+		Claudio.say("landed", false, true)
 		visual.set_thrust(false, false)
 		flying = false
 
@@ -481,13 +487,13 @@ func _fly_physics(delta: float, dir: Vector3, moving: bool, thrust: bool, boost:
 func _start_flight() -> void:
 	flying = true
 	velocity.y = maxf(velocity.y, 3.2)
-	_telo_low_fuel_said = false
+	_claudio_low_fuel_said = false
 	_play("takeoff", 0.1)
 	_anim_lock = 0.45
 	Audio.play("thruster_start", -8.0)
 	if not GameState.has_armor:
 		GameState.has_armor = true
-	Telo.say("first_flight", true)
+	Claudio.say("first_flight", true)
 
 
 func _stop_flight(engine_dead: bool = false) -> void:
@@ -501,7 +507,7 @@ func _stop_flight(engine_dead: bool = false) -> void:
 	_landing_anim = 0.6
 	Audio.play("land", -6.0)
 	if engine_dead:
-		Telo.say("fuel_empty", true, true)
+		Claudio.say("fuel_empty", true, true)
 
 
 func _update_pose(dir: Vector3, moving: bool) -> void:
@@ -512,7 +518,7 @@ func _update_pose(dir: Vector3, moving: bool) -> void:
 			pose = new_pose
 			visual.set_pose(pose)
 		if velocity.y > 8.0:
-			Telo.say("flying_high", false)
+			Claudio.say("flying_high", false)
 	else:
 		visual.set_thrust(false, false)
 		if pose != "stand":
@@ -534,14 +540,14 @@ func _on_impact(force: float) -> void:
 	_impact_cooldown = 1.2
 	var dmg := clampf(force * 2.0, 4.0, 26.0)
 	take_damage(dmg)
-	Telo.say("collision", false, true)
+	Claudio.say("collision", false, true)
 
 
 func shake(amount: float) -> void:
 	_shake = maxf(_shake, amount)
 
 
-## Curto no cabo de alta tensão: arco, queda de ~6 m, casco e fala do TELO.
+## Curto no cabo de alta tensão: arco, queda de ~6 m, casco e fala do CLÁUDIO.
 func take_short(amount: float) -> void:
 	if _short_cooldown > 0.0:
 		return
@@ -554,7 +560,7 @@ func take_short(amount: float) -> void:
 	shake(0.9)
 	take_damage(amount)
 	short_circuited.emit()
-	Telo.say("cable_hit", true, true)
+	Claudio.say("cable_hit", true, true)
 
 
 func take_damage(amount: float) -> void:
@@ -576,7 +582,7 @@ func _respawn() -> void:
 	hull_changed.emit(hull, max_hull)
 	fuel_changed.emit(fuel, max_fuel)
 	died.emit()
-	Telo.say("fuel_empty", true, true)
+	Claudio.say("fuel_empty", true, true)
 
 
 func set_input_blocked(blocked: bool) -> void:
@@ -592,6 +598,6 @@ func refuel_full() -> void:
 	hull_changed.emit(hull, max_hull)
 
 
-func _on_telo_line(_text: String, _context: String) -> void:
+func _on_claudio_line(_text: String, _context: String) -> void:
 	pass
 

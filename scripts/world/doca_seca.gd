@@ -1,6 +1,6 @@
 extends Node3D
 ## Doca Seca — pátio 4. Contêineres, refletores de sódio, subestação velha e a
-## plataforma onde o Voss desce do comboio. A M06 acontece aqui: cortar o
+## plataforma onde o homem desce do comboio. A M06 acontece aqui: cortar o
 ## disjuntor derruba a pele holográfica dele por seis segundos.
 
 const HOLO_SHADER := """
@@ -32,7 +32,7 @@ var _holo_light: OmniLight3D
 var _breaker_led: MeshInstance3D
 var _flood: Array[OmniLight3D] = []
 var _flicker := 0.0
-var _voss: Node3D
+var _boss: Node3D
 
 
 func _ready() -> void:
@@ -162,11 +162,11 @@ func _build() -> void:
 		wire.rotation_degrees.z = 8.0 * (i - 1)
 		add_child(wire)
 
-	# plataforma do Voss: piso elevado, holofote frio e a figura
+	# plataforma do homem: piso elevado, holofote frio e a figura
 	_box(Vector3(5.0, 0.4, 4.0), Vector3(-6.0, 0.2, -6.0), _mat(Color(0.10, 0.105, 0.11), 0.5, 0.5))
-	_voss = Node3D.new()
-	_voss.position = Vector3(-6.0, 0.4, -6.0)
-	add_child(_voss)
+	_boss = Node3D.new()
+	_boss.position = Vector3(-6.0, 0.4, -6.0)
+	add_child(_boss)
 	var suit := _mat(Color(0.045, 0.05, 0.058), 0.35, 0.45)
 	var body := MeshInstance3D.new()
 	var cap := CapsuleMesh.new()
@@ -175,7 +175,7 @@ func _build() -> void:
 	body.mesh = cap
 	body.position = Vector3(0, 0.95, 0)
 	body.material_override = suit
-	_voss.add_child(body)
+	_boss.add_child(body)
 	var head := MeshInstance3D.new()
 	var sm := SphereMesh.new()
 	sm.radius = 0.17
@@ -183,7 +183,7 @@ func _build() -> void:
 	head.mesh = sm
 	head.position = Vector3(0, 1.86, 0)
 	head.material_override = suit
-	_voss.add_child(head)
+	_boss.add_child(head)
 	# a pele holográfica: uma casca aditiva em volta da figura
 	_holo = MeshInstance3D.new()
 	var hc := CylinderMesh.new()
@@ -200,7 +200,7 @@ func _build() -> void:
 	hm.set_shader_parameter("strength", 0.85)
 	_holo.material_override = hm
 	_holo.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	_voss.add_child(_holo)
+	_boss.add_child(_holo)
 	_holo_light = _omni(Vector3(-6.0, 2.2, -6.0), Color(0.42, 0.72, 1.0), 2.4, 6.0)
 	# holofote frio de cima: recorta a figura contra o escuro
 	var spot := SpotLight3D.new()

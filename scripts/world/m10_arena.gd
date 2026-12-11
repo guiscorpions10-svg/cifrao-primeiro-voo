@@ -196,7 +196,7 @@ func _build() -> void:
 	add_child(_smoke)
 
 
-## Onde o Voss desce: no alto da escadaria, na frente das portas.
+## Onde o homem desce: no alto da escadaria, na frente das portas.
 func boss_spot() -> Vector3:
 	return ORIGIN + Vector3(0, 0.85, 10.6)
 

@@ -48,7 +48,8 @@ void fragment() {
 """
 
 const WHO_COLOR := {
-	"TELO": Color(0.55, 0.88, 1.00),
+	"CLÁUDIO": Color(0.55, 0.88, 1.00),
+	"O HOMEM": Color(0.95, 0.84, 0.66),
 	"LEO": Color(0.96, 0.94, 0.88),
 	"CLEIDE": Color(1.00, 0.80, 0.42),
 	"ESPINELA": Color(0.96, 0.55, 0.42),

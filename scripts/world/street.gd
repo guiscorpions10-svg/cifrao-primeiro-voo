@@ -13,7 +13,7 @@ const MISSILE_SCRIPT := preload("res://scripts/world/missile.gd")
 const POLICE_SCRIPT := preload("res://scripts/world/police_station.gd")
 const FRONTS_SCRIPT := preload("res://scripts/world/m09_fronts.gd")
 const ARENA_SCRIPT := preload("res://scripts/world/m10_arena.gd")
-const BOSS_SCRIPT := preload("res://scripts/world/boss_voss.gd")
+const BOSS_SCRIPT := preload("res://scripts/world/boss.gd")
 
 const FAR_CITY_SHADER := """
 shader_type spatial;
@@ -98,15 +98,28 @@ void fragment() {
 	vec3 col = mix(base_color, base_color * 1.45, grain * 0.7);
 	col = mix(col, col * 0.82, patch * 0.8);
 	col = mix(col, stain_color, oil * 0.85);
+	// água parada escurece o piche e deixa a luz do poste virar risco
+	col = mix(col, col * 0.52, puddle * wetness);
 	ALBEDO = col;
 
 	float rough = mix(0.82, 0.97, grain);
-	rough = mix(rough, 0.12, puddle * wetness);
-	rough = mix(rough, 0.22, oil * 0.9);
+	rough = mix(rough, 0.10, puddle * wetness);
+	rough = mix(rough, 0.20, oil * 0.9);
+	// faixa molhada esticada no eixo da rua: dá o rastro do reflexo
+	float streak = smoothstep(0.55, 0.92, vnoise(vec2(p.x * 7.0, p.y * 0.55)));
+	rough = mix(rough, 0.24, streak * 0.45 * wetness);
 	ROUGHNESS = rough;
-	METALLIC = mix(0.0, 0.35, max(puddle, oil * 0.7));
-	SPECULAR = 0.45;
+	METALLIC = mix(0.0, 0.40, max(puddle, oil * 0.7));
+	SPECULAR = mix(0.45, 0.88, max(puddle * wetness, streak * 0.35));
 	AO = mix(1.0, 0.72, oil * 0.6);
+
+	// relevo do asfalto e ondulação da poça, sem textura em disco
+	float e = 0.055;
+	float h0 = fbm(p * 3.1) * 0.55 + puddle * fbm(p * 9.0) * 0.30;
+	float hx = fbm((p + vec2(e, 0.0)) * 3.1) * 0.55 + puddle * fbm((p + vec2(e, 0.0)) * 9.0) * 0.30;
+	float hz = fbm((p + vec2(0.0, e)) * 3.1) * 0.55 + puddle * fbm((p + vec2(0.0, e)) * 9.0) * 0.30;
+	NORMAL_MAP = normalize(vec3(-(hx - h0) * 7.0, -(hz - h0) * 7.0, 1.0));
+	NORMAL_MAP_DEPTH = 0.85;
 }
 """
 
@@ -153,6 +166,15 @@ void fragment() {
 	ROUGHNESS = mix(0.92, 0.20, win) * mix(1.0, 0.80, streak);
 	METALLIC = mix(0.0, 0.35, win);
 	EMISSION = lit_color * win * lit * 0.55;
+
+	// reboco e tijolo: relevo fino e batente do vão, para a parede pegar a luz
+	vec2 buv = UV * grid * 2.0;
+	float bh = vnoise(buv) * 0.7 + vnoise(buv * 3.0) * 0.3;
+	float bx = vnoise(buv + vec2(0.02, 0.0)) * 0.7 + vnoise((buv + vec2(0.02, 0.0)) * 3.0) * 0.3;
+	float by = vnoise(buv + vec2(0.0, 0.02)) * 0.7 + vnoise((buv + vec2(0.0, 0.02)) * 3.0) * 0.3;
+	vec2 dn = vec2(bx - bh, by - bh) * 2.2;
+	NORMAL_MAP = normalize(vec3(dn.x, dn.y, 1.0));
+	NORMAL_MAP_DEPTH = mix(0.55, 0.15, win);
 }
 """
 
@@ -257,7 +279,7 @@ func _ready() -> void:
 	Mission.objective_changed.connect(_on_objective_advanced)
 	player.died.connect(_on_player_died)
 	Audio.start_ambience()
-	Telo.say("street_enter", true, true)
+	Claudio.say("street_enter", true, true)
 	_cine_from_query()
 
 
@@ -990,7 +1012,7 @@ func _show_chapter_panel() -> void:
 	elif GameState.m09_lost == "gate":
 		lost = "o portão da doca"
 	_row("FRENTE PERDIDA NA M09", lost, Color(1.0, 0.66, 0.52) if GameState.m09_lost != "" else Color(0.78, 0.90, 0.78))
-	_row("VOSS", "foragido pela costura", Color(1.0, 0.66, 0.52))
+	_row("O HOMEM", "foragido pela costura", Color(1.0, 0.66, 0.52))
 	_chapter_panel.visible = true
 	GameState.ui_modal = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -1005,7 +1027,7 @@ func _close_chapter_panel() -> void:
 	GameState.ui_modal = false
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	if hud:
-		hud.show_line("TELO", "Chamado 47 encerrado. O senhor pode andar pela cidade. Eu fico de olho no céu.", 6.0)
+		hud.show_line("CLÁUDIO", "Chamado 47 encerrado. O senhor pode andar pela cidade. Eu fico de olho no céu.", 6.0)
 
 
 func _build_evidence_panel() -> void:
@@ -1041,7 +1063,7 @@ func _build_evidence_panel() -> void:
 	_evidence_info.add_theme_color_override("font_color", Color(0.66, 0.76, 0.84))
 	v.add_child(_evidence_info)
 	var opts := [
-		["A FOTO DO VOSS SEM HOLOGRAMA", "photo"],
+		["A FOTO DO HOMEM SEM HOLOGRAMA", "photo"],
 		["O ÁUDIO DA SALA DO CONSELHO", "audio"],
 		["O MAPA DA TORRE", "map"],
 		["A PLACA DE PLASMA NO BOLSO", "plate"]
@@ -1128,7 +1150,7 @@ func _start_boss() -> void:
 	if _arena == null:
 		return
 	_boss = BOSS_SCRIPT.new()
-	_boss.name = "Voss"
+	_boss.name = "O HOMEM"
 	add_child(_boss)
 	_boss.global_position = _arena.boss_spot()
 	_boss.player = player
@@ -1136,7 +1158,7 @@ func _start_boss() -> void:
 	_boss.phase_changed.connect(_on_boss_phase)
 	Audio.play("land", -2.0, 0.55)
 	if hud:
-		hud.show_line("VOSS", "Você venceu a leva, garoto. Não a noite.", 5.0)
+		hud.show_line("O HOMEM", "Você venceu a leva, garoto. Não a noite.", 5.0)
 	player.shake(1.0)
 
 
@@ -1145,16 +1167,16 @@ func _on_boss_phase(p: int) -> void:
 		return
 	match p:
 		2:
-			hud.show_line("TELO", "Casco dele em dois terços. Ele vai bater no chão agora: sai do chão, chefe.", 5.0)
+			hud.show_line("CLÁUDIO", "Casco dele em dois terços. Ele vai bater no chão agora: sai do chão, chefe.", 5.0)
 		_:
-			hud.show_line("TELO", "Ele está furioso e o núcleo está aberto. Última fase. Eu acredito no senhor. Não repita isso.", 5.5)
+			hud.show_line("CLÁUDIO", "Ele está furioso e o núcleo está aberto. Última fase. Eu acredito no senhor. Não repita isso.", 5.5)
 
 
 func _update_boss(_delta: float) -> void:
 	if _boss == null or not is_instance_valid(_boss):
 		return
 	if hud:
-		hud.set_boss("VOSS · EXOESQUELETO", float(_boss.health), float(_boss.max_health), int(_boss.phase))
+		hud.set_boss("EXOESQUELETO", float(_boss.health), float(_boss.max_health), int(_boss.phase))
 
 
 func _on_boss_defeated() -> void:
@@ -1214,71 +1236,71 @@ func _do_action(action: String) -> void:
 	match action:
 		"gate":
 			_tower.open_gate()
-			Telo.say("m02_step1", true, true)
+			Claudio.say("m02_step1", true, true)
 			match GameState.style_id:
 				"furtivo":
-					hud.show_line("TELO", "Corte limpo. O portão subiu sem barulho. Ninguém no saguão ouviu.", 5.0)
+					hud.show_line("CLÁUDIO", "Corte limpo. O portão subiu sem barulho. Ninguém no saguão ouviu.", 5.0)
 				"pesado":
-					hud.show_line("TELO", "O portão subiu e o trilho gemeu até o terceiro andar. Isso foi você, chefe.", 5.0)
+					hud.show_line("CLÁUDIO", "O portão subiu e o trilho gemeu até o terceiro andar. Isso foi você, chefe.", 5.0)
 				_:
-					hud.show_line("TELO", "Corte rápido. O portão abriu antes de a câmera virar.", 5.0)
+					hud.show_line("CLÁUDIO", "Corte rápido. O portão abriu antes de a câmera virar.", 5.0)
 		"vault":
 			if not _tower.gate_open:
-				Telo.say("m02_alarm", true, true)
+				Claudio.say("m02_alarm", true, true)
 				return
 			_tower.breach_vault()
-			Telo.say("m02_step3", true, true)
+			Claudio.say("m02_step3", true, true)
 			match GameState.style_id:
 				"pesado":
-					hud.show_line("TELO", "O senhor tirou o cofre da parede. Quarenta quilos a mais e vinte segundos de tanque na saída.", 5.5)
+					hud.show_line("CLÁUDIO", "O senhor tirou o cofre da parede. Quarenta quilos a mais e vinte segundos de tanque na saída.", 5.5)
 				"furtivo":
-					hud.show_line("TELO", "Fechadura derretida. Sem faísca, sem alarme. O senhor é bom nisso. Isso me preocupa.", 5.5)
+					hud.show_line("CLÁUDIO", "Fechadura derretida. Sem faísca, sem alarme. O senhor é bom nisso. Isso me preocupa.", 5.5)
 				_:
-					hud.show_line("TELO", "Cabo, alavanca, cofre aberto. Rápido, mas a câmera do corredor pegou o movimento.", 5.5)
+					hud.show_line("CLÁUDIO", "Cabo, alavanca, cofre aberto. Rápido, mas a câmera do corredor pegou o movimento.", 5.5)
 		"vent_in":
-			Telo.say("m03_step1", true, true)
+			Claudio.say("m03_step1", true, true)
 		"listen1":
-			Telo.say("m03_step2", true, true)
+			Claudio.say("m03_step2", true, true)
 		"listen2":
-			Telo.say("m03_step3", true, true)
+			Claudio.say("m03_step3", true, true)
 		"listen3":
-			Telo.say("m03_step4", true, true)
+			Claudio.say("m03_step4", true, true)
 			Mission.notify_action(action)
 			# a cena central do capítulo: a sala do conselho vista pela grade
 			await get_tree().create_timer(1.4).timeout
 			Cinema.play("sovereign")
 			return
 		"vent_out":
-			Telo.say("m03_step5", true, true)
+			Claudio.say("m03_step5", true, true)
 		"panel":
 			_tower.cut_laser()
-			Telo.say("m04_step3", true, true)
+			Claudio.say("m04_step3", true, true)
 		"breaker":
 			if _doca:
 				_doca.cut_breaker()
-			Telo.say("m06_step2", true, true)
+			Claudio.say("m06_step2", true, true)
 			Mission.notify_action(action)
 			await get_tree().create_timer(1.2).timeout
-			hud.show_line("TELO", "Seis segundos. Paire parado na marca verde e não mexa o propulsor.", 5.0)
+			hud.show_line("CLÁUDIO", "Seis segundos. Paire parado na marca verde e não mexa o propulsor.", 5.0)
 			return
 		"post":
-			Telo.say("m06_step4", true, true)
+			Claudio.say("m06_step4", true, true)
 			Mission.notify_action(action)
 			hud.show_line("LEO", "Esse é o dono da Sovereign. Amanhã ele vai dizer que é montagem.", 5.5)
 			await get_tree().create_timer(2.6).timeout
-			Cinema.play("voss")
+			Cinema.play("office")
 			return
 		"reception":
 			if _police:
 				_police.set_talking(true)
-			Telo.say("m08_step1", true, true)
+			Claudio.say("m08_step1", true, true)
 			_open_evidence_panel()
 			return
 		"protocol":
 			GameState.protocol = "4471-B"
 			GameState.police_radio = true
 			GameState.save_game()
-			Telo.say("m08_step4", true, true)
+			Claudio.say("m08_step4", true, true)
 			if _police:
 				_police.set_talking(false)
 			Mission.notify_action(action)
@@ -1345,7 +1367,7 @@ func _on_objective_advanced(index: int, o: Dictionary) -> void:
 	if index != 3 or _cleide == null:
 		return
 	_cleide.speak()
-	# espera a fala do pouso do TELO sair antes da Cleide entrar
+	# espera a fala do pouso do CLÁUDIO sair antes da Cleide entrar
 	await get_tree().create_timer(1.8).timeout
 	_on_cleide_speaks()
 
@@ -1380,7 +1402,7 @@ func _on_mission_completed(mission: Dictionary) -> void:
 		if _tower:
 			_tower.reset()
 		Mission.start("m04")
-		Telo.say("m04_ignite", true, true)
+		Claudio.say("m04_ignite", true, true)
 		return
 	# m02 e m04: rua livre, próximo anel aparece sozinho
 
@@ -1413,9 +1435,9 @@ func _setup_m08(mission: Dictionary) -> void:
 	if _police:
 		_police.break_glass(GameState.style_id == "pesado")
 	if GameState.style_id == "pesado" and hud:
-		hud.show_line("TELO", "O senhor entrou pela porta de vidro. A delegada ouviu do estacionamento.", 5.0)
+		hud.show_line("CLÁUDIO", "O senhor entrou pela porta de vidro. A delegada ouviu do estacionamento.", 5.0)
 	elif GameState.style_id == "furtivo" and hud:
-		hud.show_line("TELO", "Ninguém viu o senhor entrar. Para a delegada, o senhor apareceu no balcão.", 5.0)
+		hud.show_line("CLÁUDIO", "Ninguém viu o senhor entrar. Para a delegada, o senhor apareceu no balcão.", 5.0)
 
 
 func _open_evidence_panel() -> void:
@@ -1470,7 +1492,7 @@ func _show_evidence(kind: String) -> void:
 	if plate:
 		Audio.play("phone", -6.0, 0.9)
 		await get_tree().create_timer(2.4).timeout
-		Telo.say("m08_step3", true, true)
+		Claudio.say("m08_step3", true, true)
 		await get_tree().create_timer(1.2).timeout
 		if hud:
 			hud.show_phone("RUBEM TAVARES", "Vandalismo, doutora. É um menor com problema. Eu mando a papelada.", 8.0)
@@ -1525,7 +1547,7 @@ func _update_fronts(delta: float) -> void:
 	# relógio: a meia-noite cai no meio da missão
 	if not _midnight_played and GameState.clock_minutes >= 24 * 60:
 		_midnight_played = true
-		Telo.say("m09_midnight", true, true)
+		Claudio.say("m09_midnight", true, true)
 		Cinema.play("meianoite")
 		return
 	var rows: Array = []
@@ -1538,7 +1560,7 @@ func _update_fronts(delta: float) -> void:
 				f["state"] = "lost"
 				GameState.m09_lost = String(f["id"])
 				if hud:
-					hud.show_line("TELO", "%s: o senhor não chegou. Eu registrei a hora." % String(f["name"]), 4.5)
+					hud.show_line("CLÁUDIO", "%s: o senhor não chegou. Eu registrei a hora." % String(f["name"]), 4.5)
 			st = String(f["state"])
 		if st == "open":
 			rows.append("%s  ·  %d/%d  ·  %ds" % [String(f["name"]), int(f["steps"]), int(f["need"]), int(ceil(float(f["time"])))])
@@ -1600,14 +1622,14 @@ func _hit_front(f: Dictionary) -> void:
 		"school":
 			if step == 0:
 				_fronts.open_school_door()
-				hud.show_line("TELO", "Porta do ginásio aberta. Sessenta pessoas e uma saída só. Ande.", 4.0)
+				hud.show_line("CLÁUDIO", "Porta do ginásio aberta. Sessenta pessoas e uma saída só. Ande.", 4.0)
 			else:
-				hud.show_line("TELO", "Todo mundo para fora. A formatura pode esperar.", 4.0)
+				hud.show_line("CLÁUDIO", "Todo mundo para fora. A formatura pode esperar.", 4.0)
 		"sub":
 			_fronts.set_breaker(step)
-			hud.show_line("TELO", "Disjuntor %d de 3. %s" % [step + 1, "A UTI aguenta." if step == 2 else "Mais dois."], 4.0)
+			hud.show_line("CLÁUDIO", "Disjuntor %d de 3. %s" % [step + 1, "A UTI aguenta." if step == 2 else "Mais dois."], 4.0)
 		_:
-			hud.show_line("TELO", "Contêiner na posição. %s" % ("O portão fechou." if step == 1 else "Mais um."), 4.0)
+			hud.show_line("CLÁUDIO", "Contêiner na posição. %s" % ("O portão fechou." if step == 1 else "Mais um."), 4.0)
 	f["steps"] = step + 1
 	if int(f["steps"]) >= int(f["need"]):
 		f["state"] = "saved"
@@ -1622,7 +1644,7 @@ func _hit_front(f: Dictionary) -> void:
 			_:
 				if _fronts:
 					_fronts.close_gate()
-		Telo.say("m09_step2", true, true)
+		Claudio.say("m09_step2", true, true)
 		GameState.save_game()
 	else:
 		Audio.play("servo", -8.0, 1.0)
@@ -1645,7 +1667,7 @@ func _update_photo(delta: float) -> void:
 		if _photo_timer >= 6.0:
 			_photo_timer = 0.0
 			hud.hide_prompt()
-			Telo.say("m06_step3", true, true)
+			Claudio.say("m06_step3", true, true)
 			Mission.advance_objective()
 		return
 	_photo_timer = 0.0
@@ -1699,11 +1721,11 @@ func _update_missiles(_delta: float) -> void:
 
 
 func _start_missile_lines() -> void:
-	Telo.say("m07_step1", true, true)
+	Claudio.say("m07_step1", true, true)
 	await get_tree().create_timer(3.4).timeout
 	if not Mission.is_running():
 		return
-	Telo.say("m07_step2", true, true)
+	Claudio.say("m07_step2", true, true)
 	await get_tree().create_timer(3.2).timeout
 	if not Mission.is_running() or hud == null:
 		return
@@ -1714,13 +1736,13 @@ func _on_missile_destroyed(m: Node3D) -> void:
 	_m07_resolved += 1
 	_m07_down += 1
 	if hud:
-		hud.show_line("TELO", "%s abatido. Faltam %d." % [String(m.target_name), maxi(0, 3 - _m07_resolved)], 3.5)
+		hud.show_line("CLÁUDIO", "%s abatido. Faltam %d." % [String(m.target_name), maxi(0, 3 - _m07_resolved)], 3.5)
 
 
 func _on_missile_impacted(m: Node3D) -> void:
 	_m07_resolved += 1
 	if hud:
-		hud.show_line("TELO", "%s atingido. Eu registrei a hora." % String(m.target_name), 3.5)
+		hud.show_line("CLÁUDIO", "%s atingido. Eu registrei a hora." % String(m.target_name), 3.5)
 
 
 func _on_player_died() -> void:
@@ -1970,7 +1992,7 @@ func _on_cable_shorted() -> void:
 	await get_tree().create_timer(2.2).timeout
 	if hud == null or player == null:
 		return
-	hud.show_line("TELO", "Curto no cabo. Casco em " + str(int(player.hull)) + ". Estou registrando o conserto como prejuízo.", 5.0)
+	hud.show_line("CLÁUDIO", "Curto no cabo. Casco em " + str(int(player.hull)) + ". Estou registrando o conserto como prejuízo.", 5.0)
 	await get_tree().create_timer(2.6).timeout
 	if hud == null:
 		return
@@ -1978,7 +2000,7 @@ func _on_cable_shorted() -> void:
 	await get_tree().create_timer(2.4).timeout
 	if hud == null:
 		return
-	hud.show_line("TELO", "R$ 61.400 em aberto. Com sua receita atual, quitação em nove anos e quatro meses.", 6.0)
+	hud.show_line("CLÁUDIO", "R$ 61.400 em aberto. Com sua receita atual, quitação em nove anos e quatro meses.", 6.0)
 	await get_tree().create_timer(3.4).timeout
 	if hud == null:
 		return

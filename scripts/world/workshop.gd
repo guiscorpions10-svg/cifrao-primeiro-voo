@@ -35,7 +35,7 @@ func _ready() -> void:
 	_build_pause()
 	GameState.money_changed.connect(func(_v: int) -> void: _refresh_money())
 	_refresh_money()
-	Telo.say("bench", true, true)
+	Claudio.say("bench", true, true)
 	Mission.completed.connect(_on_mission_completed)
 	Mission.objective_changed.connect(func(_i: int, _o: Dictionary) -> void: _rebuild_rows())
 	call_deferred("_play_intro")
@@ -400,7 +400,7 @@ func _m05_step(action: String) -> void:
 		return
 	match action:
 		"sell":
-			Telo.say("m05_step1", true, true)
+			Claudio.say("m05_step1", true, true)
 			status_label.text = "Plasma vendido. O dinheiro entra quando a bancada fechar."
 			GameState.advance(6)
 			Mission.notify_action(action)
@@ -414,16 +414,16 @@ func _m05_step(action: String) -> void:
 			building = false
 			GameState.input_blocked = false
 			player.refuel_full()
-			Telo.say("m05_step2", true, true)
+			Claudio.say("m05_step2", true, true)
 			GameState.advance(18)
 			Mission.notify_action(action)
-		"telo":
+		"claudio":
 			building = true
 			GameState.input_blocked = true
 			status_label.text = "TRÊS PARAFUSOS E O LIMITADOR SAI."
 			# a cena roda por cima; o passo fecha na hora para o painel não travar
-			var played := Cinema.play("telo_voice")
-			GameState.telo_voice = true
+			var played := Cinema.play("claudio_voice")
+			GameState.claudio_voice = true
 			GameState.advance(6)
 			building = false
 			GameState.input_blocked = false
@@ -435,7 +435,7 @@ func _m05_step(action: String) -> void:
 			_open_debt_panel()
 			return
 		"listen":
-			Telo.say("m05_step5", true, true)
+			Claudio.say("m05_step5", true, true)
 			status_label.text = "Sessenta hertz. A âncora é elétrica e a hora é meia-noite."
 			GameState.advance(10)
 			Mission.notify_action(action)
@@ -497,7 +497,7 @@ func _open_debt_panel() -> void:
 	if GameState.debt <= 0:
 		GameState.debt = 2900
 		GameState.save_game()
-		Telo.say("m05_step4", true, true)
+		Claudio.say("m05_step4", true, true)
 		status_label.text = "Taxa de espera: R$ 2.900. O caderno voltou para a mesa."
 	debt_info.text = "Dívida em aberto: R$ %s. Caixa: R$ %s.\nPagar tudo quita e libera fiado. A parcela mantém o risco. Não pagar leva o torno." % [_fmt(GameState.debt), _fmt(GameState.money)]
 	debt_panel.visible = true
@@ -517,7 +517,7 @@ func _choose_debt(kind: String) -> void:
 			GameState.debt -= pay
 			GameState.debt_choice = "quitada" if GameState.debt == 0 else "parcial"
 			GameState.money_changed.emit(GameState.money)
-			Telo.say("m05_step4", true, true)
+			Claudio.say("m05_step4", true, true)
 			status_label.text = "Pagou adiantado. O Espinela anotou: crédito."
 		"parcel":
 			var part := mini(1200, GameState.money)
@@ -540,7 +540,7 @@ func _on_mission_completed(mission: Dictionary) -> void:
 	if String(mission.get("id", "")) != "m05":
 		return
 	status_label.text = "BANCADA CONCLUÍDA · +R$ 38.000"
-	Telo.say("m05_done", true, true)
+	Claudio.say("m05_done", true, true)
 	_refresh_money()
 	_rebuild_rows()
 
@@ -611,7 +611,7 @@ func _assemble_armor() -> void:
 		building = false
 		GameState.input_blocked = false
 		status_label.text = "Armadura equipada. Só se veste aqui."
-		Telo.say("assembled", true, true)
+		Claudio.say("assembled", true, true)
 		_rebuild_rows()
 		return
 	player.assemble_armor()
@@ -623,7 +623,7 @@ func _assemble_armor() -> void:
 	building = false
 	GameState.input_blocked = false
 	status_label.text = "Armadura equipada. Só se veste aqui."
-	Telo.say("assembled", true, true)
+	Claudio.say("assembled", true, true)
 	_rebuild_rows()
 
 
@@ -631,7 +631,7 @@ func _buy_upgrade(id: String) -> void:
 	if building:
 		return
 	if not GameState.buy_upgrade(id):
-		Telo.say("too_broke", true, true)
+		Claudio.say("too_broke", true, true)
 		return
 	building = true
 	GameState.input_blocked = true
@@ -649,7 +649,7 @@ func _buy_upgrade(id: String) -> void:
 	building = false
 	GameState.input_blocked = false
 	status_label.text = "%s melhorado. Teste aprovado." % String(data["nome"])
-	Telo.say("upgraded", true, true)
+	Claudio.say("upgraded", true, true)
 	_rebuild_rows()
 	_refresh_money()
 

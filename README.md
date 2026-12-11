@@ -121,13 +121,13 @@ missão direto para teste; `F9` pula para o objetivo atual.
 ## Missões 5 a 7
 
 `m05` (Bancada) roda na oficina: o painel da bancada vira a lista de passos
-(vender o plasma, consertar, instalar a voz plena do TELO, resolver a dívida
-com o Espinela, ouvir a gravação). A cena `telo_voice` mostra o limitador
+(vender o plasma, consertar, instalar a voz plena do Cláudio, resolver a dívida
+com o Espinela, ouvir a gravação). A cena `claudio_voice` mostra o limitador
 saindo e o LED do módulo virando branco.
 
 `m06` (A Foto) acontece na Doca Seca (`scripts/world/doca_seca.gd`): cortar o
-disjuntor derruba a pele holográfica do Voss por seis segundos, e o Leo precisa
-pairar parado na marca até o visor travar. Postar a foto toca a cena `voss`
+disjuntor derruba a pele holográfica do chefe por seis segundos, e o Leo precisa
+pairar parado na marca até o visor travar. Postar a foto toca a cena `office`
 (a reação do vilão, sala própria, não a `sovereign`).
 
 `m07` (Resposta) usa `scripts/world/missile.gd`: três mísseis saem da doca em
@@ -161,7 +161,7 @@ Teste headless: `tests/check_missions_89.gd` (as duas, com 80% e 90%) e
 `m10` (Sobrecarga) acontece na praça do Banco Cifrão
 (`scripts/world/m10_arena.gd`): escadaria, colunas, vidro quebrado, carro em
 chamas e a costura ainda aberta no céu. Ao chegar, desce o exoesqueleto do
-Voss (`scripts/world/boss_voss.gd`): 2,20 m, placas roxas e dourado, machado.
+o chefe (`scripts/world/boss.gd`): 2,20 m, placas roxas e dourado, machado.
 A luta tem três fases (100–66%, 66–33%, 33–0%) e a barra do chefe no HUD. O
 machado tira casco de quem está na frente e baixo; o golpe no chão só pega
 quem está abaixo de 2,6 m, então voar é a defesa. Na fase 3 ele também joga
@@ -186,11 +186,11 @@ F9 (pular para o objetivo), F10 (curto no cabo) e os parâmetros de URL
 Dez cenas em `data/cutscenes.json` rodam com o autoload `Cinema`
 (`scripts/cinema/cinema.gd`): `intro` (Leo na oficina), `montage` (montagem peça
 por peça), `takeoff` (primeiro voo), `cable` (chegada ao cabo), `sovereign`
-(sala da Sovereign), `voss` (a sala do Voss na M06), `telo_voice` (a voz plena),
+(sala da Sovereign), `office` (a sala do chefe na M06), `claudio_voice` (a voz plena),
 `meianoite` (a linha branca) e `escape` (fuga do capítulo).
 
 Cada cena é uma lista de planos com `from`/`to`/`look` (dolly e travelling),
-`fov`, `dof`, `shake` e `cues` (falas do TELO com tempo, som, efeitos). O
+`fov`, `dof`, `shake` e `cues` (falas do Cláudio com tempo, som, efeitos). O
 manager pausa o gameplay, esconde o HUD, guarda a posição do jogador e restaura
 tudo no fim. `Cinema.play(id)` inicia; `Esc`/`B` pede confirmação e pula.
 
@@ -224,7 +224,7 @@ scripts/     autoload, ui, world
 resources/   (livre para .tres)
 art/models   glTF do Blender
 art/referencias  especificação de arte dos inimigos
-data/        falas do TELO (JSON)
+data/        falas do Cláudio (JSON)
 tools/       build web, servidor, script do Blender
 docs/roteiro roteiro aprovado
 ```
@@ -282,7 +282,7 @@ ambiente production). O pacote de publicação está em `site/`: `manifest.json`
 por causa do teto de 25 MiB por arquivo e o Worker remonta em `/index.wasm`.
 As partes usam a extensão `.bin` (`wasm-part00.bin`): sem extensão o runtime de
 assets trata o caminho como rota do SPA e devolve o `index.html`.
-O pck tem ~2,3 MB: o preset Web exclui `art/capturas/*` e `tests/*`, então as
+O pck tem ~2,7 MB: o preset Web exclui `art/capturas/*` e `tests/*`, então as
 capturas de teste (46 MB) não entram no download do jogador.
 
 Atualizar:
@@ -291,6 +291,13 @@ Atualizar:
 ./tools/build_web.sh
 # re-sincronizar site/public a partir de build/web e redeploy (ver web/README.md)
 ```
+
+## Voz (teste, ainda não no jogo)
+
+Três falas de teste em `art/voz_teste/` (`.ogg`, 22 kHz mono), geradas offline
+com o Piper 1.3: voz `faber` no Cláudio, `jeff` no Leo e `cadu` na Espinela.
+O jogo **não** toca esses arquivos ainda. Caixas de diálogo e cenas seguem só
+com legenda até a voz ser aprovada.
 
 ## Código-fonte neste repositório
 

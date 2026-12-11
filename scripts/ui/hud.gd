@@ -1,7 +1,7 @@
 extends CanvasLayer
 class_name GameHUD
 ## HUD da fatia. Sem caixas de debug: identidade, relógio, tanque, casco,
-## carga do repulsor, alvo mirado, alerta de contato do TELO e mapa.
+## carga do repulsor, alvo mirado, alerta de contato do CLÁUDIO e mapa.
 
 const MARGIN := 30
 
@@ -96,7 +96,7 @@ func _ready() -> void:
 	add_to_group("hud")
 	layer = 5
 	_build()
-	Telo.line_spoken.connect(_on_telo_line)
+	Claudio.line_spoken.connect(_on_claudio_line)
 	GameState.money_changed.connect(_on_money)
 	GameState.stats_changed.connect(refresh_identity)
 	Mission.started.connect(_on_mission_started)
@@ -437,7 +437,7 @@ func _build_subtitle(root: Control) -> void:
 	subtitle_panel.add_child(vbox)
 
 	subtitle_who = Label.new()
-	subtitle_who.text = "TELO"
+	subtitle_who.text = "CLÁUDIO"
 	subtitle_who.add_theme_font_size_override("font_size", 10)
 	subtitle_who.add_theme_color_override("font_color", Color(0.34, 0.80, 0.96))
 	vbox.add_child(subtitle_who)
@@ -514,7 +514,7 @@ func _build_boss(root: Control) -> void:
 	row.add_theme_constant_override("separation", 8)
 	vbox.add_child(row)
 	boss_name = Label.new()
-	boss_name.text = "VOSS · EXOESQUELETO"
+	boss_name.text = "EXOESQUELETO"
 	boss_name.add_theme_font_size_override("font_size", 12)
 	boss_name.add_theme_color_override("font_color", Color(0.90, 0.78, 1.0))
 	boss_name.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -853,7 +853,7 @@ func hide_prompt() -> void:
 		prompt_panel.visible = false
 
 
-## Fala de qualquer personagem na legenda (TELO, Cleide, Leo).
+## Fala de qualquer personagem na legenda (CLÁUDIO, Cleide, Leo).
 func show_line(speaker: String, text: String, seconds: float = 6.0) -> void:
 	if subtitle == null:
 		return
@@ -1012,7 +1012,7 @@ func _on_mission_failed(reason: String) -> void:
 	fail_overlay.visible = true
 	match reason:
 		"tanque":
-			fail_reason.text = "O tanque acabou longe da oficina. O TELO registrou a queda para o relatório."
+			fail_reason.text = "O tanque acabou longe da oficina. O CLÁUDIO registrou a queda para o relatório."
 		"casco":
 			fail_reason.text = "O casco não aguentou. A armadura desligou antes de chegar em casa."
 		"alarme":
@@ -1041,10 +1041,10 @@ func _retry_mission() -> void:
 	Mission.restart()
 
 
-func _on_telo_line(text: String, _context: String) -> void:
+func _on_claudio_line(text: String, _context: String) -> void:
 	if subtitle == null:
 		return
-	subtitle_who.text = "TELO"
+	subtitle_who.text = "CLÁUDIO"
 	subtitle.text = text
 	subtitle_panel.visible = true
 	_subtitle_timer = 5.5
@@ -1159,7 +1159,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			map_overlay.refresh(GameState.clock_minutes)
 			if map_overlay.has_method("fit"):
 				map_overlay.fit()
-			Telo.say("map_open", true, true)
+			Claudio.say("map_open", true, true)
 		else:
 			Input.mouse_mode = _map_prev_mouse
 		get_viewport().set_input_as_handled()

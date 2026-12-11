@@ -63,10 +63,10 @@ func setup(id: String, _seq: Dictionary) -> void:
 		origin = Vector3(0.0, 70.0, -340.0)
 		position = origin
 		_build_boardroom()
-	elif id == "voss":
+	elif id == "office":
 		origin = Vector3(0.0, 70.0, -420.0)
 		position = origin
-		_build_voss_office()
+		_build_office()
 	elif id == "finale":
 		origin = Vector3(-34.0, 0.0, 26.0)
 		position = origin
@@ -75,10 +75,10 @@ func setup(id: String, _seq: Dictionary) -> void:
 		origin = Vector3(0.0, 130.0, -560.0)
 		position = origin
 		_build_midnight()
-	elif id == "telo_voice":
+	elif id == "claudio_voice":
 		_build_workshop_dust()
 		_build_workshop_lights()
-		_build_telo_module()
+		_build_claudio_module()
 	elif id == "escape":
 		_build_searchlights()
 		_build_street_shafts()
@@ -142,7 +142,7 @@ func _build_street_shafts() -> void:
 func _build_workshop_lights() -> void:
 	var key := SpotLight3D.new()
 	key.position = Vector3(1.4, 3.0, -1.4)
-	key.look_at(Vector3(-1.15, 1.25, -2.2), Vector3.UP)
+	key.look_at_from_position(Vector3(1.4, 3.0, -1.4), Vector3(-1.15, 1.25, -2.2), Vector3.UP)
 	key.light_color = Color(1.0, 0.80, 0.58)
 	key.light_energy = 7.5
 	key.spot_range = 8.0
@@ -164,6 +164,7 @@ func _build_workshop_lights() -> void:
 func _build_cable_lights() -> void:
 	var sodium := SpotLight3D.new()
 	sodium.position = Vector3(-1.2, 13.0, -9.5)
+	add_child(sodium)
 	sodium.look_at(Vector3(0.0, 5.7, -6.0), Vector3.UP)
 	sodium.light_color = Color(1.0, 0.68, 0.36)
 	sodium.light_energy = 12.0
@@ -441,9 +442,9 @@ func _build_boardroom() -> void:
 	# (a fumaça em quads grandes aparecia como blocos na câmera: fora.)
 
 
-# ------------------------------------------------------- M05: voz do TELO
+# ------------------------------------------------------- M05: voz do CLÁUDIO
 
-func _build_telo_module() -> void:
+func _build_claudio_module() -> void:
 	# o módulo de voz na bancada: LED âmbar que vira branco quando o limitador sai
 	var shell := _box(Vector3(0.26, 0.16, 0.14), Vector3(0.0, 1.16, -3.36), _mat(Color(0.10, 0.11, 0.13), 0.85, 0.32))
 	shell.rotation_degrees.y = 8.0
@@ -459,13 +460,13 @@ func _build_telo_module() -> void:
 	_box(Vector3(0.05, 0.05, 0.20), Vector3(0.24, 1.09, -3.30), _mat(Color(0.20, 0.21, 0.22), 0.7, 0.45))
 	var key := SpotLight3D.new()
 	key.position = Vector3(0.55, 1.85, -2.75)
+	add_child(key)
 	key.look_at(Vector3(0.0, 1.16, -3.36), Vector3.UP)
 	key.light_color = Color(1.0, 0.82, 0.60)
 	key.light_energy = 9.0
 	key.spot_range = 3.2
 	key.spot_angle = 30.0
 	key.shadow_enabled = true
-	add_child(key)
 	var fill := OmniLight3D.new()
 	fill.position = Vector3(-0.55, 1.35, -2.95)
 	fill.light_color = Color(0.52, 0.74, 1.0)
@@ -482,9 +483,9 @@ func set_led(white: bool) -> void:
 	_led_mat.emission_energy_multiplier = 7.0 if white else 5.0
 
 
-# ------------------------------------------------------- M06: sala do Voss
+# ------------------------------------------------------- M06: sala do homem
 
-func _build_voss_office() -> void:
+func _build_office() -> void:
 	var floor_mat := _mat(Color(0.115, 0.120, 0.135), 0.45, 0.24)
 	_box(Vector3(12, 0.2, 11), Vector3(0, -0.1, 0), floor_mat)
 	var wall := _mat(Color(0.125, 0.135, 0.150), 0.06, 0.8)
@@ -515,10 +516,10 @@ func _build_voss_office() -> void:
 	_box(Vector3(0.9, 0.12, 0.9), Vector3(0, 0.55, -2.4), _mat(Color(0.12, 0.13, 0.14), 0.6, 0.4))
 	_box(Vector3(0.9, 1.2, 0.12), Vector3(0, 1.2, -2.85), _mat(Color(0.12, 0.13, 0.14), 0.6, 0.4))
 
-	# Voss sentado: ombros, cabeça e a xícara na mão
-	var voss := Node3D.new()
-	voss.position = Vector3(0, 0.0, -2.45)
-	add_child(voss)
+	# ele sentado: ombros, cabeça e a xícara na mão
+	var boss := Node3D.new()
+	boss.position = Vector3(0, 0.0, -2.45)
+	add_child(boss)
 	var suit := _mat(Color(0.045, 0.050, 0.060), 0.2, 0.55)
 	var torso := MeshInstance3D.new()
 	var cm2 := CapsuleMesh.new()
@@ -527,7 +528,7 @@ func _build_voss_office() -> void:
 	torso.mesh = cm2
 	torso.position = Vector3(0, 1.05, 0)
 	torso.material_override = suit
-	voss.add_child(torso)
+	boss.add_child(torso)
 	var head := MeshInstance3D.new()
 	var sm := SphereMesh.new()
 	sm.radius = 0.155
@@ -535,7 +536,7 @@ func _build_voss_office() -> void:
 	head.mesh = sm
 	head.position = Vector3(0, 1.78, 0.02)
 	head.material_override = _mat(Color(0.26, 0.25, 0.24), 0.1, 0.55)
-	voss.add_child(head)
+	boss.add_child(head)
 	var cup := MeshInstance3D.new()
 	var cum := CylinderMesh.new()
 	cum.top_radius = 0.055
@@ -544,7 +545,7 @@ func _build_voss_office() -> void:
 	cup.mesh = cum
 	cup.position = Vector3(0.22, 1.28, 0.22)
 	cup.material_override = _mat(Color(0.80, 0.80, 0.78), 0.0, 0.35)
-	voss.add_child(cup)
+	boss.add_child(cup)
 
 	# a pele holográfica falhando no rosto: o efeito do que a foto mostrou
 	var face := MeshInstance3D.new()
@@ -559,7 +560,7 @@ func _build_voss_office() -> void:
 	fmat.set_shader_parameter("strength", 0.30)
 	face.material_override = fmat
 	face.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	voss.add_child(face)
+	boss.add_child(face)
 
 	# luz: cidade fria pela janela, sódio quente na nuca, recorte no vidro
 	var win := OmniLight3D.new()
@@ -581,7 +582,7 @@ func _build_voss_office() -> void:
 	fill.light_energy = 5.0
 	fill.omni_range = 8.0
 	add_child(fill)
-	# rebatida do teto: sem ela o terno preto do Voss vira buraco na tela
+	# rebatida do teto: sem ela o terno preto do homem vira buraco na tela
 	var bounce := OmniLight3D.new()
 	bounce.position = Vector3(0.0, 3.6, 0.4)
 	bounce.light_color = Color(0.92, 0.88, 0.82)
@@ -635,22 +636,22 @@ func _build_finale() -> void:
 	bank_sign.position = Vector3(0, 7.6, 11.4)
 	add_child(bank_sign)
 
-	# Voss no alto da escadaria: exoesqueleto roxo e dourado fumando
-	var voss := Node3D.new()
-	voss.position = Vector3(0, 0.62, 10.2)
-	voss.rotation_degrees.y = 180.0
-	add_child(voss)
+	# ele no alto da escadaria: exoesqueleto roxo e dourado fumando
+	var boss := Node3D.new()
+	boss.position = Vector3(0, 0.62, 10.2)
+	boss.rotation_degrees.y = 180.0
+	add_child(boss)
 	var purple := _mat(Color(0.20, 0.055, 0.30), 0.72, 0.34)
 	var plate := _mat(Color(0.32, 0.10, 0.46), 0.62, 0.30)
 	var vgold := _mat(Color(0.86, 0.60, 0.16), 0.94, 0.22)
 	for side in [1.0, -1.0]:
-		_box(Vector3(0.30, 0.92, 0.34), Vector3(0.24 * side, 0.50, 0), purple, voss)
-		_box(Vector3(0.34, 0.22, 0.46), Vector3(0.24 * side, 0.09, -0.02), vgold, voss)
-		_box(Vector3(0.30, 0.26, 0.44), Vector3(0.52 * side, 1.68, 0), purple, voss)
-		_box(Vector3(0.34, 0.06, 0.46), Vector3(0.52 * side, 1.82, 0), vgold, voss)
-	_box(Vector3(0.92, 0.72, 0.54), Vector3(0, 1.42, 0), plate, voss)
-	_box(Vector3(0.70, 0.16, 0.58), Vector3(0, 1.74, 0), vgold, voss)
-	_box(Vector3(0.26, 0.26, 0.08), Vector3(0, 1.46, -0.29), _emissive(Color(0.62, 0.20, 1.0), 3.4), voss)
+		_box(Vector3(0.30, 0.92, 0.34), Vector3(0.24 * side, 0.50, 0), purple, boss)
+		_box(Vector3(0.34, 0.22, 0.46), Vector3(0.24 * side, 0.09, -0.02), vgold, boss)
+		_box(Vector3(0.30, 0.26, 0.44), Vector3(0.52 * side, 1.68, 0), purple, boss)
+		_box(Vector3(0.34, 0.06, 0.46), Vector3(0.52 * side, 1.82, 0), vgold, boss)
+	_box(Vector3(0.92, 0.72, 0.54), Vector3(0, 1.42, 0), plate, boss)
+	_box(Vector3(0.70, 0.16, 0.58), Vector3(0, 1.74, 0), vgold, boss)
+	_box(Vector3(0.26, 0.26, 0.08), Vector3(0, 1.46, -0.29), _emissive(Color(0.62, 0.20, 1.0), 3.4), boss)
 	var vhead := MeshInstance3D.new()
 	var vsm := SphereMesh.new()
 	vsm.radius = 0.20
@@ -658,9 +659,9 @@ func _build_finale() -> void:
 	vhead.mesh = vsm
 	vhead.position = Vector3(0, 2.04, 0)
 	vhead.material_override = plate
-	voss.add_child(vhead)
-	_box(Vector3(0.10, 0.16, 0.42), Vector3(0, 2.20, 0), vgold, voss)
-	_box(Vector3(0.24, 0.07, 0.06), Vector3(0, 2.06, -0.18), _emissive(Color(1.0, 0.78, 0.30), 3.0), voss)
+	boss.add_child(vhead)
+	_box(Vector3(0.10, 0.16, 0.42), Vector3(0, 2.20, 0), vgold, boss)
+	_box(Vector3(0.24, 0.07, 0.06), Vector3(0, 2.06, -0.18), _emissive(Color(1.0, 0.78, 0.30), 3.0), boss)
 	# machado fincado no degrau ao lado
 	var axe := Node3D.new()
 	axe.position = Vector3(1.5, 0.75, 10.6)

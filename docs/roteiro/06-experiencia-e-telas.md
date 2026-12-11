@@ -22,7 +22,7 @@ Se existe save, o botão "Continuar" mostra a hora do save: "22h42 — Vila Zinc
 
 Uma tela, dois campos, sem tutorial.
 
-**Nome.** Campo de texto com "Leo" pré-digitado, cursor piscando. Máximo 12 caracteres. É o nome que o TELO, a Cleide, o Vavá e o post da M06 usam. Um aviso embaixo: *"Seu nome vai aparecer na cidade."*
+**Nome.** Campo de texto com "Leo" pré-digitado, cursor piscando. Máximo 12 caracteres. É o nome que o Cláudio, a Cleide, o Vavá e o post da M06 usam. Um aviso embaixo: *"Seu nome vai aparecer na cidade."*
 
 **Estilo.** Três bancadas lado a lado na garagem, cada uma com a armadura montada e uma animação em loop de 6 s:
 
@@ -32,7 +32,7 @@ Uma tela, dois campos, sem tutorial.
 | Pesado | Armadura de chapa grossa, pousando e rachando o piso; empurra uma prensa de 2 t | "Ninguém te move." |
 | Ágil | Carcaça laranja do cortador de grama aparecendo, subindo em 1,2 s e saindo do quadro | "Ninguém te alcança." |
 
-Confirmar → cena de 8 s: o Leo fecha o peitoral, o visor acende, o TELO fala pela primeira vez. Sem narração, sem texto de abertura, sem "em um mundo...".
+Confirmar → cena de 8 s: o Leo fecha o peitoral, o visor acende, o Cláudio fala pela primeira vez. Sem narração, sem texto de abertura, sem "em um mundo...".
 
 ## 3. HUD
 
@@ -45,7 +45,7 @@ Minimalista, sujo, analógico. Nada de interface de ficção científica: os mos
 | Relógio | Canto superior central | 24h. Âmbar às 22h, vermelho às 23h30. Cresce 2 px. |
 | Medidor de ruído | Lateral esquerda | Só no Furtivo e no Ágil. Cinco traços. |
 | Objetivo | Canto superior esquerdo | Uma linha, nunca duas. |
-| TELO | Faixa inferior | Linha de texto curta, com a voz. Sem retrato, sem ícone. |
+| Cláudio | Faixa inferior | Linha de texto curta, com a voz. Sem retrato, sem ícone. |
 | Rádio da polícia | Faixa inferior, após M08 | Toca baixo, com chiado. Aparece legendado. |
 
 Regra: o HUD desaparece por completo em 3 s sem input e volta com qualquer movimento. Em missão de espiar (M03), ele já começa apagado.
@@ -56,7 +56,7 @@ O galpão em 3D, navegável a pé. O jogador anda 6 m entre quatro estações:
 
 1. **Bancada de montagem** — monta e instala peça. É o único lugar onde se equipa a armadura.
 2. **Torno** — upgrades nível 2 e 3. Riscado se a dívida não foi paga.
-3. **Mesa do TELO** — módulo de voz, diagnóstico, upgrade do assistente.
+3. **Mesa do Cláudio** — módulo de voz, diagnóstico, upgrade do assistente.
 4. **Porta** — sair para o mapa.
 
 **Animação de construção (obrigatória para toda melhoria paga).** Nunca é só um menu confirmando.
@@ -67,11 +67,11 @@ O galpão em 3D, navegável a pé. O jogador anda 6 m entre quatro estações:
 | 2. Busca | 1,5 s | O Leo pega a peça na caixa certa (a caixa tem etiqueta escrita à mão). |
 | 3. Montagem | 3 a 5 s | Câmera fechada no torno/parafusadeira. Faísca, fumaça, o Leo soprando. Ele ergue a peça contra a luz para conferir. |
 | 4. Teste | 1 a 2 s | A peça nova liga. O propulsor dá um tiro curto, o visor pisca, o casco emite um "toc" de chapa. |
-| 5. TELO | 1 s | Comentário curto, sempre específico à peça comprada. |
+| 5. Cláudio | 1 s | Comentário curto, sempre específico à peça comprada. |
 
 Custo de tempo: 6 min de relógio por peça. O jogador vê a hora avançar na parede da oficina — tem um relógio de cozinha acima da porta, e é ele que o jogador olha.
 
-**A dívida na oficina.** Um caderno aberto na bancada com o valor em aberto escrito a caneta. Quando o Leo quita, o TELO risca a linha e o caderno fecha. Ele não comemora. A câmera só mostra o caderno fechando.
+**A dívida na oficina.** Um caderno aberto na bancada com o valor em aberto escrito a caneta. Quando o Leo quita, o Cláudio risca a linha e o caderno fecha. Ele não comemora. A câmera só mostra o caderno fechando.
 
 ## 5. Mapa
 
@@ -95,14 +95,14 @@ O relógio fica no canto, maior que no HUD, e o deslocamento é mostrado em minu
 Uma tela só, três blocos:
 
 1. **O que o Leo sabe** — duas linhas, na voz dele.
-2. **O que o TELO calcula** — tanque, distância, risco, sempre com uma recomendação que o jogador pode ignorar.
-3. **O que pode dar errado** — nunca revelado. Em vez disso: "O TELO não sabe o que tem lá."
+2. **O que o Cláudio calcula** — tanque, distância, risco, sempre com uma recomendação que o jogador pode ignorar.
+3. **O que pode dar errado** — nunca revelado. Em vez disso: "O Cláudio não sabe o que tem lá."
 
 Botões: **Ir** e **Voltar**. Nada de "carregar". A câmera corta direto para o Leo saindo pelo portão de enrolar.
 
 ## 7. Resultado
 
-Painel de 4 s, com o TELO lendo:
+Painel de 4 s, com o Cláudio lendo:
 
 - Tempo gasto e hora atual.
 - O que entrou (R$, kg, peça).
@@ -115,7 +115,7 @@ Sem estrelas, sem nota, sem "S". A avaliação é o que o jogador tem no bolso e
 
 Interior de um celular quebrado, na mão do Leo, com a câmera do jogo mostrando a armadura por trás. Interface de rede social fictícia ("Mural"), com a foto escolhida, três legendas prontas e a opção de escrever.
 
-O jogo **para** e espera. O botão "postar" é do jogador. Depois do toque: 2 s de nada. Então o contador começa a subir, e o TELO começa a ler em voz alta os comentários mais absurdos. Essa tela é o ponto onde o capítulo vira.
+O jogo **para** e espera. O botão "postar" é do jogador. Depois do toque: 2 s de nada. Então o contador começa a subir, e o Cláudio começa a ler em voz alta os comentários mais absurdos. Essa tela é o ponto onde o capítulo vira.
 
 ## 9. Falha
 
@@ -195,7 +195,7 @@ Regras de produção:
 - Remapeamento completo de teclas e botões.
 - Modo daltônico para o medidor de ruído (usa forma, não só cor).
 - Aviso de flash na M04 e na M10, com opção de reduzir.
-- Nenhum objetivo depende de áudio: o TELO sempre legenda o que fala.
+- Nenhum objetivo depende de áudio: o Cláudio sempre legenda o que fala.
 
 ## O que o jogador deve sentir, por tela
 

@@ -29,7 +29,7 @@ func _build() -> void:
 
 	var sub := Label.new()
 	sub.position = Vector2(92, 100)
-	sub.text = "O nome aparece no TELO, no rádio e no post. O corpo decide como você voa."
+	sub.text = "O nome aparece no CLÁUDIO, no rádio e no post. O corpo decide como você voa."
 	sub.add_theme_font_size_override("font_size", 15)
 	sub.add_theme_color_override("font_color", Color(0.58, 0.62, 0.64))
 	add_child(sub)

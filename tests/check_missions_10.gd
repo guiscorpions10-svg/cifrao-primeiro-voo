@@ -1,5 +1,5 @@
 extends SceneTree
-## Checagem headless da M10: a luta com o exoesqueleto do Voss (fases, dano de
+## Checagem headless da M10: a luta com o exoesqueleto do homem (fases, dano de
 ## verdade, vitória e derrota) e o fecho do capítulo em 100%.
 
 var _fail := 0
@@ -57,7 +57,7 @@ func _initialize() -> void:
 	_ok("chefe com 900 de vida", float(boss.health) == 900.0)
 	_ok("chefe na fase 1", int(boss.phase) == 1)
 
-	# dano de verdade: o jogador machuca o chefe e ele troca de fase
+	# dano de verdade: o jogador machucao chefe e ele troca de fase
 	boss.take_damage(400.0)
 	await process_frame
 	_ok("fase 2 atingida (%d)" % int(boss.phase), int(boss.phase) == 2)
@@ -93,7 +93,7 @@ func _initialize() -> void:
 	mission.abandon()
 	await create_timer(0.4).timeout
 
-	# vitória: recomeça, chega ao banco e derruba o chefe
+	# vitória: recomeça, chega ao banco e derrubao chefe
 	player.refuel_full()
 	player.global_position = Vector3(-34, 3.0, 12)
 	mission.start("m10")

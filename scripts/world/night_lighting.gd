@@ -58,6 +58,33 @@ void fragment() {
 }
 """
 
+const HALO_SHADER := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, shadows_disabled, cull_disabled;
+
+uniform vec4 tint : source_color = vec4(1.0, 0.80, 0.52, 1.0);
+uniform float intensity = 0.60;
+
+void vertex() {
+	// billboard em shader: o quad sempre de frente para a câmera
+	MODELVIEW_MATRIX = VIEW_MATRIX * mat4(INV_VIEW_MATRIX[0], INV_VIEW_MATRIX[1], INV_VIEW_MATRIX[2], MODEL_MATRIX[3]);
+	MODELVIEW_MATRIX = MODELVIEW_MATRIX * mat4(
+		vec4(length(MODEL_MATRIX[0].xyz), 0.0, 0.0, 0.0),
+		vec4(0.0, length(MODEL_MATRIX[1].xyz), 0.0, 0.0),
+		vec4(0.0, 0.0, length(MODEL_MATRIX[2].xyz), 0.0),
+		vec4(0.0, 0.0, 0.0, 1.0));
+}
+
+void fragment() {
+	vec2 uv = UV * 2.0 - 1.0;
+	float d = length(uv);
+	float core = pow(max(0.0, 1.0 - d), 4.0);
+	float wide = pow(max(0.0, 1.0 - d), 1.6) * 0.35;
+	ALBEDO = tint.rgb;
+	ALPHA = (core + wide) * intensity;
+}
+"""
+
 const PUDDLE_TEXTURE_SIZE := 64
 
 var lamps: Array[Vector3] = [
@@ -120,6 +147,21 @@ func _lamp(head: Vector3) -> void:
 	bulb.material_override = bmat
 	bulb.position = head
 	add_child(bulb)
+
+	# halo em volta da lâmpada: é o que estoura no olho de noite
+	var halo := MeshInstance3D.new()
+	var hm := QuadMesh.new()
+	hm.size = Vector2(3.4, 3.4)
+	halo.mesh = hm
+	var hsh := Shader.new()
+	hsh.code = HALO_SHADER
+	var hmat := ShaderMaterial.new()
+	hmat.shader = hsh
+	hmat.set_shader_parameter("intensity", 0.55)
+	halo.material_override = hmat
+	halo.position = head
+	halo.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(halo)
 
 	var light := OmniLight3D.new()
 	light.position = head + Vector3(0, -0.15, 0)

@@ -72,7 +72,7 @@ const M02 := {
 		{
 			"id": "tower",
 			"text": "Vá até a Torre Sovereign",
-			"hint": "Garagem na face sul. O TELO abriu o canal da portaria.",
+			"hint": "Garagem na face sul. O CLÁUDIO abriu o canal da portaria.",
 			"type": "reach",
 			"pos": Vector3(0, 1.4, -30.0),
 			"radius": 7.0
@@ -152,7 +152,7 @@ const M03 := {
 		{
 			"id": "listen2",
 			"text": "Escute na segunda grade",
-			"hint": "O TELO está gravando tudo, mesmo o que o senhor não quer ouvir.",
+			"hint": "O CLÁUDIO está gravando tudo, mesmo o que o senhor não quer ouvir.",
 			"type": "interact",
 			"action": "listen2",
 			"pos": Vector3(0.0, 66.0, -51.0),
@@ -216,7 +216,7 @@ const M04 := {
 		{
 			"id": "ground",
 			"text": "Chegue à rua",
-			"hint": "Pouse longe do prédio. O TELO avisa quando a bateria critica.",
+			"hint": "Pouse longe do prédio. O CLÁUDIO avisa quando a bateria critica.",
 			"type": "return",
 			"pos": Vector3(0, 1.2, -30.0),
 			"radius": 9.0
@@ -254,11 +254,11 @@ const M05 := {
 			"radius": 3.0
 		},
 		{
-			"id": "telo",
-			"text": "Instale a voz plena do TELO",
+			"id": "claudio",
+			"text": "Instale a voz plena do CLÁUDIO",
 			"hint": "Três parafusos e o limitador sai do módulo.",
 			"type": "interact",
-			"action": "telo",
+			"action": "claudio",
 			"pos": Vector3(0, 0.9, -3.4),
 			"radius": 3.0
 		},
@@ -273,7 +273,7 @@ const M05 := {
 		},
 		{
 			"id": "listen",
-			"text": "Ouça a gravação com o TELO",
+			"text": "Ouça a gravação com o CLÁUDIO",
 			"hint": "Ele achou um zumbido de sessenta hertz no áudio da torre.",
 			"type": "interact",
 			"action": "listen",
@@ -313,7 +313,7 @@ const M06 := {
 		},
 		{
 			"id": "photo",
-			"text": "Fotografe o Voss sem a pele holográfica",
+			"text": "Fotografe o homem sem a pele holográfica",
 			"hint": "Paire parado na marca, sem tremor, até o visor travar.",
 			"type": "photo",
 			"pos": Vector3(40, 9.5, -64),
@@ -322,7 +322,7 @@ const M06 := {
 		{
 			"id": "post",
 			"text": "Poste a foto",
-			"hint": "Aperte E. O TELO já escreveu a legenda.",
+			"hint": "Aperte E. O CLÁUDIO já escreveu a legenda.",
 			"type": "interact",
 			"action": "post",
 			"pos": Vector3(40, 9.5, -64),
@@ -457,7 +457,7 @@ const M09 := {
 	]
 }
 
-## M10 — sobrecarga. O tipo "boss" é avaliado pela rua: o exoesqueleto do Voss
+## M10 — sobrecarga. O tipo "boss" é avaliado pela rua: o exoesqueleto do homem
 ## tem que cair. A luta é o objetivo; a cena final fecha o capítulo.
 const M10 := {
 	"id": "m10",
@@ -479,7 +479,7 @@ const M10 := {
 		},
 		{
 			"id": "boss",
-			"text": "Derrube o exoesqueleto de Voss",
+			"text": "Derrube o exoesqueleto",
 			"hint": "Q atira. Voe acima de 3 m quando ele bater no chão. O tanque é a sua vida.",
 			"type": "boss",
 			"pos": Vector3(-34, 2.0, 36),
@@ -543,7 +543,7 @@ func start(id: String = "m01") -> void:
 	state = State.RUNNING
 	started.emit(mission)
 	objective_changed.emit(index, objective())
-	Telo.say(String(mission["id"]) + "_ignite", true, true)
+	Claudio.say(String(mission["id"]) + "_ignite", true, true)
 
 
 func restart() -> void:
@@ -562,7 +562,7 @@ func complete() -> void:
 	GameState.complete_mission(String(mission.get("id", "")))
 	GameState.advance(int(mission.get("minutes", 0)))
 	completed.emit(mission)
-	Telo.say(String(mission["id"]) + "_done", true, true)
+	Claudio.say(String(mission["id"]) + "_done", true, true)
 	GameState.save_game()
 
 
@@ -572,7 +572,7 @@ func fail(reason: String) -> void:
 	state = State.FAILED
 	fail_reason = reason
 	failed.emit(reason)
-	Telo.say(String(mission["id"]) + "_fail", true, true)
+	Claudio.say(String(mission["id"]) + "_fail", true, true)
 
 
 func abandon() -> void:
@@ -592,7 +592,7 @@ func _advance() -> void:
 
 
 func _announce(i: int) -> void:
-	Telo.say("%s_step%d" % [String(mission.get("id", "m01")), i], true, true)
+	Claudio.say("%s_step%d" % [String(mission.get("id", "m01")), i], true, true)
 
 
 ## Avanço pedido por quem tem a condição (foto travada, mísseis resolvidos).

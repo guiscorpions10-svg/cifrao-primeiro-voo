@@ -15,7 +15,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameState="*res://scripts/autoload/game_state.gd"
-Telo="*res://scripts/autoload/telo.gd"
+Claudio="*res://scripts/autoload/claudio.gd"
 Audio="*res://scripts/autoload/audio.gd"
 Mission="*res://scripts/autoload/mission_manager.gd"
 Cinema="*res://scripts/cinema/cinema.gd"

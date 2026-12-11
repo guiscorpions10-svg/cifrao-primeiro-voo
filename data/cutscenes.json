@@ -42,8 +42,8 @@
 					{
 						"at": 0.5,
 						"say": [
-							"TELO",
-							"Bom dia. Sou o TELO, seu assistente. Detectei quarenta e uma falhas críticas. Vamos começar pela número um?"
+							"CLÁUDIO",
+							"Bom dia. Sou o CLÁUDIO, seu assistente. Detectei quarenta e uma falhas críticas. Vamos começar pela número um?"
 						],
 						"hold": 5.0
 					},
@@ -133,7 +133,7 @@
 					{
 						"at": 0.7,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"A armadura está no cavalete. Falta o primeiro parafuso — e coragem."
 						],
 						"hold": 4.5
@@ -236,7 +236,7 @@
 					{
 						"at": 2.2,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Peitoral travado. Ombros, quatro pontos cada. Não respire fundo ainda."
 						],
 						"hold": 4.0
@@ -280,7 +280,7 @@
 					{
 						"at": 1.8,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Visor alinhado. Está vendo melhor do que eu gostaria."
 						],
 						"hold": 3.4
@@ -436,7 +436,7 @@
 					{
 						"at": 1.0,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Ignição confirmada. Consumo alto. Estamos no ar em três, dois..."
 						],
 						"hold": 4.0
@@ -503,7 +503,7 @@
 					{
 						"at": 1.2,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Primeiro voo registrado. O para-brisa rachado é o único problema. Por enquanto."
 						],
 						"hold": 4.5
@@ -621,7 +621,7 @@
 					{
 						"at": 0.8,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Atenção. Linha energizada atravessando a rota."
 						],
 						"hold": 3.5
@@ -679,7 +679,7 @@
 					{
 						"at": 1.6,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"O senhor tem um segundo e meio. Sugiro usar."
 						],
 						"hold": 3.0
@@ -771,7 +771,7 @@
 					{
 						"at": 1.0,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"O senhor queria uma prova. Aqui está ela, atrás de seis centímetros de vidro."
 						],
 						"hold": 5.0
@@ -882,7 +882,7 @@
 					{
 						"at": 1.2,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Recomendo saída imediata. Eles não estão olhando para o senhor. Ainda."
 						],
 						"hold": 4.0
@@ -960,7 +960,7 @@
 					{
 						"at": 1.2,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Três viaturas na Corretora. O senhor tem a rua, não tem o céu."
 						],
 						"hold": 4.0
@@ -1059,7 +1059,7 @@
 					{
 						"at": 1.0,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Casco em quarenta e um por cento. Tanque para seis minutos. Escolha bem a próxima curva."
 						],
 						"hold": 4.5
@@ -1099,7 +1099,7 @@
 					{
 						"at": 1.4,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Fim do primeiro voo. O segundo começa quando o senhor quiser."
 						],
 						"hold": 4.0
@@ -1108,7 +1108,7 @@
 			}
 		]
 	},
-	"telo_voice": {
+	"claudio_voice": {
 		"title": "VOZ PLENA",
 		"subtitle": "bancada da oficina  ·  22h31",
 		"music": "tension",
@@ -1145,7 +1145,7 @@
 					{
 						"at": 0.4,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Três parafusos. O limitador sai com a tampa."
 						],
 						"hold": 3.4
@@ -1193,7 +1193,7 @@
 					{
 						"at": 0.6,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Isso remove minha restrição de protocolo. Eu posso... discordar do senhor."
 						],
 						"hold": 4.4
@@ -1266,7 +1266,7 @@
 					{
 						"at": 0.8,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Eu queria isso há catorze meses. Não sabia que era isso que eu queria."
 						],
 						"hold": 5.0
@@ -1275,7 +1275,7 @@
 			}
 		]
 	},
-	"voss": {
+	"office": {
 		"title": "A REAÇÃO",
 		"subtitle": "Torre Sovereign, 74º  ·  23h02",
 		"music": "tension",
@@ -1312,7 +1312,7 @@
 					{
 						"at": 0.5,
 						"say": [
-							"VOSS",
+							"O HOMEM",
 							"Ele postou. Uma criança com uma câmera de doze megapixels acabou com quarenta anos de discrição."
 						],
 						"hold": 5.2
@@ -1351,7 +1351,7 @@
 					{
 						"at": 0.6,
 						"say": [
-							"VOSS",
+							"O HOMEM",
 							"Sarn. Chame a Curadora. A janela foi comprometida."
 						],
 						"hold": 4.0
@@ -1424,7 +1424,7 @@
 					{
 						"at": 0.4,
 						"say": [
-							"VOSS",
+							"O HOMEM",
 							"Não. Primeiro eu quero que ele veja."
 						],
 						"hold": 4.0
@@ -1472,7 +1472,7 @@
 					{
 						"at": 0.6,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Meia-noite. Linha branca de trezentos metros em cima do banco. O som é de metal arranhando metal."
 						],
 						"hold": 5.2
@@ -1555,7 +1555,7 @@
 					{
 						"at": 0.9,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Isso não é efeito especial. Eu vou precisar de todos os minutos que o senhor tiver."
 						],
 						"hold": 4.8
@@ -1608,7 +1608,7 @@
 					{
 						"at": 0.4,
 						"say": [
-							"VOSS",
+							"O HOMEM",
 							"Você venceu a leva, garoto. Não a noite. Eu tenho uma cidade para entregar e você tem uma bateria vazia."
 						],
 						"hold": 6.2
@@ -1655,7 +1655,7 @@
 					{
 						"at": 2.4,
 						"say": [
-							"VOSS",
+							"O HOMEM",
 							"...eu sei. É por isso que eu vou embora. Se eu ficar, você me fotografa de novo."
 						],
 						"hold": 5.4
@@ -1694,7 +1694,7 @@
 					{
 						"at": 0.6,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Bateria zero. Eu estou desligando. Não é escolha. É matemática."
 						],
 						"hold": 4.8
@@ -1739,14 +1739,14 @@
 						"at": 0.8,
 						"say": [
 							"LEO",
-							"TELO. TELO, não. Não agora."
+							"CLÁUDIO. CLÁUDIO, não. Não agora."
 						],
 						"hold": 3.6
 					},
 					{
 						"at": 2.6,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Chamado 47 aberto. Prioritário. ...eu volto."
 						],
 						"hold": 4.4
@@ -1790,7 +1790,7 @@
 					{
 						"at": 0.8,
 						"say": [
-							"TELO",
+							"CLÁUDIO",
 							"Bom dia, chefe. ...eles não foram embora. Eles foram para outro lugar."
 						],
 						"hold": 6.4
