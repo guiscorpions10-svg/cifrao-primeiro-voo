@@ -1,0 +1,42 @@
+name: publicar-fonte
+
+# Uma vez: baixa o pacote do projeto publicado e o coloca no repositório.
+# O build web (wasm de 39,5 MB) fica fora: só a fonte, os dados, o áudio e os
+# modelos entram no main.
+on:
+  push:
+    paths:
+      - '.github/workflows/publicar-fonte.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Baixar o pacote do projeto
+        run: |
+          set -e
+          curl -fL --retry 3 -o /tmp/fonte.zip \
+            https://projeto-cifrao-o-primeiro-voo-4w01pt.freebuff.site/cifrao-fonte.zip
+          unzip -o /tmp/fonte.zip -d .
+          rm -f /tmp/fonte.zip
+
+      - name: Commitar o projeto
+        run: |
+          set -e
+          git config user.name "Buffy"
+          git config user.email "dev@cifrao.local"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nada novo para commitar."
+          else
+            git commit -m "Projeto Cifrao: codigo, dados, audio, docs e testes do capitulo 1"
+            git push
+          fi
